@@ -16,7 +16,7 @@
 
   &[hidden] { display: none; }
   &:focus { outline: none; }
-  p { margin: 0; max-width: 760px; font-size: 14px; line-height: 1.5; }
+  p { margin: 0; max-width: 760px; color: #ffffff; font-size: 14px; line-height: 1.5; }
   a { color: $secondary-container; text-decoration: underline; }
 }
 
