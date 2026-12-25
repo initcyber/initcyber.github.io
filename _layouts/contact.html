@@ -26,29 +26,33 @@ bodyClass: "page-contact"
           <h2 class="section-heading" style="margin-bottom:32px;">Contact Us</h2>
           <form class="discovery-form" id="discovery-form" action="https://formspree.io/f/xjvnyqwe" method="post">
             <input type="hidden" name="_subject" value="New Contact Form Submission - Init Cyber" />
+            <div class="form-cui-notice" id="cui-notice" role="note">
+              <span class="material-symbols-outlined" aria-hidden="true">warning</span>
+              <p><strong>Do not submit CUI.</strong> This form is not authorized to receive Controlled Unclassified Information (CUI), Federal Contract Information (FCI), or other sensitive data. Keep your message general.</p>
+            </div>
             <div class="form-row-2">
               <div class="form-field">
-                <label class="form-label">Contact Name *</label>
-                <input class="form-input" type="text" name="name" placeholder="First Last" required />
+                <label class="form-label" for="contact-name">Contact Name *</label>
+                <input class="form-input" id="contact-name" type="text" name="name" placeholder="First Last" required />
               </div>
               <div class="form-field">
-                <label class="form-label">Company Name *</label>
-                <input class="form-input" type="text" name="company" placeholder="Enter full legal name" required />
+                <label class="form-label" for="contact-company">Company Name *</label>
+                <input class="form-input" id="contact-company" type="text" name="company" placeholder="Enter full legal name" required />
               </div>
             </div>
             <div class="form-row-2">
               <div class="form-field">
-                <label class="form-label">Contact Email *</label>
-                <input class="form-input" type="email" name="email" placeholder="work@company.com" required />
+                <label class="form-label" for="contact-email">Contact Email *</label>
+                <input class="form-input" id="contact-email" type="email" name="email" placeholder="work@company.com" required />
               </div>
               <div class="form-field">
-                <label class="form-label">Contact Phone</label>
-                <input class="form-input" type="tel" name="phone" placeholder="(555) 000-0000" />
+                <label class="form-label" for="contact-phone">Contact Phone</label>
+                <input class="form-input" id="contact-phone" type="tel" name="phone" placeholder="(555) 000-0000" />
               </div>
             </div>
             <div class="form-field">
-              <label class="form-label">How Can We Help?</label>
-              <div class="form-radio-group">
+              <span class="form-label" id="service-type-label">How Can We Help?</span>
+              <div class="form-radio-group" role="radiogroup" aria-labelledby="service-type-label">
                 <label class="form-radio-option">
                   <input type="radio" name="service_type" value="Consulting / Advisory / Readiness" />
                   <span>Consulting / Advisory / Readiness</span>
@@ -64,8 +68,8 @@ bodyClass: "page-contact"
               </div>
             </div>
             <div class="form-field">
-              <label class="form-label">Comments</label>
-              <textarea class="form-input form-textarea" name="comments" rows="4" placeholder="Anything you'd like us to know before we connect..."></textarea>
+              <label class="form-label" for="contact-comments">Comments</label>
+              <textarea class="form-input form-textarea" id="contact-comments" name="comments" aria-describedby="cui-notice" rows="4" placeholder="Anything you'd like us to know before we connect..."></textarea>
             </div>
             <div id="form-status" style="display:none;padding:12px 16px;margin-bottom:16px;font-size:14px;font-weight:600;"></div>
             <button class="btn-form-submit" type="submit" id="form-submit-btn">

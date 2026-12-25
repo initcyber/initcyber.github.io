@@ -1,20 +1,22 @@
 baseurl: '/'
 permalink: /:year/:month/:day/:title/
-title: 'Init Cyber - CMMC Compliance Made Simple'
+url: 'https://initcyber.com'
+title: 'Init Cyber'
+tagline: 'Start Secure.'
+lang: 'en-US'
 description: 'CMMC consulting and compliance services for defense contractors. C3PAO certified assessments and expertise.'
 hero_image: "images/hero-bg.jpeg"
 
-logo:
+# Used by jekyll-seo-tag for structured data
+logo: "/images/logo/logo.png"
+
+header_logo:
   mobile: "images/logo/logo-mobile.png"
   mobile_height: "36px"
   mobile_width: "auto"
   desktop: "images/logo/logo.png"
   desktop_height: "44px"
   desktop_width: "auto"
-
-collections:
-  team:
-    output: true
 
 defaults:
   - scope:
@@ -23,10 +25,9 @@ defaults:
     values:
       layout: "post"
   - scope:
-      path: ""
-      type: "team"
+      path: "assets/docs"
     values:
-      layout: "team"
+      sitemap: false
 
 sass:
   style: compressed # possible values: nested expanded compact compressed
@@ -37,6 +38,9 @@ paginate_path: "/blog/page/:num/"
 plugins:
   - jekyll-environment-variables
   - jekyll-paginate
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
 
 exclude:
   - Gemfile
@@ -49,3 +53,4 @@ exclude:
   - LICENSE.md
   - LICENSE
   - README.md
+  - CLAUDE.md

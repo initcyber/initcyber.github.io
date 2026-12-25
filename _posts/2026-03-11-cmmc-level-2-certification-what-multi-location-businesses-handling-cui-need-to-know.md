@@ -1,5 +1,6 @@
 ---
 title: "CMMC Level 2 Certification: What Multi-Location Businesses Handling CUI Need to Know"
+description: "What multi-location businesses that print or handle CUI need to know about CMMC Level 2, including the 110 controls, 14 domains, and physical safeguards."
 date: 2026-03-11
 image: "images/posts/03-11-2026/cmmc-level-2-certification-what-multi-location-businesses-handling-cui-need-to-know.png"
 categories: ["Compliance Strategy"]

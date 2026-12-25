@@ -1,5 +1,6 @@
 ---
 title: "Preparing for the Future: CMMC Trends and Predictions for 2026 and Beyond"
+description: "CMMC trends to watch in 2026 and beyond, from continuous monitoring to more rigorous assessments and automation, and how contractors can prepare now."
 date: 2025-10-25
 image: "images/posts/10-25-2025/preparing-for-the-future-cmmc-trends-and-predictions-for-2026-and-beyond.png"
 categories: ["DFARS & Regulatory"]

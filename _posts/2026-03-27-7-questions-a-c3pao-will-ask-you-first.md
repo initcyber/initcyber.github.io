@@ -1,5 +1,6 @@
 ---
 title: "7 Questions a C3PAO Will Ask You First"
+description: "Prepare for your first C3PAO conversation. Here are seven questions assessors ask about CUI scope, your SSP, and data handling, and why each one matters."
 date: 2026-03-27
 image: "images/posts/03-27-2026/7-questions-a-c3pao-will-ask-you-first.png"
 categories: ["Assessment Prep"]

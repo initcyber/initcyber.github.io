@@ -18,7 +18,7 @@
           <nav class="footer-links">
             <a href="/about/">About Us</a>
             <a href="/contact/">Contact</a>
-            <a href="#">Certifications</a>
+            <a href="/capability-statement/#credentials">Certifications</a>
           </nav>
       </div>
       <div class="footer-nav-col">
@@ -55,6 +55,7 @@
       <div class="footer-bottom-right">
         <a href="/disclaimer/">Disclaimer</a>
         <a href="/gdpr/">GDPR</a>
+        {% if jekyll.environment == "production" and site.data.seo.google_tag_manager_id %}<button type="button" class="footer-privacy-choices" data-consent-settings>Privacy Choices</button>{% endif %}
       </div>
     </div>
   </div>

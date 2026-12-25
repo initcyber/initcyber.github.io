@@ -1,5 +1,6 @@
 ---
 title: "Understanding the Different CMMC Levels"
+description: "Compare CMMC Levels 1, 2, and 3: the information each one protects, the controls required, how each is assessed, and how to tell which applies to you."
 date: 2025-11-21
 image: "images/posts/11-21-2025/the-top-10-mistakes-companies-make-with-cmmc.png"
 categories: ["CMMC Fundamentals"]

@@ -11,6 +11,9 @@ _site/
 Gemfile.lock
 **/Gemfile.lock
 
+# Local notes for Claude Code
+CLAUDE.md
+
 # Temporary files
 tmp
 .DS_Store

@@ -1,5 +1,6 @@
 ---
 title: "Competitive Advantage Through CMMC Compliance"
+description: "Early CMMC certification can set defense contractors apart. See how it affects contract access, pricing power, prime relationships, and daily operations."
 date: 2025-11-01
 image: "images/posts/11-01-2025/competitive-advantage-through-cmmc-compliance.jpg"
 categories: ["Compliance Strategy"]

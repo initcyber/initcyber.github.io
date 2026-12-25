@@ -1,5 +1,6 @@
 ---
 title: "CMMC Readiness Snapshot vs Full Program Management: Which Do You Need"
+description: "Compare a CMMC Readiness Snapshot with full program management: what each one covers, how long it takes, and how to choose based on where you stand today."
 date: 2026-04-24
 image: "images/posts/04-24-2026/cmmc-readiness-snapshot-vs-program-management.png"
 categories: ["Compliance Strategy"]

@@ -1,5 +1,6 @@
 ---
 title: "How Feasible is CMMC for a Very Small Business?"
+description: "Is CMMC realistic for a very small business? Learn how a narrow scope, a clear plan, and outside help can make Level 1 or Level 2 achievable."
 date: 2025-11-28
 image: "images/posts/11-28-2025/how-feasible-is-cmmc-for-a-very-small-business.jpg"
 categories: ["Small Business"]

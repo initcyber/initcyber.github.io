@@ -1,5 +1,6 @@
 ---
 title: "CMMC isn’t an IT Project – It’s a Business Strategy"
+description: "CMMC reaches well beyond IT. See how DFARS 7012 obligations, hidden CUI, and everyday workflows make it a business strategy for defense contractors."
 date: 2026-01-24
 image: "images/posts/01-24-2026/cmmc-isnt-an-it-project-its-a-business-strategy.png"
 categories: ["Compliance Strategy"]

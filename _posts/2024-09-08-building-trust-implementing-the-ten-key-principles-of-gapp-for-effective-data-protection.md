@@ -1,5 +1,6 @@
 ---
 title: "Building Trust: Implementing the Ten Key Principles of GAPP for Effective Data Protection"
+description: "Learn the ten Generally Accepted Privacy Principles (GAPP), from notice and consent to security and quality, and how to apply them in your privacy program."
 date: 2024-09-08
 image: "images/posts/09-08-2024/building-trust-implementing-the-ten-key-principles-of-gapp-for-effective-data-protection.png"
 categories: ["Privacy & GRC"]

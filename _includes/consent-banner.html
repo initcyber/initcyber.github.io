@@ -1,0 +1,41 @@
+{% assign gtm_id = site.data.seo.google_tag_manager_id | default: "" %}
+{% if jekyll.environment == "production" and gtm_id != "" %}
+<div class="consent-banner" id="consent-banner" role="region" aria-label="Privacy choices" tabindex="-1" hidden>
+  <p>With your consent, we use Google Analytics to measure how this site is used. Google may also detect contact details you enter in our form, such as your name, email, phone number, or address, and match them with its own data for measurement and advertising. See our <a href="/privacy-policy/">Privacy Policy</a>.</p>
+  <div class="consent-banner-actions">
+    <button type="button" id="consent-decline">Decline</button>
+    <button type="button" id="consent-accept">Accept</button>
+  </div>
+</div>
+<script>
+  (function() {
+    var KEY = 'google-consent';
+    var banner = document.getElementById('consent-banner');
+    function read() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+    function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} banner.hidden = true; }
+
+    document.getElementById('consent-accept').addEventListener('click', function() {
+      save('granted');
+      loadGoogleTag();
+    });
+    document.getElementById('consent-decline').addEventListener('click', function() {
+      save('denied');
+      // Remove Google Analytics cookies left from an earlier "Accept"
+      var host = location.hostname.replace(/^www\./, '');
+      document.cookie.split(';').forEach(function(c) {
+        var name = c.split('=')[0].trim();
+        if (!/^_(ga|gcl|gid)/.test(name)) return;
+        ['', '; domain=' + host, '; domain=.' + host].forEach(function(d) {
+          document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
+        });
+      });
+      // A tag that is already running can only be stopped by reloading
+      if (window.dataLayer) location.reload();
+    });
+    document.querySelectorAll('[data-consent-settings]').forEach(function(b) {
+      b.addEventListener('click', function() { banner.hidden = false; banner.focus(); });
+    });
+    if (!read()) banner.hidden = false;
+  })();
+</script>
+{% endif %}

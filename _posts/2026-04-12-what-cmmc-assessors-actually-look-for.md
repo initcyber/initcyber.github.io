@@ -1,5 +1,6 @@
 ---
 title: "What CMMC Assessors Actually Look For"
+description: "See how a CMMC Level 2 assessment works, what assessors examine, interview, and test, and how to build an evidence package that shows your controls work."
 date: 2026-04-12
 image: "images/posts/04-12-2026/what-cmmc-assessors-actually-look-for.png"
 categories: ["Assessment Prep"]

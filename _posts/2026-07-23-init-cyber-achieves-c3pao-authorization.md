@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Init Cyber Is Now a Fully Authorized C3PAO"
+description: "Init Cyber is now an authorized C3PAO, able to conduct official CMMC Level 2 certification assessments for the Defense Industrial Base. See what that means."
 image: "images/posts/07-23-2026/c3pao_badge.png"
 date: 2026-07-23
 categories: ["CMMC Fundamentals", "Assessment Prep"]

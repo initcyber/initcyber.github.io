@@ -1,5 +1,6 @@
 ---
 title: "Microsoft 365 Business Premium Now Available for GCC High"
+description: "Microsoft 365 Business Premium is now available for GCC High. See what it means for small defense contractors handling CUI with up to 500 users."
 date: 2025-11-05
 image: "images/posts/11-05-2025/microsoft-365-business-premium-now-available-for-gcc-high.jpg"
 categories: ["Technical Implementation"]

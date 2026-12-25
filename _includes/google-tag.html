@@ -1,0 +1,17 @@
+{% assign gtm_id = site.data.seo.google_tag_manager_id | default: "" %}
+{% if jekyll.environment == "production" and gtm_id != "" %}
+  <!-- Google tag (Tag Manager). Loads only after the visitor accepts; see consent-banner.html. -->
+  <script>
+    function loadGoogleTag() {
+      if (window.dataLayer) return;
+      window.dataLayer = [];
+      window.gtag = function() { dataLayer.push(arguments); };
+      gtag('js', new Date());
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtm.js?id={{ gtm_id }}';
+      document.head.appendChild(s);
+    }
+    try { if (localStorage.getItem('google-consent') === 'granted') loadGoogleTag(); } catch (e) {}
+  </script>
+{% endif %}

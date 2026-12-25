@@ -1,5 +1,6 @@
 ---
 title: "CMMC Level 1 vs Level 2: What’s the Actual Difference for Subcontractors"
+description: "CMMC Level 1 or Level 2? Compare the controls, assessment type, and effort for subcontractors, and learn which contract clauses tell you what applies."
 date: 2026-04-14
 image: "images/posts/04-14-2026/cmmc-level-1-vs-level-2-subcontractors.png"
 categories: ["CMMC Fundamentals"]

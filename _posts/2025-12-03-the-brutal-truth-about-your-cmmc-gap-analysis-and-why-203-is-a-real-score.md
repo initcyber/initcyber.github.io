@@ -1,5 +1,6 @@
 ---
 title: "The Brutal Truth About Your CMMC Gap Analysis (And Why -203 is a Real Score)"
+description: "CMMC scoring starts at 110 and can fall to -203. Learn how the points work, why contractors overrate themselves, and how to run an honest gap analysis."
 date: 2025-12-03
 image: "images/posts/12-03-2025/the-brutal-truth-about-your-cmmc-gap-analysis-and-why-203-is-a-real-score.png"
 categories: ["Assessment Prep"]
@@ -60,6 +61,6 @@ A gap analysis isn’t just a test; it’s a to-do list. Once you have your brut
 
 If you are serious about keeping your DoD contracts, you need to stop assuming you are secure and start proving it.
 
-Visit our **[SPRS Calculator](https://initcyber.com/sprs-calculator/)**. Go through the 110 controls. Be honest. If your score is negative, that’s fine. But you can’t fix what you don’t measure.
+Go through the 110 controls. Be honest. If your score is negative, that’s fine. But you can’t fix what you don’t measure.
 
 Get your number. Then let’s get to work.

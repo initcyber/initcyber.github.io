@@ -19,6 +19,11 @@
     right: 0;
   }
   &.is-active {
+    .hamburger-inner,
+    .hamburger-inner::before,
+    .hamburger-inner::after {
+      background: $primary;
+    }
     .hamburger-inner::after {
       width: inherit;
       right: unset;
