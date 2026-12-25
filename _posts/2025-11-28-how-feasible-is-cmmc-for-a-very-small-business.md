@@ -19,7 +19,7 @@ Before spending a dime, determine if you handle Federal Contract Information (FC
 
 2. **CUI** triggers CMMC Level 2, which requires significantly more controls.
 
-**Action:** Read your contract for DFARS clauses. Clause 252.204-7012 usually indicates you have CUI (Level 2), while FAR 52.204-21 indicates FCI (Level 1). Keep your scope small: fewer people and devices touching this data means less work.
+**Action:** Read your contract for DFARS clauses. If DFARS 252.204-7012 is present, check whether you'll receive or create CUI. The clause appears in most DoD contracts, so its presence alone doesn't mean Level 2 applies. FAR 52.204-21 indicates FCI (Level 1). Keep your scope small: fewer people and devices touching this data means less work.
 
 ### 2. Learn the CMMC levels in plain terms
 

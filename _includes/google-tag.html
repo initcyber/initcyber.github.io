@@ -4,9 +4,7 @@
   <script>
     function loadGoogleTag() {
       if (window.dataLayer) return;
-      window.dataLayer = [];
-      window.gtag = function() { dataLayer.push(arguments); };
-      gtag('js', new Date());
+      window.dataLayer = [{ 'gtm.start': new Date().getTime(), event: 'gtm.js' }];
       var s = document.createElement('script');
       s.async = true;
       s.src = 'https://www.googletagmanager.com/gtm.js?id={{ gtm_id }}';

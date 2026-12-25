@@ -4,14 +4,14 @@ description: "CMMC Level 1 or Level 2? Compare the controls, assessment type, an
 date: 2026-04-14
 image: "images/posts/04-14-2026/cmmc-level-1-vs-level-2-subcontractors.png"
 categories: ["CMMC Fundamentals"]
-excerpt: "*Level 1 is a 17-control annual self-attestation. Level 2 is a 110-control requirement that most DoD subcontractors handling CUI will need to pass through a Certified Third-Party Assessment..."
+excerpt: "*Level 1 is a 15-control annual self-attestation. Level 2 is a 110-control requirement that most DoD subcontractors handling CUI will need to pass through a Certified Third-Party Assessment..."
 ---
 
-*Level 1 is a 17-control annual self-attestation. Level 2 is a 110-control requirement that most DoD subcontractors handling CUI will need to pass through a Certified Third-Party Assessment Organization (C3PAO). The gap between the two is significant – in documentation burden, remediation cost, and time to certification.*
+*Level 1 is a 15-control annual self-attestation. Level 2 is a 110-control requirement that most DoD subcontractors handling CUI will need to pass through a Certified Third-Party Assessment Organization (C3PAO). The gap between the two is significant – in documentation burden, remediation cost, and time to certification.*
 
 ## What Is CMMC Level 1?
 
-CMMC Level 1 applies to contractors who handle Federal Contract Information (FCI) but not Controlled Unclassified Information (CUI). It covers 17 practices drawn from FAR 52.204-21: basic cybersecurity hygiene covering antivirus, access control, password management, and similar foundational controls.
+CMMC Level 1 applies to contractors who handle Federal Contract Information (FCI) but not Controlled Unclassified Information (CUI). It covers 15 practices drawn from FAR 52.204-21: basic cybersecurity hygiene covering antivirus, access control, password management, and similar foundational controls.
 
 Level 1 is self-attested annually. You document your implementation, a senior official signs off, and you submit to the Supplier Performance Risk System (SPRS). No third-party assessor required.
 
@@ -23,7 +23,7 @@ For most contractors, Level 2 requires a triennial assessment by a C3PAO credent
 
 ## How Do You Know Which Level Applies to You?
 
-Look at your contract. Specifically, look for DFARS clause 252.204-7012. If it is present, you are handling CUI and Level 2 applies. If your contract references FAR 52.204-21 only and does not involve CUI, Level 1 is your baseline.
+Look at your contract. If DFARS 252.204-7012 is present, check whether you'll receive or create CUI. The clause appears in most DoD contracts, so its presence alone doesn't mean Level 2 applies. If your contract references FAR 52.204-21 only and does not involve CUI, Level 1 is your baseline.
 
 When in doubt, ask your contracting officer what data you handle under the contract and whether any of it is CUI under the National Archives CUI Registry. If the answer is yes, plan for Level 2.
 
