@@ -45,4 +45,4 @@ This shows up in a few specific ways. An IT administrator cannot explain how pri
 
 All three of these issues share the same root cause: a gap between what an organization has written down and what is actually happening. CMMC assessments are designed to find that gap. Organizations that have done the work to close it before the assessment starts move through the process faster and with fewer surprises.
 
-If you are preparing for a CMMC Level 2 assessment and are not sure whether any of these situations apply to your organization, a pre-assessment readiness review is worth the investment. Finding these issues on your own timeline is a much better position than finding them during a formal assessment.
+If you are preparing for a CMMC Level 2 assessment and are not sure whether any of these situations apply to your organization, a [mock assessment](/cmmc-mock-assessment/) is worth the investment. Finding these issues on your own timeline is a much better position than finding them during a formal assessment.

@@ -11,11 +11,11 @@ As of Today, Init Cyber is now CMMC Level 1 Certified!
 
 If your business works with the Department of Defense (DoD), you’ve probably come across the Cybersecurity Maturity Model Certification (CMMC). For many small contractors and subcontractors, the requirement is **CMMC Level 1**.
 
-Level 1 is the most basic tier. It’s designed for companies that handle **Federal Contract Information (FCI)** and focuses on 17 straightforward security practices. While it’s not a heavy lift, there are some steps you need to take to do it correctly.
+Level 1 is the most basic tier. It’s designed for companies that handle **Federal Contract Information (FCI)** and focuses on 15 straightforward security practices. While it’s not a heavy lift, there are some steps you need to take to do it correctly.
 
 #### Step 1: Know the Requirements
 
-CMMC Level 1 is built on **[FAR 52.204-21](https://www.acquisition.gov/far/52.204-21)**, which outlines 17 safeguarding practices. These are fundamental cybersecurity measures such as:
+CMMC Level 1 is built on **[FAR 52.204-21](https://www.acquisition.gov/far/52.204-21)**, which outlines 15 safeguarding practices. These are fundamental cybersecurity measures such as:
 
 1. Restricting access to systems and data
 
@@ -50,7 +50,7 @@ Once approved, you’ll be able to log into PIEE and access **SPRS**.
 
 The self-assessment process is straightforward:
 
-1. Review each of the 17 practices and confirm your company does them
+1. Review each of the 15 practices and confirm your company does them
 
 2. Document how you meet each requirement (short notes or policies are enough), could even do an IT Security Plan/IT Security Implementation Plan (an SOP)
 
@@ -95,7 +95,7 @@ CMMC Level 1 is not about advanced security controls. It’s about proving you�
 
 The process is straightforward:
 
-1. Implement the 17 practices
+1. Implement the 15 practices
 
 2. Register in PIEE
 

@@ -2,7 +2,6 @@
 title: "CMMC Level 1 vs Level 2: What’s the Actual Difference for Subcontractors"
 description: "CMMC Level 1 or Level 2? Compare the controls, assessment type, and effort for subcontractors, and learn which contract clauses tell you what applies."
 date: 2026-04-14
-image: "images/posts/04-14-2026/cmmc-level-1-vs-level-2-subcontractors.png"
 categories: ["CMMC Fundamentals"]
 excerpt: "*Level 1 is a 15-control annual self-attestation. Level 2 is a 110-control requirement that most DoD subcontractors handling CUI will need to pass through a Certified Third-Party Assessment..."
 ---
@@ -29,7 +28,7 @@ When in doubt, ask your contracting officer what data you handle under the contr
 
 ## The Practical Difference in Cost and Effort
 
-Level 1 self-attestation can typically be completed in a few days with basic documentation. Level 2 is a different scope entirely. A full gap assessment against 110 controls typically takes one to two weeks. Remediation can run months and tens of thousands of dollars depending on your environment. The C3PAO assessment itself is a formal engagement with evidence review, interviews, and a final report.
+Level 1 self-attestation can typically be completed in a few days with basic documentation. Level 2 is a different scope entirely. How long a [gap analysis](/cmmc-gap-analysis/) takes depends on your scope and the size of your environment. Remediation can run months and tens of thousands of dollars depending on your environment. The C3PAO assessment itself is a formal engagement with evidence review, interviews, and a final report.
 
 This is why the readiness phase matters. Before you spend on remediation, you need to know what you are actually remediating and what your current SPRS score reflects.
 

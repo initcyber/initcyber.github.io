@@ -16,7 +16,7 @@ bodyClass: page-interior
   <div class="interior-card">
     <div class="interior-card-icon"><span class="material-symbols-outlined">analytics</span></div>
     <h3>Gap Analysis &amp; Readiness Planning</h3>
-    <p>We informally assess your current posture against all 110 NIST SP 800-171 controls and 320 assessment objectives, help define your CUI boundary, map data flows, and deliver a prioritized remediation roadmap with a clear path to certification readiness.</p>
+    <p>We informally assess your current posture against all 110 NIST SP 800-171 controls and 320 assessment objectives, help define your CUI boundary, map data flows, and deliver a prioritized remediation roadmap with a clear path to certification readiness. <a href="/cmmc-gap-analysis/">See what a gap analysis covers</a>.</p>
   </div>
   <div class="interior-card">
     <div class="interior-card-icon"><span class="material-symbols-outlined">description</span></div>
@@ -31,7 +31,7 @@ bodyClass: page-interior
    <div class="interior-card">
     <div class="interior-card-icon"><span class="material-symbols-outlined">assignment_turned_in</span></div>
     <h3>Mock Assessments</h3>
-    <p>A full rehearsal of the CMMC Level 2 assessment process including evidence review, control testing, and findings documentation, so you know exactly where you stand before the formal engagement begins.</p>
+    <p>A full rehearsal of the CMMC Level 2 assessment process. Consulting clients can add remediation advice; a findings-only version is available if you may want Init Cyber to certify you. <a href="/cmmc-mock-assessment/">Compare the two versions</a>.</p>
   </div>
 </div>
 

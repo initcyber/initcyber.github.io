@@ -51,7 +51,7 @@ If you miss **one** part of that objective ([Check out the CMMC L2 Assessment 
 
 ## The Two Documents You Can’t Live Without
 
-A gap analysis isn’t just a test; it’s a to-do list. Once you have your brutal, honest score, you have the raw material for the two most important documents you will ever own:
+A [gap analysis](/cmmc-gap-analysis/) isn’t just a test; it’s a to-do list. Once you have your brutal, honest score, you have the raw material for the two most important documents you will ever own:
 
 1. **The System Security Plan (SSP):** This is your compliance blueprint. It details every system, every policy, and every tool you use to protect Controlled Unclassified Information (CUI).
 

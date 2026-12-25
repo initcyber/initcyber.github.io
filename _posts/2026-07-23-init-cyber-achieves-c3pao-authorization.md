@@ -37,4 +37,4 @@ If you are working toward CMMC Level 2 certification or want to understand where
 
 ---
 
-*Init Cyber, LLC is a Canton, Georgia-based C3PAO and CMMC advisory firm serving the Defense Industrial Base. We are fully authorized C3PAO and are currently in the accreditation process for ISO/IEC 17020:2012.*
+*Init Cyber, LLC is a Canton, Georgia-based C3PAO and CMMC advisory firm serving the Defense Industrial Base, including [on-site consulting in Atlanta and North Georgia](/cmmc-consulting-atlanta/). We are fully authorized C3PAO and are currently in the accreditation process for ISO/IEC 17020:2012.*

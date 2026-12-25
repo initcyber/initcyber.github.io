@@ -2,7 +2,6 @@
 title: "How Long Does CMMC Level 2 Certification Actually Take"
 description: "CMMC Level 2 certification usually takes 6 to 18 months. See what drives the timeline, how long each phase takes, and where organizations tend to stall."
 date: 2026-04-16
-image: "images/posts/04-16-2026/how-long-cmmc-level-2-certification.png"
 categories: ["Assessment Prep"]
 excerpt: "*The realistic answer is 6 to 18 months from a standing start. Where you land in that range depends on your current posture, how much remediation you need, and how fast your organization can execute..."
 ---
@@ -15,7 +14,7 @@ The timeline is driven almost entirely by the gap between where you are and wher
 
 Most small to mid-size defense subcontractors fall somewhere in the middle: six to nine months with focused effort.
 
-## Phase 1: Scoping and Gap Assessment (2 to 4 Weeks)
+## Phase 1: Scoping and Gap Assessment
 
 Before you can fix anything, you need to know what is broken. This phase defines your CUI boundary, inventories your assets, and evaluates your current implementation of all 110 NIST 800-171 requirements. The output is a scored baseline and a POA&M that drives everything that comes next. Rushing this phase creates problems downstream – an inaccurate scope means you remediate the wrong things.
 

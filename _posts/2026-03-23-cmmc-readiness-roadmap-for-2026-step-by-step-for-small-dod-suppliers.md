@@ -16,9 +16,9 @@ Before getting into the quarterly plan, it helps to be clear on what separates L
 
 ### CMMC Level 1
 
-Level 1 covers organizations that handle FCI but not CUI. It maps to 17 practices drawn from FAR 52.204-21. The compliance mechanism is an annual self-assessment, and a senior official from your company must affirm the results in the Supplier Performance Risk System (SPRS). No third-party assessor is required.
+Level 1 covers organizations that handle FCI but not CUI. It maps to 15 practices drawn from FAR 52.204-21. The compliance mechanism is an annual self-assessment, and a senior official from your company must affirm the results in the Supplier Performance Risk System (SPRS). No third-party assessor is required.
 
-Level 1 is a lower bar, but it is not a rubber stamp. The 17 practices cover basic cyber hygiene: access control, identification and authentication, media protection, physical protection, system and communications protection, and system integrity. Organizations that have not formally inventoried their systems and mapped controls to these requirements will find gaps.
+Level 1 is a lower bar, but it is not a rubber stamp. The 15 practices cover basic cyber hygiene: access control, identification and authentication, media protection, physical protection, system and communications protection, and system integrity. Organizations that have not formally inventoried their systems and mapped controls to these requirements will find gaps.
 
 ### CMMC Level 2
 
@@ -32,11 +32,11 @@ If you do not know where you stand, every other step is guesswork. Q1 is about g
 
 - Identify all systems that process or store FCI
 
-- Map your environment to the 17 FAR 52.204-21 practices
+- Map your environment to the 15 FAR 52.204-21 practices
 
 - Document any gaps with honest, specific descriptions and assign ownership
 
-- Pull your current SPRS score and verify it reflects reality
+- Pull your current SPRS score and [verify it reflects reality](/sprs-score-validation/)
 
 - Confirm annual affirmation schedule and identify the responsible senior official
 
@@ -48,7 +48,7 @@ If you do not know where you stand, every other step is guesswork. Q1 is about g
 
 - Obtain, create, or update your System Security Plan (SSP)
 
-- Conduct or commission a gap analysis against all 110 NIST 800-171 Rev 2 practices
+- Conduct or commission a [gap analysis](/cmmc-gap-analysis/) against all 110 NIST 800-171 Rev 2 practices
 
 - Identify all external service providers and cloud tools that touch your CUI environment
 
@@ -104,7 +104,7 @@ By Q3, your controls should be largely in place. This quarter is about verificat
 
 ### Level 1 — Q3 Actions
 
-- Conduct an internal review of all 17 practices with supporting evidence documentation
+- Conduct an internal review of all 15 practices with supporting evidence documentation
 
 - Prepare the senior official for SPRS affirmation submission
 

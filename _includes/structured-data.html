@@ -69,7 +69,7 @@
       "serviceType": {{ page.service_type | jsonify }},
       "description": {{ page.description | jsonify }},
       "url": {{ page_url | jsonify }},
-      "areaServed": { "@type": "Country", "name": "United States" },
+      "areaServed": {% if page.service_area %}{{ page.service_area | jsonify }}{% else %}{ "@type": "Country", "name": "United States" }{% endif %},
       "provider": { "@id": {{ org_id | jsonify }} }
     }
     {%- endif -%}
