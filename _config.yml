@@ -5,7 +5,9 @@ title: 'Init Cyber'
 tagline: 'Start Secure.'
 lang: 'en-US'
 description: 'CMMC consulting and compliance services for defense contractors. C3PAO certified assessments and expertise.'
-hero_image: "images/hero-bg.jpeg"
+hero_image: "images/hero-bg.webp"
+# Shared when a page has no image of its own (1200x630)
+social_image: "/images/social-default.png"
 
 # Used by jekyll-seo-tag for structured data
 logo: "/images/logo/logo.png"
@@ -24,6 +26,7 @@ defaults:
       type: "posts"
     values:
       layout: "post"
+      author: "Justin Johnson"
   - scope:
       path: "assets/docs"
     values:

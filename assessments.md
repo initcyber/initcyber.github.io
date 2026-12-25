@@ -1,6 +1,7 @@
 ---
 title: "CMMC Level 2 Assessments"
 layout: interior-page
+service_type: "CMMC Level 2 certification assessment"
 description: "Official CMMC Level 2 assessments conducted by a Cyber-AB authorized C3PAO for Defense Industrial Base contractors, Managed Service Providers, and those who sell to or support the United States Government."
 eyebrow: "Services"
 bodyClass: page-interior

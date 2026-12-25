@@ -1,6 +1,7 @@
 ---
 title: "CMMC Advisory & Consulting"
 layout: interior-page
+service_type: "CMMC advisory and consulting"
 description: "Strategic CMMC advisory and consulting for Defense Industrial Base contractors"
 eyebrow: "Services"
 bodyClass: page-interior
