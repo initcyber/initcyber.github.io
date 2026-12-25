@@ -1,5 +1,6 @@
 ---
 title: "CMMC Readiness Roadmap for 2026: Step-by-Step for Small DoD Suppliers"
+description: "A quarter-by-quarter CMMC readiness roadmap for small DoD suppliers in 2026, covering Level 1 and Level 2 whether you are starting out or closing gaps."
 date: 2026-03-23
 categories: ["Compliance Strategy", "Small Business"]
 excerpt: "The rules changed. Under the final CMMC 2.0 rule, DoD contractors handling Federal Contract Information (FCI) or Controlled Unclassified Information (CUI) are required to meet specific cybersecurity..."

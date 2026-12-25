@@ -1,5 +1,6 @@
 ---
 title: "Getting CMMC Certified for a DIB Business: A Guide"
+description: "A guide to CMMC certification for Defense Industrial Base companies: how to find CCPs and CCAs in the Cyber AB Marketplace and prepare for your assessment."
 date: 2025-11-09
 image: "images/posts/11-09-2025/getting-cmmc-certified-for-a-dib-business-a-guide.png"
 categories: ["CMMC Fundamentals"]

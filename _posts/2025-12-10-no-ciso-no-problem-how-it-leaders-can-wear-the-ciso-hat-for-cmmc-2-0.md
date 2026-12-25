@@ -1,5 +1,6 @@
 ---
 title: "No CISO, No Problem: How IT Leaders Can Wear the CISO Hat for CMMC 2.0"
+description: "No CISO on staff? Learn how IT directors and CFOs at small defense contractors can own security strategy, risk, and communication for CMMC 2.0."
 date: 2025-12-10
 image: "images/posts/12-10-2025/no-ciso-no-problem-how-it-leaders-can-wear-the-ciso-hat-for-cmmc-2-0.jpg"
 categories: ["Small Business"]

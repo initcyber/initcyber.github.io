@@ -1,5 +1,6 @@
 ---
 title: "CUI Identification: How to Find It, Label It, and Document It"
+description: "Learn what counts as CUI, where it hides in a small defense contractor's systems, and how to label and document it before you set your SSP boundary."
 date: 2026-04-22
 image: "images/posts/04-22-2026/cui-identification-find-label-document.png"
 categories: ["Technical Implementation"]

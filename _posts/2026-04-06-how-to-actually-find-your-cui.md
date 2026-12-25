@@ -1,5 +1,6 @@
 ---
 title: "How to Actually Find Your CUI"
+description: "CUI spreads through email, chat, and shared drives. Learn how to trace it from the contract through your data flows and build an inventory for your SSP."
 date: 2026-04-06
 image: "images/posts/04-06-2026/how-to-actually-find-your-cui.png"
 categories: ["Technical Implementation"]

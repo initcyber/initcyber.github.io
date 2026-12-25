@@ -1,5 +1,6 @@
 ---
 title: "CMMC as a Continuous Process, Not a Project"
+description: "CMMC compliance doesn't end once you pass. Learn why continuous monitoring, regular reviews, and company-wide ownership matter for defense contractors."
 date: 2025-10-14
 image: "images/posts/10-14-2025/cmmc-as-a-continuous-process-not-a-project.png"
 categories: ["Compliance Strategy"]

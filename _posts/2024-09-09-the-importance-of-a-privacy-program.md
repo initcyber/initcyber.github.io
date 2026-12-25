@@ -1,5 +1,6 @@
 ---
 title: "The importance of a Privacy Program"
+description: "Why your business needs a privacy program, how to start with a personal information inventory, and how privacy and security teams can share the work."
 date: 2024-09-09
 image: "images/posts/09-09-2024/the-importance-of-a-privacy-program.png"
 categories: ["Privacy & GRC"]

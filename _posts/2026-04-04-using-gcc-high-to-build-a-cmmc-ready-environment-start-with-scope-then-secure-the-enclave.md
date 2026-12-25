@@ -1,5 +1,6 @@
 ---
 title: "Using GCC High to Build a CMMC-Ready Environment: Start With Scope, Then Secure the Enclave"
+description: "Buying GCC High won't make you CMMC compliant. Learn to scope your CUI first, then secure admin accounts, Conditional Access, and the enclave around it."
 date: 2026-04-04
 image: "images/posts/04-04-2026/using-gcc-high-to-build-a-cmmc-ready-environment-start-with-scope-then-secure-the-enclave.png"
 categories: ["Technical Implementation"]

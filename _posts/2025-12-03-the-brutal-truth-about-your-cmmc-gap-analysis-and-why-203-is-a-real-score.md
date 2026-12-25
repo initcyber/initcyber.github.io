@@ -1,5 +1,6 @@
 ---
 title: "The Brutal Truth About Your CMMC Gap Analysis (And Why -203 is a Real Score)"
+description: "CMMC scoring starts at 110 and can fall to -203. Learn how the points work, why contractors overrate themselves, and how to run an honest gap analysis."
 date: 2025-12-03
 image: "images/posts/12-03-2025/the-brutal-truth-about-your-cmmc-gap-analysis-and-why-203-is-a-real-score.png"
 categories: ["Assessment Prep"]

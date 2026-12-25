@@ -81,8 +81,8 @@ bodyClass: "page-blog"
         <div class="sidebar-widget">
           <h4>Search</h4>
           <div class="sidebar-search">
-            <input type="text" placeholder="Search articles..." />
-            <button type="button"><span class="material-symbols-outlined" style="font-size:18px;">search</span></button>
+            <input type="text" placeholder="Search articles..." aria-label="Search articles" />
+            <button type="button" aria-label="Search"><span class="material-symbols-outlined" style="font-size:18px;">search</span></button>
           </div>
         </div>
 
@@ -90,7 +90,7 @@ bodyClass: "page-blog"
           <h4>Categories</h4>
           <ul class="sidebar-categories">
             {% for cat in site.categories %}
-            <li><a href="#">{{ cat[0] }} <span>{{ cat[1].size }}</span></a></li>
+            <li><a href="{{ '/blog/categories/' | relative_url }}#{{ cat[0] | slugify }}">{{ cat[0] }} <span>{{ cat[1].size }}</span></a></li>
             {% endfor %}
           </ul>
         </div>

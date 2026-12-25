@@ -1,5 +1,6 @@
 ---
 title: "How to Build a CMMC-Ready Conditional Access Policy"
+description: "Build a CMMC-ready Conditional Access configuration in GCC High: require MFA for every user, block legacy authentication, and allow only compliant devices."
 date: 2026-04-10
 image: "images/posts/04-10-2026/how-to-build-a-cmmc-ready-conditional-access-policy.png"
 categories: ["Technical Implementation"]

@@ -1,5 +1,6 @@
 ---
 title: "3 Red Flags That Will Slow Your CMMC Assessment"
+description: "Three problems that repeatedly slow CMMC Level 2 assessments, starting with an SSP that doesn't match your environment, and how to fix them beforehand."
 date: 2026-03-25
 image: "images/posts/03-25-2026/3-red-flags-that-will-slow-your-cmmc-assessment.png"
 categories: ["Assessment Prep"]

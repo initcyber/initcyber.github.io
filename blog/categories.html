@@ -1,0 +1,25 @@
+---
+title: "Blog Categories"
+layout: default
+permalink: /blog/categories/
+description: "Browse Init Cyber articles by topic, including CMMC fundamentals, assessment prep, DFARS and regulatory updates, and technical implementation."
+bodyClass: page-blog
+mini_hero_title: "Articles by Category"
+---
+
+{% include mini-hero.html %}
+
+<div class="blog-layout">
+  <div class="container">
+    {% for cat in site.categories %}
+    <section class="blog-category" id="{{ cat[0] | slugify }}">
+      <h2 class="section-heading">{{ cat[0] | escape }}</h2>
+      <ul>
+        {% for post in cat[1] %}
+        <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span class="blog-card-date">{{ post.date | date: "%b %-d, %Y" }}</span></li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+  </div>
+</div>

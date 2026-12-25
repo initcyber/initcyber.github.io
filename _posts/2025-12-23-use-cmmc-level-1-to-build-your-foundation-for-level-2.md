@@ -1,5 +1,6 @@
 ---
 title: "Use CMMC Level 1 to Build Your Foundation for Level 2"
+description: "Treat your CMMC Level 1 self-assessment as a warm-up for Level 2. Learn how 15 basic practices build the scoping and evidence habits you will need later."
 date: 2025-12-23
 image: "images/posts/12-23-2025/use-cmmc-level-1-to-build-your-foundation-for-level-2.png"
 categories: ["CMMC Fundamentals"]

@@ -179,6 +179,9 @@
   grid-template-columns: 1fr 1fr;
   gap: 16px;
 
+  // Two cards side by side overflow the narrowest phones
+  @media (max-width: 359.98px) { grid-template-columns: 1fr; }
+
   @include media-breakpoint-down(md) {
     order: 2;
   }

@@ -1,5 +1,6 @@
 ---
 title: "CMMC Level 1 Certification"
+description: "Init Cyber is CMMC Level 1 certified. Follow the steps small DoD contractors take to meet FAR 52.204-21, register in PIEE, and submit a self-assessment."
 date: 2025-10-07
 image: "images/posts/10-07-2025/cmmc-level-1-certification.png"
 categories: ["CMMC Fundamentals"]

@@ -1,5 +1,6 @@
 ---
 title: "The Top 10 Mistakes Companies Make with CMMC"
+description: "Avoid the ten most common CMMC mistakes, from misidentifying FCI and CUI to weak documentation, poor scoping, and overlooked supply chain risk."
 date: 2025-11-21
 image: "images/posts/11-21-2025/the-top-10-mistakes-companies-make-with-cmmc.png"
 categories: ["Assessment Prep"]

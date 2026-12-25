@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "The CMMC Phase 2 Suspension Isn’t a Pass - It’s a Compliance Trap (And How Mock Assessments Protect Your Business)"
+description: "Class Deviation 2026-O0025 paused the C3PAO audit gate, not your NIST SP 800-171 obligations. See why self-assessment raises risk and how mock assessments help."
 image: "images/posts/09-18-2026/blog.jpg"
 date: 2026-07-23
 categories: ["CMMC Fundamentals", "Assessment Prep"]
