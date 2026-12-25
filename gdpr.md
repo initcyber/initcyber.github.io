@@ -34,18 +34,18 @@ bodyClass: page-interior
   <h3>Personal Data We Collect</h3>
   <p>Init Cyber collects the following categories of personal data:</p>
   <ul class="interior-list">
-    <li><strong>Analytics data:</strong> IP addresses (anonymized), browser type, device information, pages visited, and session duration — collected through Google Analytics</li>
-    <li><strong>Contact details collected automatically by Google:</strong> Email address, phone number, name, and postal address detected on our pages, including details you enter into our contact form</li>
-    <li><strong>Contact form data:</strong> Company name, email address, and compliance-related information you voluntarily provide when submitting an inquiry</li>
-    <li><strong>Preference data:</strong> Dark mode setting stored in your browser's local storage (never transmitted to our servers)</li>
+    <li><strong>Analytics data:</strong> IP addresses (anonymized), browser type, device information, pages visited, and session duration — collected through Google Analytics, only if you accept</li>
+    <li><strong>Contact details collected automatically by Google:</strong> Email address, phone number, name, and postal address detected on our pages, including details you enter into our contact form, only if you accept</li>
+    <li><strong>Contact form data:</strong> Name, company name, email address, phone number, and compliance-related information you voluntarily provide when submitting an inquiry</li>
+    <li><strong>Preference data:</strong> Dark mode setting and privacy choice stored in your browser's local storage (never transmitted to our servers)</li>
   </ul>
 </div>
 
 <div class="interior-section">
   <h3>Legal Basis for Processing</h3>
   <ul class="interior-list">
-    <li><strong>Legitimate Interest:</strong> We process analytics data based on our legitimate interest in understanding website usage and improving our services</li>
-    <li><strong>Consent:</strong> Contact form submissions are processed based on your voluntary consent when you submit the form</li>
+    <li><strong>Consent (analytics and Google contact detail collection):</strong> We process this data only if you accept in our privacy banner. You may withdraw your consent at any time</li>
+    <li><strong>Consent (contact form):</strong> Contact form submissions are processed based on your voluntary consent when you submit the form</li>
   </ul>
 </div>
 
@@ -58,25 +58,28 @@ bodyClass: page-interior
     <li><strong>Right to Erasure:</strong> You may request deletion of your personal data, subject to any legal retention obligations</li>
     <li><strong>Right to Restrict Processing:</strong> You may request that we limit how we process your data</li>
     <li><strong>Right to Data Portability:</strong> You may request your personal data in a structured, machine-readable format</li>
-    <li><strong>Right to Object:</strong> You may object to processing based on legitimate interest, including analytics</li>
+    <li><strong>Right to Object:</strong> You may object to processing of your personal data in certain circumstances</li>
+    <li><strong>Right to Withdraw Consent:</strong> You may withdraw consent at any time, including through the "Privacy Choices" link at the bottom of any page. This does not affect processing that took place before you withdrew it</li>
   </ul>
   <p>To exercise any of these rights, contact us at <a href="mailto:info@initcyber.com">info@initcyber.com</a>. We will respond to your request within 30 days.</p>
 </div>
 
 <div class="interior-section">
   <h3>Third-Party Data Sharing</h3>
-  <p>We share data with <strong>Google Analytics</strong> for website analytics purposes. Google processes this data in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. Our Google tag also automatically detects contact details on our pages, such as those entered into our contact form, and may send them to Google. Google states that identifying details such as email addresses and phone numbers are hashed using SHA256, while country, state, city, and postal code are not. Google may match them with other data it holds for measurement, conversion attribution, and advertising features such as audience matching. No personal data is sold to or shared with any other third party.</p>
+  <p><strong>Formspree</strong> processes contact form submissions for us and delivers them to us. See <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener">Formspree's Privacy Policy</a>.</p>
+  <p>If you accept in our privacy banner, we share data with <strong>Google Analytics</strong> for website analytics purposes. Google processes this data in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. With the same consent, our Google tag also automatically detects contact details on our pages, such as those entered into our contact form, and may send them to Google. Google states that identifying details such as email addresses and phone numbers are hashed using SHA256, while country, state, city, and postal code are not. Google may match them with other data it holds for measurement, conversion attribution, and advertising features such as audience matching. No personal data is sold to or shared with any other third party, except as required by law.</p>
 </div>
 
 <div class="interior-section">
   <h3>International Data Transfers</h3>
   <p>Google Analytics data, including contact details collected automatically by Google, may be transferred to and processed in countries outside the EEA, including the United States. Google relies on Standard Contractual Clauses and other approved transfer mechanisms to ensure adequate data protection during these transfers.</p>
+  <p>Contact form submissions are processed by Formspree and may also be transferred to and processed in the United States.</p>
 </div>
 
 <div class="interior-section">
-  <h3>Opting Out of Analytics</h3>
-  <p>You may opt out of Google Analytics tracking by installing the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Opt-out Browser Add-on</a>.</p>
-  <p>To avoid the automatic collection of contact details described above, please email or call us instead of using the contact form.</p>
+  <h3>Declining or Withdrawing Consent</h3>
+  <p>If you decline in our privacy banner, the Google tag does not load. To change your choice at any time, use the "Privacy Choices" link at the bottom of any page.</p>
+  <p>You may also opt out of Google Analytics tracking by installing the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Opt-out Browser Add-on</a>.</p>
 </div>
 
 <div class="interior-section">

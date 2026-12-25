@@ -9,7 +9,7 @@ bodyClass: page-interior
 <div class="interior-section">
   <h2>Privacy Policy</h2>
   <p><strong>Effective Date:</strong> December 2026</p>
-  <p>This Privacy Policy describes how Init Cyber, LLC ("Init Cyber," "we," "us," or "our") collects, uses, and protects information when you visit our website at <strong>initcyber.com</strong>. By using this website, you consent to the practices described in this policy.</p>
+  <p>This Privacy Policy describes how Init Cyber, LLC ("Init Cyber," "we," "us," or "our") collects, uses, and protects information when you visit our website at <strong>initcyber.com</strong>.</p>
 </div>
 
 <div class="interior-section">
@@ -17,32 +17,32 @@ bodyClass: page-interior
   <p>Init Cyber is a static website. We do not require user accounts, passwords, or login credentials. We do not host a commenting system. The information we collect is limited to the following:</p>
 
   <h4 style="margin-top: 24px;">Contact Form Submissions</h4>
-  <p>When you submit information through our contact or discovery form, we collect the data you provide, which may include your company name, contact email, and information about your compliance posture. This information is used solely to respond to your inquiry and evaluate how we may be able to assist your organization.</p>
+  <p>When you submit information through our contact or discovery form, we collect the data you provide, which may include your name, company name, email address, phone number, and information about your compliance posture. Our form is processed by Formspree, a third-party form service, which receives your submission and delivers it to us. See <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener">Formspree's Privacy Policy</a>. We use this information to respond to your inquiry and evaluate how we may be able to assist your organization.</p>
 
   <h4 style="margin-top: 24px;">Analytics Data</h4>
-  <p>We use Google Analytics to understand how visitors interact with our website. Google Analytics collects information such as your IP address (anonymized), browser type, device type, pages visited, and time spent on the site. This data is used to improve our website and is processed by Google in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. You may opt out of Google Analytics tracking by installing the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Opt-out Browser Add-on</a>.</p>
+  <p>If you accept in our privacy banner, we use Google Analytics to understand how visitors interact with our website. Google Analytics collects information such as your IP address (anonymized), browser type, device type, pages visited, and time spent on the site. This data is used to improve our website and is processed by Google in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. You may opt out of Google Analytics tracking by installing the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Opt-out Browser Add-on</a>.</p>
 
   <h4 style="margin-top: 24px;">Contact Details Collected Automatically by Google</h4>
-  <p>Our Google tag is set to automatically detect contact details on our pages, such as an email address, phone number, name, or postal address that you enter into our contact form. These details may be sent to Google. Google states that identifying details such as email addresses and phone numbers are hashed (converted to a coded value) using SHA256, and that country, state, city, and ZIP code are not hashed. Google may match this information with other data it holds to improve measurement, attribute conversions, and support advertising features such as audience matching. If you do not want your details collected this way, please email or call us instead of using the contact form.</p>
+  <p>If you accept in our privacy banner, our Google tag automatically detects contact details on our pages, such as an email address, phone number, name, or postal address that you enter into our contact form. These details may be sent to Google. Google states that identifying details such as email addresses and phone numbers are hashed (converted to a coded value) using SHA256, and that country, state, city, and ZIP code are not hashed. Google may match this information with other data it holds to improve measurement, attribute conversions, and support advertising features such as audience matching. If you decline, the Google tag does not load and Google does not collect these details through it. You can change your choice at any time using the "Privacy Choices" link at the bottom of any page.</p>
 
   <h4 style="margin-top: 24px;">Local Storage</h4>
-  <p>We use your browser's local storage to remember your dark mode preference. This data is stored entirely on your device and is never transmitted to our servers.</p>
+  <p>We use your browser's local storage to remember your dark mode preference and your privacy choice. This data is stored entirely on your device and is never transmitted to our servers.</p>
 </div>
 
 <div class="interior-section">
   <h3>How We Use Your Information</h3>
   <ul class="interior-list">
     <li>To respond to inquiries submitted through our contact form</li>
-    <li>To analyze website traffic and improve user experience</li>
-    <li>To measure how visitors and inquiries reach us, including by matching contact details with Google's data</li>
-    <li>To remember your display preferences (dark mode)</li>
+    <li>With your consent, to analyze website traffic and improve user experience</li>
+    <li>With your consent, to measure how visitors and inquiries reach us, including by matching contact details with Google's data</li>
+    <li>To remember your dark mode preference and privacy choice</li>
   </ul>
-  <p>We do not sell, trade, or otherwise transfer your personal information to third parties, except as described in this policy (Google Analytics and the automatic collection of contact details by Google) or as required by law.</p>
+  <p>We do not sell, trade, or otherwise transfer your personal information to third parties, except as described in this policy (Formspree, and with your consent, Google) or as required by law.</p>
 </div>
 
 <div class="interior-section">
   <h3>Cookies</h3>
-  <p>Google Analytics may set cookies on your browser to track website usage. Init Cyber's website does not set first-party cookies. Your dark mode preference is stored using browser local storage, which is not a cookie and is not accessible to any third party.</p>
+  <p>If you accept in our privacy banner, Google Analytics sets cookies on your browser, including first-party cookies on our domain, to measure website usage. If you decline, these cookies are not set. Your dark mode preference and privacy choice are stored using browser local storage, which is not a cookie and is not accessible to any third party.</p>
 </div>
 
 <div class="interior-section">

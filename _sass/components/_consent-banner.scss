@@ -1,0 +1,52 @@
+.consent-banner {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 300;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 16px 32px;
+  padding: 16px 20px;
+  background: $primary;
+  color: #ffffff;
+  border-top: 2px solid $secondary-container;
+
+  &[hidden] { display: none; }
+  &:focus { outline: none; }
+  p { margin: 0; max-width: 760px; font-size: 14px; line-height: 1.5; }
+  a { color: $secondary-container; text-decoration: underline; }
+}
+
+.consent-banner-actions {
+  display: flex;
+  gap: 12px;
+
+  // Same weight for both choices
+  button {
+    min-width: 120px;
+    padding: 12px 20px;
+    background: #ffffff;
+    color: $primary;
+    border: 1px solid #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:hover { background: $secondary-container; border-color: $secondary-container; }
+    &:focus-visible { outline: 2px solid $secondary-container; outline-offset: 2px; }
+  }
+}
+
+.footer-bottom .footer-privacy-choices {
+  padding: 0;
+  background: none;
+  border: 0;
+  font-size: 13px;
+  color: rgba(255,255,255,0.35);
+  cursor: pointer;
+
+  &:hover { color: rgba(255,255,255,0.7); }
+}
