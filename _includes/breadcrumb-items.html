@@ -1,0 +1,18 @@
+{%- comment -%} Sets crumb_names and crumb_urls (nil when the page has no breadcrumbs). Shared by the visible trail and the JSON-LD. {%- endcomment -%}
+{%- assign crumb_names = nil -%}
+{%- unless page.url == "/" or page.url == "/404.html" -%}
+  {%- assign crumb_names = "Home" | split: "~~" -%}
+  {%- assign crumb_urls = "/" | split: "~~" -%}
+  {%- if page.collection == "posts" or page.url contains "/blog/" -%}
+    {%- assign crumb_names = crumb_names | push: "Blog" -%}
+    {%- assign crumb_urls = crumb_urls | push: "/blog/" -%}
+  {%- endif -%}
+  {%- if paginator.page > 1 -%}
+    {%- assign last_name = "Page " | append: paginator.page -%}
+    {%- assign crumb_names = crumb_names | push: last_name -%}
+    {%- assign crumb_urls = crumb_urls | push: page.url -%}
+  {%- elsif page.url != "/blog/" -%}
+    {%- assign crumb_names = crumb_names | push: page.title -%}
+    {%- assign crumb_urls = crumb_urls | push: page.url -%}
+  {%- endif -%}
+{%- endunless -%}

@@ -1,0 +1,104 @@
+{%- comment -%} One JSON-LD graph per page. Only state facts that are visible on the site. {%- endcomment -%}
+{%- assign home = "/" | absolute_url -%}
+{%- assign org_id = home | append: "#organization" -%}
+{%- assign person_id = home | append: "about/#justin-johnson" -%}
+{%- assign page_url = page.url | absolute_url -%}
+{%- assign show_person = false -%}
+{%- if page.layout == "about-page" or page.collection == "posts" -%}{%- assign show_person = true -%}{%- endif -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": {{ org_id | jsonify }},
+      "name": "Init Cyber",
+      "legalName": "Init Cyber, LLC",
+      "url": {{ home | jsonify }},
+      "logo": {{ site.logo | absolute_url | jsonify }},
+      "image": {{ site.social_image | absolute_url | jsonify }},
+      "slogan": {{ site.tagline | jsonify }},
+      "description": "CyberAB-authorized C3PAO delivering official CMMC assessments and advisory services for the Defense Industrial Base.",
+      "telephone": "+1-{{ site.data.contact.phone }}",
+      "email": "info@initcyber.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "225 Reformation Pkwy Ste 200",
+        "addressLocality": "Canton",
+        "addressRegion": "GA",
+        "postalCode": "30114",
+        "addressCountry": "US"
+      },
+      "areaServed": { "@type": "Country", "name": "United States" },
+      {% if show_person %}"founder": { "@id": {{ person_id | jsonify }} },{% endif %}
+      "sameAs": ["https://www.linkedin.com/company/initcyber"]
+    }
+    {%- if page.url == "/" -%},
+    {
+      "@type": "WebSite",
+      "@id": {{ home | append: "#website" | jsonify }},
+      "url": {{ home | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "publisher": { "@id": {{ org_id | jsonify }} }
+    }
+    {%- endif -%}
+    {%- if show_person -%},
+    {
+      "@type": "Person",
+      "@id": {{ person_id | jsonify }},
+      "name": "Justin Johnson",
+      "url": {{ "/about/" | absolute_url | jsonify }},
+      {% if page.layout == "about-page" %}
+      "image": {{ "/images/team/bio-photo.jpg" | absolute_url | jsonify }},
+      "jobTitle": "CEO / Owner",
+      "hasCredential": [
+        { "@type": "EducationalOccupationalCredential", "name": "Lead CMMC Certified Assessor (LCCA)" },
+        { "@type": "EducationalOccupationalCredential", "name": "CISSP" },
+        { "@type": "EducationalOccupationalCredential", "name": "PMP" },
+        { "@type": "EducationalOccupationalCredential", "name": "MBA-IT Management" }
+      ],
+      {% endif %}
+      "worksFor": { "@id": {{ org_id | jsonify }} }
+    }
+    {%- endif -%}
+    {%- if page.service_type -%},
+    {
+      "@type": "Service",
+      "@id": {{ page_url | append: "#service" | jsonify }},
+      "name": {{ page.title | jsonify }},
+      "serviceType": {{ page.service_type | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "url": {{ page_url | jsonify }},
+      "areaServed": { "@type": "Country", "name": "United States" },
+      "provider": { "@id": {{ org_id | jsonify }} }
+    }
+    {%- endif -%}
+    {%- if page.collection == "posts" -%},
+    {
+      "@type": "BlogPosting",
+      "@id": {{ page_url | append: "#article" | jsonify }},
+      "headline": {{ page.title | jsonify }},
+      "description": {{ page.description | default: page.excerpt | strip_html | normalize_whitespace | jsonify }},
+      "image": {{ page.image | default: site.social_image | absolute_url | jsonify }},
+      "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+      "articleSection": {{ page.categories | jsonify }},
+      "url": {{ page_url | jsonify }},
+      "mainEntityOfPage": {{ page_url | jsonify }},
+      "author": { "@id": {{ person_id | jsonify }} },
+      "publisher": { "@id": {{ org_id | jsonify }} }
+    }
+    {%- endif -%}
+    {%- include breadcrumb-items.html -%}
+    {%- if crumb_names -%},
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {%- for name in crumb_names -%}
+        { "@type": "ListItem", "position": {{ forloop.index }}, "name": {{ name | jsonify }}, "item": {{ crumb_urls[forloop.index0] | absolute_url | jsonify }} }{% unless forloop.last %},{% endunless %}
+        {%- endfor -%}
+      ]
+    }
+    {%- endif %}
+  ]
+}
+</script>

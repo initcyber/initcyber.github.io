@@ -1,0 +1,10 @@
+{%- include breadcrumb-items.html -%}
+{%- if crumb_names -%}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol class="container">
+    {% for name in crumb_names %}
+    <li>{% if forloop.last %}<span aria-current="page">{{ name | escape_once }}</span>{% else %}<a href="{{ crumb_urls[forloop.index0] | relative_url }}">{{ name }}</a>{% endif %}</li>
+    {% endfor %}
+  </ol>
+</nav>
+{%- endif -%}
