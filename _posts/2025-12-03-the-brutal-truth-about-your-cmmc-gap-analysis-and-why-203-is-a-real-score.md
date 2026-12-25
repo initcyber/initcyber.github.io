@@ -61,6 +61,6 @@ A gap analysis isn’t just a test; it’s a to-do list. Once you have your brut
 
 If you are serious about keeping your DoD contracts, you need to stop assuming you are secure and start proving it.
 
-Visit our **[SPRS Calculator](https://initcyber.com/sprs-calculator/)**. Go through the 110 controls. Be honest. If your score is negative, that’s fine. But you can’t fix what you don’t measure.
+Go through the 110 controls. Be honest. If your score is negative, that’s fine. But you can’t fix what you don’t measure.
 
 Get your number. Then let’s get to work.

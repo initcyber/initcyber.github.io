@@ -2,7 +2,7 @@ baseurl: '/'
 permalink: /:year/:month/:day/:title/
 url: 'https://initcyber.com'
 title: 'Init Cyber'
-tagline: 'CMMC Compliance Made Simple'
+tagline: 'Start Secure.'
 lang: 'en-US'
 description: 'CMMC consulting and compliance services for defense contractors. C3PAO certified assessments and expertise.'
 hero_image: "images/hero-bg.jpeg"
@@ -18,22 +18,12 @@ header_logo:
   desktop_height: "44px"
   desktop_width: "auto"
 
-collections:
-  team:
-    output: true
-
 defaults:
   - scope:
       path: ""
       type: "posts"
     values:
       layout: "post"
-  - scope:
-      path: ""
-      type: "team"
-    values:
-      layout: "team"
-      sitemap: false
   - scope:
       path: "assets/docs"
     values:
@@ -63,3 +53,4 @@ exclude:
   - LICENSE.md
   - LICENSE
   - README.md
+  - CLAUDE.md

@@ -8,7 +8,7 @@ bodyClass: page-interior
 
 <div class="interior-section">
   <h2>Privacy Policy</h2>
-  <p><strong>Effective Date:</strong> June 2026</p>
+  <p><strong>Effective Date:</strong> December 2026</p>
   <p>This Privacy Policy describes how Init Cyber, LLC ("Init Cyber," "we," "us," or "our") collects, uses, and protects information when you visit our website at <strong>initcyber.com</strong>. By using this website, you consent to the practices described in this policy.</p>
 </div>
 
@@ -22,6 +22,9 @@ bodyClass: page-interior
   <h4 style="margin-top: 24px;">Analytics Data</h4>
   <p>We use Google Analytics to understand how visitors interact with our website. Google Analytics collects information such as your IP address (anonymized), browser type, device type, pages visited, and time spent on the site. This data is used to improve our website and is processed by Google in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. You may opt out of Google Analytics tracking by installing the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Opt-out Browser Add-on</a>.</p>
 
+  <h4 style="margin-top: 24px;">Contact Details Collected Automatically by Google</h4>
+  <p>Our Google tag is set to automatically detect contact details on our pages, such as an email address, phone number, name, or postal address that you enter into our contact form. These details may be sent to Google. Google states that identifying details such as email addresses and phone numbers are hashed (converted to a coded value) using SHA256, and that country, state, city, and ZIP code are not hashed. Google may match this information with other data it holds to improve measurement, attribute conversions, and support advertising features such as audience matching. If you do not want your details collected this way, please email or call us instead of using the contact form.</p>
+
   <h4 style="margin-top: 24px;">Local Storage</h4>
   <p>We use your browser's local storage to remember your dark mode preference. This data is stored entirely on your device and is never transmitted to our servers.</p>
 </div>
@@ -31,9 +34,10 @@ bodyClass: page-interior
   <ul class="interior-list">
     <li>To respond to inquiries submitted through our contact form</li>
     <li>To analyze website traffic and improve user experience</li>
+    <li>To measure how visitors and inquiries reach us, including by matching contact details with Google's data</li>
     <li>To remember your display preferences (dark mode)</li>
   </ul>
-  <p>We do not sell, trade, or otherwise transfer your personal information to third parties, except as described in this policy (Google Analytics) or as required by law.</p>
+  <p>We do not sell, trade, or otherwise transfer your personal information to third parties, except as described in this policy (Google Analytics and the automatic collection of contact details by Google) or as required by law.</p>
 </div>
 
 <div class="interior-section">
@@ -48,7 +52,7 @@ bodyClass: page-interior
 
 <div class="interior-section">
   <h3>Data Retention</h3>
-  <p>Contact form submissions are retained only as long as necessary to respond to your inquiry and evaluate a potential engagement. Analytics data is retained according to Google Analytics' default retention settings.</p>
+  <p>Contact form submissions are retained only as long as necessary to respond to your inquiry and evaluate a potential engagement. Analytics data, including contact details collected automatically by Google, is retained according to our Google Analytics retention settings.</p>
 </div>
 
 <div class="interior-section">
