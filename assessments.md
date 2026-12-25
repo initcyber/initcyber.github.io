@@ -9,7 +9,7 @@ bodyClass: page-interior
 
 <div class="interior-section">
   <h2>Official CMMC Level 2 Certification Assessments</h2>
-  <p>CMMC Level 2 certification requires an assessment conducted by a Cyber-AB authorized Third-Party Assessment Organization. As an authorized C3PAO led by a Lead Certified CMMC Assessor, Init Cyber conducts official assessments that produce binding results DoD accepts. Our findings are objective, our process is rigorous, and we believe our warfighters deserve an assessor who takes that responsibility as seriously as they do.</p>
+  <p>CMMC Level 2 certification requires an assessment conducted by a Cyber-AB authorized Third-Party Assessment Organization. As an authorized C3PAO led by a Lead CMMC Certified Assessor, Init Cyber conducts official assessments that produce binding results DoD accepts. Our findings are objective, our process is rigorous, and we believe our warfighters deserve an assessor who takes that responsibility as seriously as they do.</p>
 </div>
 
 <div class="interior-cards-grid">
@@ -59,7 +59,7 @@ bodyClass: page-interior
     <li>Objective evidence documentation for every determination</li>
     <li>Validated SPRS score for DFARS 252.204-7019 reporting</li>
     <li>POA&amp;M eligibility determination for any Not Met findings</li>
-    <li>Direct access to your Lead Certified CMMC Assessor throughout the engagement</li>
+    <li>Direct access to your Lead CMMC Certified Assessor throughout the engagement</li>
   </ul>
   <p style="margin-top: 24px;"><a href="/contact/">Schedule a scoping call</a> to discuss your assessment timeline and readiness.</p>
 </div>
