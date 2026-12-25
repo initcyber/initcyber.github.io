@@ -8,3 +8,6 @@ gem "sass-embedded", "~> 1.80"
 gem "jekyll-seo-tag", "~> 2.8"
 gem "jekyll-sitemap", "~> 1.4"
 gem "jekyll-feed", "~> 0.17"
+
+# Ruby 3.4 no longer includes this by default, and Jekyll needs it to build
+gem "bigdecimal"
