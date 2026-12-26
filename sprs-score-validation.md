@@ -20,7 +20,7 @@ bodyClass: page-interior
     <li>A senior official is about to affirm your score and wants an independent check first.</li>
     <li>A prime contractor has asked about your score and you need to be able to support it.</li>
   </ul>
-  <p style="margin-top: 16px;">Haven't self-assessed yet? Start with a <a href="/cmmc-gap-analysis/">gap analysis</a>.</p>
+  <p style="margin-top: 16px;">Haven't self-assessed yet? Try the <a href="/sprs-score-calculator/">SPRS score calculator</a> for a rough number, or start with a <a href="/cmmc-gap-analysis/">gap analysis</a>.</p>
 </div>
 
 <div class="interior-section">
@@ -66,6 +66,9 @@ bodyClass: page-interior
 
 <div class="interior-section">
   <h2>Check the Number Before You Sign</h2>
-  <p>Tell us when you completed your self-assessment and when you need an answer. Please do not include CUI or your SSP in your message.</p>
-  <a href="/contact/" class="btn-hero-cta">REQUEST A SCORE VALIDATION</a>
+  <p>Tell us when you completed your self-assessment and when you need an answer. Please do not include CUI or your SSP in your booking or message.</p>
+  <div class="interior-actions">
+    <a href="{{ site.data.contact.booking_url }}" class="btn-hero-cta">BOOK A 20-MINUTE CALL</a>
+    <a href="/contact/" class="btn-hero-primary">REQUEST A SCORE VALIDATION</a>
+  </div>
 </div>

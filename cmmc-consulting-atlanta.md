@@ -68,6 +68,9 @@ bodyClass: page-interior
 
 <div class="interior-section">
   <h2>Let's Talk About Your Shop</h2>
-  <p>Tell us where you are and what you make, in general terms. Please do not include CUI in your message.</p>
-  <a href="/contact/" class="btn-hero-cta">SCHEDULE A CONSULTATION</a>
+  <p>Tell us where you are and what you make, in general terms. Please do not include CUI in your booking or message.</p>
+  <div class="interior-actions">
+    <a href="{{ site.data.contact.booking_url }}" class="btn-hero-cta">BOOK A 20-MINUTE CALL</a>
+    <a href="/contact/" class="btn-hero-primary">SCHEDULE A CONSULTATION</a>
+  </div>
 </div>

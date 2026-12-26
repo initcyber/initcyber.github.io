@@ -2,7 +2,7 @@
 layout: post
 title: "The CMMC Phase 2 Suspension Isn’t a Pass - It’s a Compliance Trap (And How Mock Assessments Protect Your Business)"
 image: "images/posts/09-18-2026/blog.jpg"
-date: 2026-07-23
+date: 2026-09-18
 categories: ["CMMC Fundamentals", "Assessment Prep"]
 ---
 

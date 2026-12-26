@@ -67,6 +67,9 @@ bodyClass: page-interior
 
 <div class="interior-section">
   <h2>Know Where You Stand</h2>
-  <p>Tell us what kind of work you do and what you know about your scope so far. Please do not include CUI in your message.</p>
-  <a href="/contact/" class="btn-hero-cta">REQUEST A GAP ANALYSIS</a>
+  <p>Tell us what kind of work you do and what you know about your scope so far. Please do not include CUI in your booking or message.</p>
+  <div class="interior-actions">
+    <a href="{{ site.data.contact.booking_url }}" class="btn-hero-cta">BOOK A 20-MINUTE CALL</a>
+    <a href="/contact/" class="btn-hero-primary">REQUEST A GAP ANALYSIS</a>
+  </div>
 </div>

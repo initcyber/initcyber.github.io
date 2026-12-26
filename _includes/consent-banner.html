@@ -35,7 +35,7 @@
     document.querySelectorAll('[data-consent-settings]').forEach(function(b) {
       b.addEventListener('click', function() { banner.hidden = false; banner.focus(); });
     });
-    if (!read()) banner.hidden = false;
+    {% unless page.no_tracking %}if (!read()) banner.hidden = false;{% endunless %}
   })();
 </script>
 {% endif %}

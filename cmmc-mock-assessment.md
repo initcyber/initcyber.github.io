@@ -82,6 +82,9 @@ bodyClass: page-interior
 
 <div class="interior-section">
   <h2>Find Out Before It Counts</h2>
-  <p>Tell us about your environment and your timeline. Please do not include CUI in your message.</p>
-  <a href="/contact/" class="btn-hero-cta">REQUEST A MOCK ASSESSMENT</a>
+  <p>Tell us about your environment and your timeline. Please do not include CUI in your booking or message.</p>
+  <div class="interior-actions">
+    <a href="{{ site.data.contact.booking_url }}" class="btn-hero-cta">BOOK A 20-MINUTE CALL</a>
+    <a href="/contact/" class="btn-hero-primary">REQUEST A MOCK ASSESSMENT</a>
+  </div>
 </div>
