@@ -25,7 +25,7 @@ jobs:
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.4' # Keep the same as jekyll.yml
+          ruby-version: '4.1' # Keep the same as jekyll.yml
           bundler-cache: true
       - name: Build with Jekyll
         run: bundle exec jekyll build
