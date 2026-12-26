@@ -8,7 +8,7 @@ bodyClass: page-interior
 
 <div class="interior-section">
   <h2>Work That Actually Matters</h2>
-  <p>Init Cyber is a Cyber-AB authorized C3PAO built around one conviction: the defense supply chain deserves better than checkbox compliance. We're a small, focused team doing serious work: official CMMC assessments and advisory engagements that directly affect the security posture of organizations supporting the warfighter. If that mission resonates with you, we want to hear from you.</p>
+  <p>Init Cyber is a Cyber AB authorized C3PAO built around one conviction: the defense supply chain deserves better than checkbox compliance. We're a small, focused team doing serious work: official CMMC assessments and advisory engagements that directly affect the security posture of organizations supporting the warfighter. If that mission resonates with you, we want to hear from you.</p>
 </div>
 
 <div class="interior-section">

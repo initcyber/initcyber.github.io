@@ -58,3 +58,8 @@ When a C3PAO assessor looks at your Conditional Access configuration, they want 
 Have your policy documentation ready, know what each policy does and why, and be able to walk an assessor through your sign-in logs without hesitation.
 
 If you want a second set of eyes on your CA configuration before an assessment, reach out at [info@initcyber.com](mailto:info@initcyber.com).
+
+**Official Sources**
+
+- [NIST SP 800-171 Rev. 2](https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final): the text of requirement 3.5.3 on multi-factor authentication
+- [Block legacy authentication with Conditional Access](https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-block-legacy-authentication): Microsoft's setup steps

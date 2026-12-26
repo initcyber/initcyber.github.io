@@ -60,3 +60,8 @@ None of these are exotic. They’re all fixable before your assessment if you lo
 The contractors who do well in CMMC assessments are the ones who’ve been operating their security program as if an assessor could show up at any time. Their logs are clean because they’ve been monitoring them. Their documentation is current because they update it when things change. Their people know what’s expected because training isn’t a once-a-year checkbox.
 
 If you’re preparing for an upcoming assessment and want an outside perspective on where your gaps are, that’s exactly what a [mock assessment](/cmmc-mock-assessment/) is for. Reach out at [info@initcyber.com](mailto:info@initcyber.com)
+
+**Official Sources**
+
+- [NIST SP 800-171A](https://csrc.nist.gov/pubs/sp/800/171/a/final): the examine, interview, and test methods for each requirement
+- [32 CFR 170.17](https://www.ecfr.gov/current/title-32/section-170.17): Level 2 certification assessment requirements

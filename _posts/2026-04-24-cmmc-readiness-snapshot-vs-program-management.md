@@ -30,4 +30,9 @@ If you have a C3PAO date within the next six months, you need program management
 
 Both engagements are conducted by a Cyber AB-credentialed Lead CMMC Certified Assessor. Both produce documentation that can be used directly in your CMMC compliance program. Neither is an open-ended retainer – scope is defined upfront and deliverables are specific. Both are available fixed-fee or hourly.
 
+## Official Sources
+
+- [NIST SP 800-171A](https://csrc.nist.gov/pubs/sp/800/171/a/final): the procedures used to assess each requirement
+- [32 CFR 170.24](https://www.ecfr.gov/current/title-32/section-170.24): how requirements are scored
+
 *Not sure which engagement fits your situation? [Book a 20-minute call]({{ site.data.contact.booking_url }}) with Init Cyber.*

@@ -8,7 +8,7 @@ bodyClass: page-interior
 
 <div class="interior-section">
   <h2>Assessment Results Appeals Process</h2>
-  <p>Init Cyber maintains a formal appeals process for Organizations Seeking Certification (OSCs) who dispute the results of a CMMC Level 2 assessment. This process is compliant with ISO/IEC 17020, 32 CFR Part 170, the CMMC Assessment Process (CAP), and the Cyber-AB Code of Professional Conduct. A copy of this policy is available upon request.</p>
+  <p>Init Cyber maintains a formal appeals process for Organizations Seeking Certification (OSCs) who dispute the results of a CMMC Level 2 assessment. This process is compliant with ISO/IEC 17020, 32 CFR Part 170, the CMMC Assessment Process (CAP), and the Cyber AB Code of Professional Conduct. A copy of this policy is available upon request.</p>
 </div>
 
 <div class="interior-section">
@@ -25,7 +25,7 @@ bodyClass: page-interior
     <dt>Malfeasance</dt>
     <dd>Intentional conduct by Init Cyber assessment personnel contrary to CMMC standards, including conducting an assessment outside authorized methods or neglecting to complete a full evidence review.</dd>
     <dt>Unethical Conduct</dt>
-    <dd>Conduct that violates the Cyber-AB Code of Professional Conduct, such as inappropriate use of OSC data or violation of a Non-Disclosure Agreement.</dd>
+    <dd>Conduct that violates the Cyber AB Code of Professional Conduct, such as inappropriate use of OSC data or violation of a Non-Disclosure Agreement.</dd>
   </dl>
   <p>Disagreement with a MET or NOT MET determination is not, by itself, a valid basis for appeal. The appeal must identify a specific error, act of malfeasance, or ethical violation.</p>
 </div>
@@ -74,19 +74,19 @@ bodyClass: page-interior
     </div>
     <div class="interior-card">
       <h3>Within 15 Business Days</h3>
-      <p>OSC may elevate to Cyber-AB if dissatisfied with Init Cyber's decision.</p>
+      <p>OSC may elevate to Cyber AB if dissatisfied with Init Cyber's decision.</p>
     </div>
   </div>
 </div>
 
 <div class="interior-section">
-  <h3>Escalation to the Cyber-AB</h3>
-  <p>If the OSC disagrees with Init Cyber's appeal decision, the OSC may escalate the matter to the Cyber-AB within <strong>15 business days</strong> of receiving Init Cyber's written decision. All appeal decisions rendered by the Cyber-AB are final. Init Cyber will cooperate fully with any Cyber-AB review.</p>
+  <h3>Escalation to the Cyber AB</h3>
+  <p>If the OSC disagrees with Init Cyber's appeal decision, the OSC may escalate the matter to the Cyber AB within <strong>15 business days</strong> of receiving Init Cyber's written decision. All appeal decisions rendered by the Cyber AB are final. Init Cyber will cooperate fully with any Cyber AB review.</p>
 </div>
 
 <div class="interior-section">
   <h3>Corrective Actions</h3>
-  <p>If the reevaluation determines that an error, act of malfeasance, or ethical violation occurred, Init Cyber will implement corrective actions. These may include amendments to the assessment report, retraining of involved personnel, updates to assessment procedures, disciplinary action, or disclosure to the Cyber-AB where required by program rules.</p>
+  <p>If the reevaluation determines that an error, act of malfeasance, or ethical violation occurred, Init Cyber will implement corrective actions. These may include amendments to the assessment report, retraining of involved personnel, updates to assessment procedures, disciplinary action, or disclosure to the Cyber AB where required by program rules.</p>
 </div>
 
 <div class="interior-callout">

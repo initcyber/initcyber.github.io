@@ -2,14 +2,14 @@
 title: "CMMC Level 2 Assessments"
 layout: interior-page
 service_type: "CMMC Level 2 certification assessment"
-description: "Official CMMC Level 2 assessments conducted by a Cyber-AB authorized C3PAO for Defense Industrial Base contractors, Managed Service Providers, and those who sell to or support the United States Government."
+description: "Official CMMC Level 2 assessments conducted by a Cyber AB authorized C3PAO for Defense Industrial Base contractors, Managed Service Providers, and those who sell to or support the United States Government."
 eyebrow: "Services"
 bodyClass: page-interior
 ---
 
 <div class="interior-section">
   <h2>Official CMMC Level 2 Certification Assessments</h2>
-  <p>CMMC Level 2 certification requires an assessment conducted by a Cyber-AB authorized Third-Party Assessment Organization. As an authorized C3PAO led by a Lead CMMC Certified Assessor, Init Cyber conducts official assessments that produce binding results DoD accepts. Our findings are objective, our process is rigorous, and we believe our warfighters deserve an assessor who takes that responsibility as seriously as they do.</p>
+  <p>CMMC Level 2 certification requires an assessment conducted by a Cyber AB authorized Third-Party Assessment Organization. As an authorized C3PAO led by a Lead CMMC Certified Assessor, Init Cyber conducts official CMMC Level 2 certification assessments. Our findings are objective, our process is rigorous, and we believe our warfighters deserve an assessor who takes that responsibility as seriously as they do.</p>
 </div>
 
 <div class="interior-cards-grid">
@@ -41,7 +41,7 @@ bodyClass: page-interior
   <div class="interior-card">
     <div class="interior-card-icon"><span class="material-symbols-outlined">speed</span></div>
     <h3>SPRS Score Determination</h3>
-    <p>Your SPRS score is a direct output of the assessment. Calculated against the 110 controls of NIST SP 800-171 and reported to the Supplier Performance Risk System. </p>
+    <p>Your SPRS score is a direct output of the assessment. It is calculated against the 110 controls of NIST SP 800-171. We submit your results through CMMC eMASS, which sends them to the Supplier Performance Risk System (SPRS).</p>
   </div>
 
   <div class="interior-card">
@@ -57,7 +57,7 @@ bodyClass: page-interior
     <li>Official Final Assessment Report</li>
     <li>Control-by-control findings across all 110 NIST SP 800-171 controls and 320 objectives</li>
     <li>Objective evidence documentation for every determination</li>
-    <li>Validated SPRS score for DFARS 252.204-7019 reporting</li>
+    <li>SPRS score, with your results submitted through CMMC eMASS</li>
     <li>POA&amp;M eligibility determination for any Not Met findings</li>
     <li>Direct access to your Lead CMMC Certified Assessor throughout the engagement</li>
   </ul>

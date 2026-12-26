@@ -30,10 +30,15 @@ Your SSP needs to accurately reflect the controls you have implemented after rem
 
 ## Phase 4: The C3PAO Assessment (1 Week)
 
-The formal assessment is typically five business days. Document review happens in advance. The assessment week covers interviews, technical testing, and evidence review for each in-scope practice. After the assessment, the C3PAO submits findings to the Cyber AB, and the certification determination is issued – typically within a few weeks of the assessment closing.
+The formal assessment is typically five business days. Document review happens in advance. The assessment week covers interviews, technical testing, and evidence review for each in-scope practice. After the assessment, the C3PAO submits the results through CMMC eMASS, which sends them to SPRS, and the certification determination is issued – typically within a few weeks of the assessment closing.
 
 ## What Adds Time
 
 C3PAO scheduling backlogs. Remediation items that depend on vendor action. Scope changes that invalidate earlier documentation work. Leadership approval cycles for policy documents. MSP transitions when your current IT provider cannot support the controls you need. All of these are real and common – building buffer into your timeline is not pessimism, it is planning.
+
+## Official Sources
+
+- [32 CFR 170.17](https://www.ecfr.gov/current/title-32/section-170.17): Level 2 certification assessment requirements
+- [32 CFR 170.21](https://www.ecfr.gov/current/title-32/section-170.21): which gaps can go on a POA&M, and the 180-day limit to close them
 
 *Init Cyber builds realistic timelines into every engagement based on your actual starting posture. Fixed-fee or hourly. [Contact us today](https://initcyber.com/contact/) to see how we can help.*

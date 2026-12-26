@@ -38,4 +38,9 @@ Flow-down is the key concept. If a prime contractor receives CUI and passes any 
 
 Many subcontractors underestimate this. If you manufacture to controlled specifications, support a system that processes CUI, or access any government IT system as part of your work, assume Level 2 applies and verify with your prime.
 
+## Official Sources
+
+- [32 CFR 170.15](https://www.ecfr.gov/current/title-32/section-170.15): Level 1 self-assessment requirements
+- [32 CFR 170.17](https://www.ecfr.gov/current/title-32/section-170.17): Level 2 certification assessment requirements
+
 *Init Cyber provides fixed-fee or hourly CMMC Level 2 gap assessments and program management for DoD prime and subcontractors.*

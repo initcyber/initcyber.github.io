@@ -1,13 +1,12 @@
 ---
-title: "CMMC Level 1 Certification"
-description: "Init Cyber is CMMC Level 1 certified. Follow the steps small DoD contractors take to meet FAR 52.204-21, register in PIEE, and submit a self-assessment."
+title: "CMMC Level 1 Self-Assessment"
+description: "Init Cyber completed its CMMC Level 1 self-assessment. Follow the steps small DoD contractors take to meet FAR 52.204-21, register in PIEE, and submit a self-assessment."
 date: 2025-10-07
-image: "images/posts/10-07-2025/cmmc-level-1-certification.png"
 categories: ["CMMC Fundamentals"]
-excerpt: "As of Today, Init Cyber is now CMMC Level 1 Certified!"
+excerpt: "As of today, Init Cyber has completed its CMMC Level 1 self-assessment!"
 ---
 
-As of Today, Init Cyber is now CMMC Level 1 Certified!
+As of today, Init Cyber has completed its CMMC Level 1 self-assessment!
 
 If your business works with the Department of Defense (DoD), you’ve probably come across the Cybersecurity Maturity Model Certification (CMMC). For many small contractors and subcontractors, the requirement is **CMMC Level 1**.
 
@@ -101,8 +100,8 @@ The process is straightforward:
 
 3. Complete the self-assessment
 
-4. Report your score in SPRS
+4. Submit your results and affirmation in SPRS
 
 5. Maintain compliance
 
-If you’ve already been practicing basic cybersecurity hygiene, you’re well on your way. If you have questions about obtaining or maintaining CMMC level 1, [reach out to us](https://initcyber.com/contact/), we will be happy to help!
+If you’ve already been practicing basic cybersecurity hygiene, you’re well on your way. If you have questions about completing or maintaining your Level 1 self-assessment, [reach out to us](https://initcyber.com/contact/), we will be happy to help!
