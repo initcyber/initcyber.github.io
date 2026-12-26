@@ -35,7 +35,7 @@ This marketplace ensures that all listed assessors and professionals meet string
 
 Understand Your Required CMMC Level: Determine which CMMC maturity level applies to your contracts (often Level 1 or 2).
 
-Conduct a Gap Analysis: Use CCPs to assess your current cybersecurity posture compared to CMMC requirements.
+Conduct a [Gap Analysis](/cmmc-gap-analysis/): Use CCPs to assess your current cybersecurity posture compared to CMMC requirements.
 
 Develop and Implement Policies: Establish needed policies, procedures, and technical safeguards to meet the controls.
 

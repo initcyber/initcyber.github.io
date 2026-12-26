@@ -7,7 +7,7 @@ categories: ["Technical Implementation"]
 excerpt: "*You cannot protect what you have not identified. CUI identification is the foundational step before any other CMMC work makes sense. If you do not know where your CUI is, your SSP boundary is a..."
 ---
 
-*You cannot protect what you have not identified. CUI identification is the foundational step before any other CMMC work makes sense. If you do not know where your CUI is, your SSP boundary is a guess and your gap assessment is measuring the wrong thing.*
+*You cannot protect what you have not identified. CUI identification is the foundational step before any other CMMC work makes sense. If you do not know where your CUI is, your SSP boundary is a guess and your [gap assessment](/cmmc-gap-analysis/) is measuring the wrong thing.*
 
 ## What Counts as CUI
 

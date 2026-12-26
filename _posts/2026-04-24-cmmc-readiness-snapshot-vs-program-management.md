@@ -30,4 +30,4 @@ If you have a C3PAO date within the next six months, you need program management
 
 Both engagements are conducted by a Cyber AB-credentialed Lead CMMC Certified Assessor. Both produce documentation that can be used directly in your CMMC compliance program. Neither is an open-ended retainer – scope is defined upfront and deliverables are specific. Both are available fixed-fee or hourly.
 
-*Not sure which engagement fits your situation? [Contact ](https://initcyber.com/contact/)Init Cyber for a 30-minute scoping call.*
+*Not sure which engagement fits your situation? [Book a 20-minute call]({{ site.data.contact.booking_url }}) with Init Cyber.*
