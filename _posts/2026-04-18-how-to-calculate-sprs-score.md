@@ -33,4 +33,4 @@ A low or negative score may not automatically disqualify a company from contract
 
 If your score is low, submit it accurately with a POA&M that shows a credible remediation plan and timeline. Update the score in SPRS as you close gaps. Assessors and contracting officers will look more favorably at an organization with a -30 score and a substantive plan than one with an unexplained 95 that does not match observed controls.
 
-*Already have a score? [SPRS score validation](/sprs-score-validation/) checks it independently. Init Cyber’s [gap assessments](/cmmc-gap-analysis/) include a projected SPRS score and prioritized POA&M so you know exactly where you stand before your C3PAO date. Fixed-fee or hourly.*
+*Already have a score? [SPRS score validation](/sprs-score-validation/) checks it independently. Init Cyber’s [gap assessments](/cmmc-gap-analysis/) include a projected SPRS score and prioritized POA&M so you know exactly where you stand before your C3PAO date. Fixed fee.*
