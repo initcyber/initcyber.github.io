@@ -47,7 +47,7 @@ bodyClass: page-interior
   <div class="interior-card">
     <div class="interior-card-icon"><span class="material-symbols-outlined">next_plan</span></div>
     <h3>Conditional Certification &amp; POA&amp;M</h3>
-    <p>Where deficiencies exist, we identify which findings are eligible for a Plan of Action &amp; Milestones under CMMC program rules and is documented clearly so you know exactly what must be remediated and by when.</p>
+    <p>Where deficiencies exist, we identify which findings are eligible for a Plan of Action &amp; Milestones under CMMC program rules and document them clearly so you know exactly what must be remediated and by when.</p>
   </div>
 </div>
 
