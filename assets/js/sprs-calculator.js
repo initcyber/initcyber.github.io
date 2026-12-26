@@ -15,7 +15,7 @@
   function plural(n, word) { return n + ' ' + word + (n === 1 ? '' : 's'); }
 
   function update() {
-    var score = 110, noSsp = false;
+    var subtracted = 0, ssp = '';
     var count = { met: 0, partial: 0, notmet: 0, na: 0 };
     var deductions = [];
 
@@ -25,29 +25,37 @@
       var answer = choice.value;
       count[answer]++;
 
-      // An SSP is always required, so N/A gets the same warning as Not Met
+      // The SSP has no point value, but there is no valid score without one
       if (item.hasAttribute('data-ssp')) {
-        if (answer !== 'met') noSsp = true;
+        ssp = answer;
         return;
       }
       var points = answer === 'notmet' ? Number(item.dataset.points)
         : answer === 'partial' ? Number(item.dataset.partial) : 0;
       if (points) {
-        score -= points;
+        subtracted += points;
         deductions.push({ id: item.dataset.id, points: points, partial: answer === 'partial' });
       }
     });
 
     var answered = count.met + count.partial + count.notmet + count.na;
-    var left = items.length - answered;
+    var complete = answered === items.length;
+    var noSsp = ssp === 'notmet';
+    var final = complete && !noSsp;
+    var progress = answered + ' of ' + items.length + ' answered';
 
-    setText('score', score);
-    setText('answered', answered);
-    setText('unanswered', left ? plural(left, 'requirement') + ' not answered yet. No points are subtracted for those, so your final score could be lower.' : '');
+    // The score appears only when every requirement is answered and there is an SSP
+    setText('score', final ? 110 - subtracted : '');
+    setText('status', final ? '' : noSsp ? 'No valid score: SSP required' : 'Incomplete: ' + progress);
+    setText('points', final ? '' : (noSsp && !complete ? progress + '. ' : '') +
+      (complete ? 'Points subtracted: ' : 'Points subtracted so far: ') + subtracted);
+    each('final', function(el) { el.hidden = !final; });
+    each('status', function(el) { el.hidden = final; });
+    each('points', function(el) { el.hidden = final; });
     setText('counts', 'Met: ' + count.met + '. Not Met: ' + (count.notmet + count.partial) +
       (count.partial ? ' (' + count.partial + ' with partial credit)' : '') + '. N/A: ' + count.na + '.');
-    each('unanswered', function(el) { el.hidden = !left; });
     each('ssp', function(el) { el.hidden = !noSsp; });
+    each('ssp-na', function(el) { el.hidden = ssp !== 'na'; });
 
     deductions.sort(function(a, b) { return b.points - a.points; });
     each('deductions', function(el) { el.hidden = !deductions.length; });
