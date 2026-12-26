@@ -3,6 +3,7 @@
   <!-- Google tag (Tag Manager). Loads only after the visitor accepts; see consent-banner.html. -->
   <script>
     function loadGoogleTag() {
+      {% if page.no_tracking %}return; // Never on this page; the choice applies to the rest of the site{% endif %}
       if (window.dataLayer) return;
       window.dataLayer = [{ 'gtm.start': new Date().getTime(), event: 'gtm.js' }];
       var s = document.createElement('script');
@@ -10,6 +11,6 @@
       s.src = 'https://www.googletagmanager.com/gtm.js?id={{ gtm_id }}';
       document.head.appendChild(s);
     }
-    try { if (localStorage.getItem('google-consent') === 'granted') loadGoogleTag(); } catch (e) {}
+    {% unless page.no_tracking %}try { if (localStorage.getItem('google-consent') === 'granted') loadGoogleTag(); } catch (e) {}{% endunless %}
   </script>
 {% endif %}

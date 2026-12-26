@@ -1,0 +1,79 @@
+---
+title: "SPRS Score Calculator"
+layout: interior-page
+permalink: /sprs-score-calculator/
+description: "Estimate your NIST SP 800-171 score. Mark all 110 requirements Met, Not Met or N/A and see the points come off, using the DoD scoring method."
+eyebrow: "Free Tool"
+bodyClass: page-interior
+# Keeps Google's tags off this page, so no answers can reach them
+no_tracking: true
+---
+
+<div class="interior-section">
+  <h2>How the Score Works</h2>
+  <p>You start at 110. Each requirement you mark Not Met subtracts 5, 3 or 1 points, so the score can go as low as -203. Choose Met only when every assessment objective for the requirement is satisfied and you have the evidence to show it. N/A counts the same as Met.</p>
+  <p>Point values come from <a href="https://www.ecfr.gov/current/title-32/section-170.24">32 CFR 170.24</a> and the <a href="https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/NIST-SP-800-171-Assessment-Methodology-Version-1.2.1-6.24.2020.pdf">DoD Assessment Methodology</a>. The requirements are from NIST SP 800-171 Revision 2.</p>
+</div>
+
+<div class="interior-callout">
+  <h3>Unofficial Estimate. Do Not Enter CUI.</h3>
+  <p>This tool gives you an unofficial estimate. It is not an assessment by Init Cyber, and nothing goes to SPRS. Your answers are not sent or stored: they stay on this page and are gone when you reload or close it. Don't enter Controlled Unclassified Information (CUI) here or anywhere else on this site.</p>
+</div>
+
+<noscript><p><strong>The calculator needs JavaScript. You can still read each requirement and its point value below.</strong></p></noscript>
+
+<div class="sprs-calc" id="sprs-calc">
+  {% for f in site.data.sprs_requirements %}
+  <div class="interior-section">
+    <h2>{{ f.family }}</h2>
+    <ul class="sprs-list">
+      {% for r in f.requirements %}
+      <li>
+        <fieldset data-id="{{ r.id }}" data-points="{{ r.points }}"{% if r.partial %} data-partial="{{ r.partial }}"{% endif %}{% if r.ssp %} data-ssp{% endif %}>
+          <legend><strong>{{ r.id }}</strong> {{ r.text }} <span class="sprs-points">{% if r.ssp %}No point value{% elsif r.partial %}{{ r.partial }} or {{ r.points }} points{% elsif r.points == 1 %}1 point{% else %}{{ r.points }} points{% endif %}</span></legend>
+          {% if r.note %}<p class="sprs-note">{{ r.note }}</p>{% endif %}
+          {% if r.na %}<p class="sprs-note">Don't subtract points if you don't permit {{ r.na }}. Choose N/A, and have a policy and procedure that keeps it from being turned on by accident.</p>{% endif %}
+          <div class="sprs-options">
+            <label><input type="radio" name="r{{ r.id }}" value="met" autocomplete="off"> Met</label>
+            {% if r.partial %}<label><input type="radio" name="r{{ r.id }}" value="partial" autocomplete="off"> {{ r.partial_label }}</label>{% endif %}
+            <label><input type="radio" name="r{{ r.id }}" value="notmet" autocomplete="off"> Not Met</label>
+            <label><input type="radio" name="r{{ r.id }}" value="na" autocomplete="off"> N/A</label>
+          </div>
+        </fieldset>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+
+  <div class="sprs-bar" id="sprs-bar" hidden>
+    <span>Unofficial estimate: <strong data-sprs="score">110</strong></span>
+    <span><span data-sprs="answered">0</span> of 110 answered</span>
+    <a href="#sprs-result">See result</a>
+    <span class="sprs-bar-warning" data-sprs="ssp" hidden>No SSP: the assessment can't be completed</span>
+  </div>
+</div>
+
+<div class="interior-section" id="sprs-result" hidden>
+  <h2>Your Unofficial Estimate</h2>
+  <p class="sprs-score"><strong data-sprs="score">110</strong> out of 110</p>
+  <p class="sprs-warning" role="alert" data-sprs="ssp" hidden><strong>Your assessment can't be completed.</strong> Without a current System Security Plan (requirement 3.12.4), the finding is that "an assessment could not be completed due to incomplete information and noncompliance with 48 CFR 252.204-7012." Every system needs a plan, so N/A doesn't apply here. The number above only shows the points for your other answers.</p>
+  <p data-sprs="unanswered"></p>
+  <p data-sprs="counts"></p>
+  <div data-sprs="deductions" hidden>
+    <h3>Where the Points Came Off</h3>
+    <ul class="interior-list" data-sprs="list"></ul>
+  </div>
+  <p style="margin-top: 24px;"><button type="button" class="btn-hero-primary" id="sprs-clear">CLEAR ALL ANSWERS</button></p>
+</div>
+
+<div class="interior-section">
+  <h2>Check the Number Before You Rely on It</h2>
+  <p>A self-calculated score is only as good as the answers behind it. With <a href="/sprs-score-validation/">SPRS score validation</a>, a C3PAO reviews your plan and evidence and recalculates the score. Not sure what you need? Book a free 20-minute call. Please do not include CUI in your booking.</p>
+  <div class="interior-actions">
+    <a href="{{ site.data.contact.booking_url }}" class="btn-hero-cta">BOOK A 20-MINUTE CALL</a>
+    <a href="/sprs-score-validation/" class="btn-hero-primary">SPRS SCORE VALIDATION</a>
+  </div>
+</div>
+
+<script src="{{ '/assets/js/sprs-calculator.js' | relative_url }}"></script>

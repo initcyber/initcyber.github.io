@@ -213,6 +213,12 @@
     h4 { color: #ffffff; }
   }
 
+  .sidebar-search-status, .sidebar-search-results span { color: rgba(255,255,255,0.6); }
+  .sidebar-search-results {
+    li { border-bottom-color: rgba(255,255,255,0.08); }
+    a { color: #ffffff; &:hover { color: $secondary-container; } }
+  }
+
   .sidebar-categories li {
     border-bottom-color: rgba(255,255,255,0.08);
     a { color: rgba(255,255,255,0.6); &:hover { color: $secondary-container; } }

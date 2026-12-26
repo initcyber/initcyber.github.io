@@ -81,6 +81,13 @@
   }
 }
 
+// Buttons at the end of a page
+.interior-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
 // Definition list
 .interior-defs {
   margin: 16px 0 0;

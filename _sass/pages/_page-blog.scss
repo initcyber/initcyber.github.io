@@ -162,6 +162,7 @@
 
       input {
         flex: 1;
+        min-width: 0;
         padding: 10px 14px;
         border: 1px solid $line;
         border-radius: 4px;
@@ -182,6 +183,23 @@
 
         &:hover { background: $accent-dark; }
       }
+    }
+
+    .sidebar-search-status {
+      margin: 12px 0 0;
+      font-size: 14px;
+
+      &:empty { display: none; }
+    }
+
+    .sidebar-search-results {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+
+      li { padding: 10px 0; border-bottom: 1px solid $line; font-size: 14px; }
+      a { display: block; font-weight: 600; }
+      span { font-size: 13px; color: $on-surface-variant; }
     }
 
     .sidebar-categories {

@@ -17,7 +17,7 @@ A score of 110 means all 110 requirements are fully implemented. Scores below 0 
 
 ## How the Point Deductions Work
 
-DoD’s scoring methodology assigns each of the 110 requirements a weight of 1, 3, or 5 points based on risk. Requirements that are not implemented deduct their full point value. Requirements that are partially implemented also deduct their full value – partial credit is not given in the standard methodology.
+DoD’s scoring methodology assigns each of the 110 requirements a weight of 1, 3, or 5 points based on risk. Requirements that are not implemented deduct their full point value. Requirements that are partially implemented also deduct their full value, with two exceptions. Multi-factor authentication (3.5.3) deducts 3 points instead of 5 if it covers only remote and privileged users. Encryption that protects CUI (3.13.11) deducts 3 points instead of 5 if it is in use but not FIPS-validated.
 
 This means a small number of high-weight unimplemented controls can significantly drag your score. Multi-factor authentication, audit logging, and incident response planning are among the higher-weighted requirements. Organizations that have not implemented these can find themselves well below zero before accounting for the rest of the gap.
 
@@ -33,4 +33,4 @@ A low or negative score may not automatically disqualify a company from contract
 
 If your score is low, submit it accurately with a POA&M that shows a credible remediation plan and timeline. Update the score in SPRS as you close gaps. Assessors and contracting officers will look more favorably at an organization with a -30 score and a substantive plan than one with an unexplained 95 that does not match observed controls.
 
-*Already have a score? [SPRS score validation](/sprs-score-validation/) checks it independently. Init Cyber’s [gap assessments](/cmmc-gap-analysis/) include a projected SPRS score and prioritized POA&M so you know exactly where you stand before your C3PAO date. Fixed-fee or hourly.*
+*Already have a score? [SPRS score validation](/sprs-score-validation/) checks it independently. Init Cyber’s [gap assessments](/cmmc-gap-analysis/) include a projected SPRS score and prioritized POA&M so you know exactly where you stand before your C3PAO date. Fixed fee.*

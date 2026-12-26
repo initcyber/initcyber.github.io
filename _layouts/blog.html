@@ -80,10 +80,12 @@ bodyClass: "page-blog"
 
         <div class="sidebar-widget">
           <h4>Search</h4>
-          <div class="sidebar-search">
-            <input type="text" placeholder="Search articles..." aria-label="Search articles" />
-            <button type="button" aria-label="Search"><span class="material-symbols-outlined" style="font-size:18px;">search</span></button>
-          </div>
+          <form class="sidebar-search" id="blog-search" role="search" data-index="{{ '/blog/search.json' | relative_url }}">
+            <input type="search" placeholder="Search articles..." aria-label="Search articles" autocomplete="off" />
+            <button type="submit" aria-label="Search"><span class="material-symbols-outlined" style="font-size:18px;">search</span></button>
+          </form>
+          <p class="sidebar-search-status" id="blog-search-status" role="status"></p>
+          <ul class="sidebar-search-results" id="blog-search-results"></ul>
         </div>
 
         <div class="sidebar-widget">
@@ -112,3 +114,5 @@ bodyClass: "page-blog"
     </div>
   </div>
 </div>
+
+<script src="{{ '/assets/js/blog-search.js' | relative_url }}"></script>
