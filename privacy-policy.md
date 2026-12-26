@@ -23,10 +23,7 @@ bodyClass: page-interior
   <p>We use Cal.com, Inc. ("Cal.com") as our scheduling provider. When you follow a booking link on our website, you leave our site and book on Cal.com. Cal.com receives the details you enter there, such as your name, email address, phone number, notes, and chosen meeting time, and shares them with us so we can hold the call. See <a href="https://cal.com/privacy" target="_blank" rel="noopener">Cal.com's Privacy Policy</a>. Please do not include Controlled Unclassified Information (CUI) in your booking.</p>
 
   <h4 style="margin-top: 24px;">Analytics Data</h4>
-  <p>If you accept in our privacy banner, we use Google Analytics to understand how visitors interact with our website. Google Analytics collects information such as your IP address (anonymized), browser type, device type, pages visited, and time spent on the site. This data is used to improve our website and is processed by Google in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. You may opt out of Google Analytics tracking by installing the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Opt-out Browser Add-on</a>.</p>
-
-  <h4 style="margin-top: 24px;">Contact Details Collected Automatically by Google</h4>
-  <p>If you accept in our privacy banner, our Google tag automatically detects contact details on our pages, such as an email address, phone number, name, or postal address that you enter into our contact form. These details may be sent to Google. Google states that identifying details such as email addresses and phone numbers are hashed (converted to a coded value) using SHA256, and that country, state, city, and ZIP code are not hashed. Google may match this information with other data it holds to improve measurement, attribute conversions, and support advertising features such as audience matching. If you decline, the Google tag does not load and Google does not collect these details through it. You can change your choice at any time using the "Privacy Choices" link at the bottom of any page.</p>
+  <p>If you accept in our privacy banner, we use Google Analytics to understand how visitors interact with our website. Google Analytics collects information such as your IP address (anonymized), browser type, device type, pages visited, and time spent on the site. This data is used to improve our website and is processed by Google in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. You may opt out of Google Analytics tracking by installing the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Opt-out Browser Add-on</a>. If you decline, the Google tag does not load. You can change your choice at any time using the "Privacy Choices" link at the bottom of any page.</p>
 
   <h4 style="margin-top: 24px;">Local Storage</h4>
   <p>We use your browser's local storage to remember your dark mode preference and your privacy choice. This data is stored entirely on your device and is never transmitted to our servers.</p>
@@ -38,7 +35,6 @@ bodyClass: page-interior
     <li>To respond to inquiries submitted through our contact form</li>
     <li>To schedule and hold calls you book with us</li>
     <li>With your consent, to analyze website traffic and improve user experience</li>
-    <li>With your consent, to measure how visitors and inquiries reach us, including by matching contact details with Google's data</li>
     <li>To remember your dark mode preference and privacy choice</li>
   </ul>
   <p>We do not sell, trade, or otherwise transfer your personal information to third parties, except as described in this policy (Formspree, Cal.com, and with your consent, Google) or as required by law.</p>
@@ -56,7 +52,7 @@ bodyClass: page-interior
 
 <div class="interior-section">
   <h3>Data Retention</h3>
-  <p>Contact form submissions and booking details are retained by us only as long as necessary to respond to your inquiry and evaluate a potential engagement. Analytics data, including contact details collected automatically by Google, is retained according to our Google Analytics retention settings.</p>
+  <p>Contact form submissions and booking details are retained by us only as long as necessary to respond to your inquiry and evaluate a potential engagement. Analytics data is retained according to our Google Analytics retention settings.</p>
 </div>
 
 <div class="interior-section">
