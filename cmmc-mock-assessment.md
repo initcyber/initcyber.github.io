@@ -10,7 +10,7 @@ bodyClass: page-interior
 
 <div class="interior-section">
   <h2>What Is a CMMC Mock Assessment?</h2>
-  <p>A CMMC mock assessment is a full rehearsal of a Level 2 assessment. Init Cyber, a Cyber-AB authorized C3PAO, reviews your evidence, tests your controls, and interviews your staff, then tells you which of the 110 requirements are Met or Not Met. You find the problems before they count.</p>
+  <p>A CMMC mock assessment is a full rehearsal of a Level 2 assessment. Init Cyber, a Cyber AB authorized C3PAO, reviews your evidence, tests your controls, and interviews your staff, then tells you which of the 110 requirements are Met or Not Met. You find the problems before they count.</p>
 </div>
 
 <div class="interior-section">

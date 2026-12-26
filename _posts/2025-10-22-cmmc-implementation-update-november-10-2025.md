@@ -71,6 +71,6 @@ The era of delay and extensions has ended. CMMC compliance is now a contractual 
 
 - Federal Register for Acquisition Rule details: [https://www.federalregister.gov/](https://www.federalregister.gov/)
 
-- CyberAB – Accredited Assessment Bodies: [https://cyberab.org/](https://cyberab.org/)
+- Cyber AB – Accredited Assessment Bodies: [https://cyberab.org/](https://cyberab.org/)
 
 - USFCR CMMC Final Rule Blog: [https://blogs.usfcr.com/cmmc-final-rule](https://blogs.usfcr.com/cmmc-final-rule)

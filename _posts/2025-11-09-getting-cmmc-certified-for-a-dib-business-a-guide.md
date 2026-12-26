@@ -29,7 +29,7 @@ To find certified CCPs and CCAs, DIB contractors can use the[ Cyber AB Marketpla
 
 – Reach out to certified individuals or organizations to discuss your CMMC certification needs.
 
-This marketplace ensures that all listed assessors and professionals meet stringent qualification and ethical standards required by the CMMC Accreditation Body, giving confidence in their expertise.​
+This marketplace ensures that all listed assessors and professionals meet stringent qualification and ethical standards required by the Cyber AB, giving confidence in their expertise.​
 
 **Tips for Preparing for CMMC Certification**
 

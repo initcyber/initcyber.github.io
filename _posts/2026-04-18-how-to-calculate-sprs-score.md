@@ -33,4 +33,9 @@ A low or negative score may not automatically disqualify a company from contract
 
 If your score is low, submit it accurately with a POA&M that shows a credible remediation plan and timeline. Update the score in SPRS as you close gaps. Assessors and contracting officers will look more favorably at an organization with a -30 score and a substantive plan than one with an unexplained 95 that does not match observed controls.
 
+## Official Sources
+
+- [32 CFR 170.24](https://www.ecfr.gov/current/title-32/section-170.24): the CMMC scoring methodology, including point values and partial credit
+- [NIST SP 800-171 DoD Assessment Methodology, Version 1.2.1](https://www.acq.osd.mil/asda/dpc/cp/cyber/docs/safeguarding/NIST-SP-800-171-Assessment-Methodology-Version-1.2.1-6.24.2020.pdf): the DoD document behind the SPRS score
+
 *Already have a score? [SPRS score validation](/sprs-score-validation/) checks it independently. Init Cyber’s [gap assessments](/cmmc-gap-analysis/) include a projected SPRS score and prioritized POA&M so you know exactly where you stand before your C3PAO date. Fixed fee.*
