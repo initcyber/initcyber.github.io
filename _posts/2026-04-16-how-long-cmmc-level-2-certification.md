@@ -10,7 +10,7 @@ excerpt: "*The realistic answer is 6 to 18 months from a standing start. Where y
 
 ## Why the Range Is So Wide
 
-The timeline is driven almost entirely by the gap between where you are and where you need to be. An organization with a modern M365 environment, basic security hygiene already in place, and two dozen employees can move from gap assessment to C3PAO assessment in four to six months. An organization with legacy systems, no prior NIST 800-171 work, and a complex multi-site environment may realistically need 12 to 18 months.
+The timeline is driven almost entirely by the gap between where you are and where you need to be. An organization with a modern M365 environment, basic security hygiene already in place, and two dozen employees can move from [gap assessment](/cmmc-gap-analysis/) to C3PAO assessment in four to six months. An organization with legacy systems, no prior NIST 800-171 work, and a complex multi-site environment may realistically need 12 to 18 months.
 
 Most small to mid-size defense subcontractors fall somewhere in the middle: six to nine months with focused effort.
 

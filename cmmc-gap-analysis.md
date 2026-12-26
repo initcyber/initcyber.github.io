@@ -2,7 +2,7 @@
 title: "CMMC Gap Analysis / Readiness Review"
 layout: interior-page
 permalink: /cmmc-gap-analysis/
-description: "Find out where you stand on CMMC Level 2. Get a scored review of all 110 requirements, a projected SPRS score, and a prioritized plan to close the gaps."
+description: "A CMMC gap analysis shows where you stand on Level 2: a scored review of all 110 requirements, a projected SPRS score, and a prioritized plan."
 eyebrow: "Services"
 service_type: "CMMC gap analysis and readiness review"
 bodyClass: page-interior

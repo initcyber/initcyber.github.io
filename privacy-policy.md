@@ -19,6 +19,9 @@ bodyClass: page-interior
   <h4 style="margin-top: 24px;">Contact Form Submissions</h4>
   <p>When you submit information through our contact or discovery form, we collect the data you provide, which may include your name, company name, email address, phone number, and information about your compliance posture. Our form is processed by Formspree, a third-party form service, which receives your submission and delivers it to us. See <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener">Formspree's Privacy Policy</a>. We use this information to respond to your inquiry and evaluate how we may be able to assist your organization.</p>
 
+  <h4 style="margin-top: 24px;">Call Scheduling</h4>
+  <p>We use Cal.com, Inc. ("Cal.com") as our scheduling provider. When you follow a booking link on our website, you leave our site and book on Cal.com. Cal.com receives the details you enter there, such as your name, email address, phone number, notes, and chosen meeting time, and shares them with us so we can hold the call. See <a href="https://cal.com/privacy" target="_blank" rel="noopener">Cal.com's Privacy Policy</a>. Please do not include Controlled Unclassified Information (CUI) in your booking.</p>
+
   <h4 style="margin-top: 24px;">Analytics Data</h4>
   <p>If you accept in our privacy banner, we use Google Analytics to understand how visitors interact with our website. Google Analytics collects information such as your IP address (anonymized), browser type, device type, pages visited, and time spent on the site. This data is used to improve our website and is processed by Google in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. You may opt out of Google Analytics tracking by installing the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Opt-out Browser Add-on</a>.</p>
 
@@ -33,11 +36,12 @@ bodyClass: page-interior
   <h3>How We Use Your Information</h3>
   <ul class="interior-list">
     <li>To respond to inquiries submitted through our contact form</li>
+    <li>To schedule and hold calls you book with us</li>
     <li>With your consent, to analyze website traffic and improve user experience</li>
     <li>With your consent, to measure how visitors and inquiries reach us, including by matching contact details with Google's data</li>
     <li>To remember your dark mode preference and privacy choice</li>
   </ul>
-  <p>We do not sell, trade, or otherwise transfer your personal information to third parties, except as described in this policy (Formspree, and with your consent, Google) or as required by law.</p>
+  <p>We do not sell, trade, or otherwise transfer your personal information to third parties, except as described in this policy (Formspree, Cal.com, and with your consent, Google) or as required by law.</p>
 </div>
 
 <div class="interior-section">
@@ -52,7 +56,7 @@ bodyClass: page-interior
 
 <div class="interior-section">
   <h3>Data Retention</h3>
-  <p>Contact form submissions are retained only as long as necessary to respond to your inquiry and evaluate a potential engagement. Analytics data, including contact details collected automatically by Google, is retained according to our Google Analytics retention settings.</p>
+  <p>Contact form submissions and booking details are retained by us only as long as necessary to respond to your inquiry and evaluate a potential engagement. Analytics data, including contact details collected automatically by Google, is retained according to our Google Analytics retention settings.</p>
 </div>
 
 <div class="interior-section">

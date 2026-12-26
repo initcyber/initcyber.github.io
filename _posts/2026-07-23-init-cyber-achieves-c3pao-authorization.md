@@ -21,7 +21,7 @@ Only organizations on the Cyber-AB Marketplace are eligible to conduct assessmen
 
 Init Cyber is led by Justin Johnson, who holds the Lead CMMC Certified Assessor (LCCA) credential — the highest assessor designation issued by Cyber-AB — alongside CISSP and PMP certifications and an MBA in IT Management. The firm was built exclusively to serve the Defense Industrial Base and those who sell to the Government.
 
-Our portfolio covers the full range of what DIB contractors need: gap assessments, System Security Plan (SSP) development, Plan of Action and Milestones (POA&M) remediation support, and official CMMC Level 2 certification assessments. We work across the technology stacks common in the DIB — GCC High, Azure Virtual Desktop, Google Cloud, AWS, on-premises, cloud-native, and hybrid environments — and we have direct experience in DoD acquisition environments.
+Our portfolio covers the full range of what DIB contractors need: [gap assessments](/cmmc-gap-analysis/), System Security Plan (SSP) development, Plan of Action and Milestones (POA&M) remediation support, and official CMMC Level 2 certification assessments. We work across the technology stacks common in the DIB — GCC High, Azure Virtual Desktop, Google Cloud, AWS, on-premises, cloud-native, and hybrid environments — and we have direct experience in DoD acquisition environments.
 
 ## New Website
 

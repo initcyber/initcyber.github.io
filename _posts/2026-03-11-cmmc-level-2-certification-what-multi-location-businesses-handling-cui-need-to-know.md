@@ -139,6 +139,6 @@ Waiting until a contract requires CMMC certification before starting the process
 
 ## Where to Start
 
-If you are operating multiple locations and handling CUI, especially if your teams are printing technical documents, drawings, or specs — the place to start is a clear-eyed gap assessment. You need to know which of your 110 required controls are already in place, which are partially implemented, and which are missing entirely — and you need that picture across every site, not just headquarters.
+If you are operating multiple locations and handling CUI, especially if your teams are printing technical documents, drawings, or specs — the place to start is a clear-eyed [gap assessment](/cmmc-gap-analysis/). You need to know which of your 110 required controls are already in place, which are partially implemented, and which are missing entirely — and you need that picture across every site, not just headquarters.
 
 From there, the path forward is a prioritized remediation plan, a well-documented SSP, and a realistic timeline that accounts for the complexity of your multi-site environment. The organizations that approach this methodically — treating it as an enterprise-wide program rather than an IT project — are the ones that reach certification without surprises.

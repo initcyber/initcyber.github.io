@@ -43,7 +43,7 @@ This question often catches organizations off guard when it comes to Microsoft 3
 
 ## 6. Have you conducted a prior self-assessment or gap analysis?
 
-C3PAOs want to understand how self-aware you are about your own compliance posture. If you have done a gap analysis, that documentation gives the assessor useful context. It also signals that your organization has been actively working toward compliance rather than scrambling to prepare in the 60 days before the assessment date.
+C3PAOs want to understand how self-aware you are about your own compliance posture. If you have done a [gap analysis](/cmmc-gap-analysis/), that documentation gives the assessor useful context. It also signals that your organization has been actively working toward compliance rather than scrambling to prepare in the 60 days before the assessment date.
 
 If you completed a SPRS self-assessment and submitted a score, be prepared to walk through how you arrived at that score. Assessors will compare your self-reported findings against what they observe during the assessment.
 

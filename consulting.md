@@ -48,5 +48,5 @@ bodyClass: page-interior
     <li>Hands-on technical background across security architecture, cloud platforms, and compliance tooling — we speak both the policy language and the engineering language fluently.</li>
     <li>We guide you every step of the way, from greenfield to certification ready.</li>
   </ul>
-  <p style="margin-top: 24px;"><a href="/contact/">Schedule a consultation</a> to discuss your organization's cybersecurity needs.</p>
+  <p style="margin-top: 24px;"><a href="{{ site.data.contact.booking_url }}">Book a 20-minute call</a> to discuss your organization's cybersecurity needs, or <a href="/contact/">send us a message</a>.</p>
 </div>

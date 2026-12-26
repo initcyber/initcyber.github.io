@@ -61,7 +61,7 @@ bodyClass: page-interior
     <li>POA&amp;M eligibility determination for any Not Met findings</li>
     <li>Direct access to your Lead CMMC Certified Assessor throughout the engagement</li>
   </ul>
-  <p style="margin-top: 24px;"><a href="/contact/">Schedule a scoping call</a> to discuss your assessment timeline and readiness.</p>
+  <p style="margin-top: 24px;"><a href="{{ site.data.contact.booking_url }}">Book a 20-minute call</a> to discuss your assessment timeline and scope, or <a href="/contact/">send us a message</a>.</p>
 </div>
 
   <div class="interior-section">
