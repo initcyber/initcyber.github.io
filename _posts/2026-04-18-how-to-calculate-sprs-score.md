@@ -17,7 +17,7 @@ A score of 110 means all 110 requirements are fully implemented. Scores below 0 
 
 ## How the Point Deductions Work
 
-DoD’s scoring methodology assigns each of the 110 requirements a weight of 1, 3, or 5 points based on risk. Requirements that are not implemented deduct their full point value. Requirements that are partially implemented also deduct their full value – partial credit is not given in the standard methodology.
+DoD’s scoring methodology assigns each of the 110 requirements a weight of 1, 3, or 5 points based on risk. Requirements that are not implemented deduct their full point value. Requirements that are partially implemented also deduct their full value, with two exceptions. Multi-factor authentication (3.5.3) deducts 3 points instead of 5 if it covers only remote and privileged users. Encryption that protects CUI (3.13.11) deducts 3 points instead of 5 if it is in use but not FIPS-validated.
 
 This means a small number of high-weight unimplemented controls can significantly drag your score. Multi-factor authentication, audit logging, and incident response planning are among the higher-weighted requirements. Organizations that have not implemented these can find themselves well below zero before accounting for the rest of the gap.
 

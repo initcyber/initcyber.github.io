@@ -44,11 +44,11 @@ bodyClass: page-interior
   <dl class="interior-defs">
     <div>
       <dt>How long does a gap analysis take?</dt>
-      <dd>It depends on your scope and the size of your environment. We confirm a schedule after a scoping call.</dd>
+      <dd>Typically 2 to 4 weeks, depending on how quickly you can provide your evidence.</dd>
     </div>
     <div>
       <dt>How much does it cost?</dt>
-      <dd>We quote each gap analysis based on your scope.</dd>
+      <dd>Most gap analyses for small defense contractors run $3,000 to $6,000, depending on your locations, number of users and how CUI moves through your business. You'll get a fixed price after a free 20-minute call.</dd>
     </div>
     <div>
       <dt>How is this different from a mock assessment?</dt>
