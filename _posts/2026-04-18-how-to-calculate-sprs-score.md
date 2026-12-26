@@ -25,7 +25,7 @@ This means a small number of high-weight unimplemented controls can significantl
 
 Go through each of the 110 NIST 800-171 requirements and mark each as fully implemented, partially implemented, or not implemented. For each that is not fully implemented, note its DoD-assigned point value from the NIST scoring methodology. Subtract those values from 110.
 
-The result is your projected SPRS score. Run the numbers by domain to see where your biggest point losses are concentrated. This tells you where remediation spending will have the highest score impact before your official assessment.
+The result is your projected SPRS score. Use our [SPRS score calculator](/sprs-score-calculator/) to run the numbers and see where your biggest point losses are. This tells you where remediation spending will have the highest score impact before your official assessment.
 
 ## What Happens If Your Score Is Very Low
 

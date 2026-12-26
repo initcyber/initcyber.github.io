@@ -61,6 +61,6 @@ A [gap analysis](/cmmc-gap-analysis/) isn’t just a test; it’s a to-do list. 
 
 If you are serious about keeping your DoD contracts, you need to stop assuming you are secure and start proving it.
 
-Go through the 110 controls. Be honest. If your score is negative, that’s fine. But you can’t fix what you don’t measure.
+Open our [SPRS score calculator](/sprs-score-calculator/) and go through the 110 controls. Be honest. If your score is negative, that’s fine. But you can’t fix what you don’t measure.
 
 Get your number. Then let’s get to work.
