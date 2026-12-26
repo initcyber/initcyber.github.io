@@ -47,18 +47,20 @@ no_tracking: true
   {% endfor %}
 
   <div class="sprs-bar" id="sprs-bar" hidden>
-    <span>Unofficial estimate: <strong data-sprs="score">110</strong></span>
-    <span><span data-sprs="answered">0</span> of 110 answered</span>
+    <span data-sprs="final" hidden>Unofficial estimate: <strong data-sprs="score"></strong></span>
+    <strong data-sprs="status"></strong>
+    <span data-sprs="points"></span>
     <a href="#sprs-result">See result</a>
-    <span class="sprs-bar-warning" data-sprs="ssp" hidden>No SSP: the assessment can't be completed</span>
   </div>
 </div>
 
 <div class="interior-section" id="sprs-result" hidden>
   <h2>Your Unofficial Estimate</h2>
-  <p class="sprs-score"><strong data-sprs="score">110</strong> out of 110</p>
-  <p class="sprs-warning" role="alert" data-sprs="ssp" hidden><strong>Your assessment can't be completed.</strong> Without a current System Security Plan (requirement 3.12.4), the finding is that "an assessment could not be completed due to incomplete information and noncompliance with 48 CFR 252.204-7012." Every system needs a plan, so N/A doesn't apply here. The number above only shows the points for your other answers.</p>
-  <p data-sprs="unanswered"></p>
+  <p class="sprs-score" data-sprs="final" hidden><strong data-sprs="score"></strong> out of 110</p>
+  <p class="sprs-status" data-sprs="status"></p>
+  <p data-sprs="points"></p>
+  <p class="sprs-warning" role="alert" data-sprs="ssp" hidden><strong>Your assessment can't be completed.</strong> Without a current System Security Plan (requirement 3.12.4), the finding is that "an assessment could not be completed due to incomplete information and noncompliance with 48 CFR 252.204-7012."</p>
+  <p data-sprs="ssp-na" hidden>You marked the System Security Plan (3.12.4) N/A. Every system needs a plan, so choose Not Met if you don't have one.</p>
   <p data-sprs="counts"></p>
   <div data-sprs="deductions" hidden>
     <h3>Where the Points Came Off</h3>
