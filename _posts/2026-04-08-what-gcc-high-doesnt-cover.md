@@ -32,19 +32,20 @@ AT.L2-3.2.1 and AT.L2-3.2.2 require that all personnel receive security awarenes
 If your people work in an office, you have physical security requirements. PE.L2-3.10.1 through 3.10.6 cover things like physical access controls, visitor management, monitoring physical access, and protecting CUI from unauthorized physical access.
 
 GCC High is a cloud platform. It has no opinion on whether someone can walk into your server room or sit down at an unlocked workstation.
-(If you don’t need an on prem solution or have every user that operates in GCCH with their own endpoint, why not just go full VDI/SaaS with W365 and inherit all the PE controls from Microsoft!)
+
+Windows 365 can shrink this work, but it doesn’t remove it. You can inherit Microsoft’s physical protections for its data centers. You are still responsible for your own offices, for home offices and other alternate work sites (PE.L2-3.10.6), and for any CUI on paper or on local devices. A laptop that connects to a virtual desktop is out of scope [only if it is configured](https://www.ecfr.gov/current/title-32/section-170.19) so that no CUI is processed, stored, or transmitted on it beyond the keyboard, video, and mouse traffic.
 
 **Risk Assessments**
 
 You need a documented risk assessment process and evidence that you’ve actually run it. That means identifying threats, evaluating likelihood and impact, and making documented decisions about how you’re going to address identified risks. This is a management process, not a technical configuration.
 
-**System and Services Acquisition Controls**
+**Change Control for New Software and Services**
 
-Before you bring new software or services into your environment, you need a process for evaluating them from a security standpoint. That process has to be documented and followed consistently.
+Before you add software or a service, you have to analyze the security impact (CM.L2-3.4.4), then review, approve, and log the change (CM.L2-3.4.3). GCC High won’t do that for you. And if a cloud provider will handle CUI, [DFARS 252.204-7012](https://www.acquisition.gov/dfars/252.204-7012-safeguarding-covered-defense-information-and-cyber-incident-reporting.) requires it to meet security requirements equivalent to the FedRAMP Moderate baseline.
 
 **The Honest Version of This**
 
-GCC High, properly configured, can satisfy a significant portion of your technical Level 2 controls. Done right, it handles a lot of the heavy lifting across AC, IA, SC, and SI domains. But it covers maybe 60 to 70 percent of what an assessor will evaluate, on a good day, and only if the configuration work was done ***correctly**.*
+GCC High, properly configured, can satisfy a significant portion of your technical Level 2 controls. Done right, it handles a lot of the heavy lifting across AC, IA, SC, and SI domains. But it covers only part of what an assessor will evaluate, and only if the configuration work was done ***correctly***.
 
 The rest is policy, process, training, and evidence. That work happens outside the platform and takes longer than most contractors expect.
 

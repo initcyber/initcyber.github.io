@@ -3,10 +3,10 @@ title: "CMMC Level 1 vs Level 2: What’s the Actual Difference for Subcontracto
 description: "CMMC Level 1 or Level 2? Compare the controls, assessment type, and effort for subcontractors, and learn which contract clauses tell you what applies."
 date: 2026-04-14
 categories: ["CMMC Fundamentals"]
-excerpt: "*Level 1 is a 15-control annual self-attestation. Level 2 is a 110-control requirement that most DoD subcontractors handling CUI will need to pass through a Certified Third-Party Assessment..."
+excerpt: "Level 1 is a 15-control annual self-attestation. Level 2 is a 110-control requirement for DoD subcontractors handling CUI. Your contract determines whether you need a Level 2 self-assessment or a C3PAO assessment."
 ---
 
-*Level 1 is a 15-control annual self-attestation. Level 2 is a 110-control requirement that most DoD subcontractors handling CUI will need to pass through a Certified Third-Party Assessment Organization (C3PAO). The gap between the two is significant – in documentation burden, remediation cost, and time to certification.*
+*Level 1 is a 15-control annual self-attestation. Level 2 is a 110-control requirement for DoD subcontractors handling CUI. Your contract determines whether you need a Level 2 self-assessment or an assessment by a Certified Third-Party Assessment Organization (C3PAO). The gap between the two is significant – in documentation burden, remediation cost, and time to certification.*
 
 ## What Is CMMC Level 1?
 
@@ -18,7 +18,7 @@ Level 1 is self-attested annually. You document your implementation, a senior of
 
 CMMC Level 2 aligns directly to NIST SP 800-171 Rev 2 – all 110 security requirements across 14 domains. It applies to any contractor or subcontractor whose work involves CUI: technical specifications, controlled drawings, export-controlled data, military design documents, and similar sensitive material.
 
-For most contractors, Level 2 requires a triennial assessment by a C3PAO credentialed by the Cyber AB. Some lower-risk Level 2 programs may allow self-attestation, but if your contracting officer specifies C3PAO assessment in the solicitation, that is what you need.
+Your contract determines whether you need a Level 2 self-assessment or a C3PAO assessment. Either one is repeated every three years. If the solicitation specifies a C3PAO assessment, it has to come from a C3PAO authorized by the Cyber AB.
 
 ## How Do You Know Which Level Applies to You?
 

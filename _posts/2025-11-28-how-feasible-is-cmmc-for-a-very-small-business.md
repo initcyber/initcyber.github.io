@@ -29,7 +29,7 @@ Before spending a dime, determine if you handle Federal Contract Information (FC
 
 3. **Level 3 (Expert):** This is for high-priority programs involving critical CUI and adds protection against advanced threats.
 
-**Note:** Verify your level immediately. Level 1 compliance costs are estimated between $3,000 and $6,000 for small entities, whereas Level 2 can cost significantly more.
+**Note:** Verify your level immediately. Level 2 can cost significantly more than Level 1.
 
 ### 3. Do a gap analysis (find what’s missing)
 
@@ -111,7 +111,7 @@ The most effective way to cut costs is to reduce the number of assets that need 
 
 1. **Level 1:** You must perform a **self-assessment** annually and submit the score to the Supplier Performance Risk System (SPRS).
 
-2. **Level 2:** Most contracts handling CUI will now require a third-party assessment by a C3PAO every three years.
+2. **Level 2:** Your contract determines whether you need a Level 2 self-assessment or a C3PAO assessment. Either one is repeated every three years.
 
 **Critical:** Ensure your self-assessment is accurate; the DOJ can pursue penalties for False Claims if you misrepresent your status.
 
@@ -121,9 +121,9 @@ Security is a habit, not a checklist. Update your SSP whenever you add new softw
 
 ### 14. Track time and cost
 
-1. **Level 1** is very affordable, often costing very small businesses between $3k–$6k largely in time and basic tools.
+1. **Level 1** is the more affordable level. Expect to spend mostly time, plus some basic tools.
 
-2. **Level 2** is an investment; anticipate costs for consultants, assessments, and upgrades, often ranging higher ($50k+) depending on complexity.
+2. **Level 2** is an investment; anticipate costs for consultants, assessments, and upgrades. The total depends on how complex your environment is.
 
 3. Budget for ongoing maintenance, not just the initial fix.
 

@@ -49,4 +49,4 @@ If CUI is showing up in your general business email because that’s where your 
 
 The time to do this work is before you build your GCC High environment, not after.
 
-**If you’re not sure where to start with scoping, that’s the first conversation we have with every client. Reach out at [info@initcyber.com](mailto:info@initcyber.com) or book a call: **[our calendar](https://cal.com/initcyber/cmmc-consultation)**.**
+**If you’re not sure where to start with scoping, that’s the first conversation we have with every client. Reach out at [info@initcyber.com](mailto:info@initcyber.com) or book a call on [our calendar](https://cal.com/initcyber/cmmc-consultation).**

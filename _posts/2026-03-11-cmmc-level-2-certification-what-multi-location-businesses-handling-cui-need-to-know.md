@@ -11,7 +11,7 @@ If your company prints controlled defense information across multiple facilities
 
 If your company works on Department of Defense (DoD) contracts, there is a very good chance you are already handling **Controlled Unclassified Information**,  commonly called CUI. That might be technical drawings, design specs, manufacturing data, or contract documents. And if your team prints any of that material across multiple facilities, you are staring down one of the more complex compliance challenges in the defense industrial base right now: **CMMC Level 2 certification at scale.**
 
-CMMC (the Cybersecurity Maturity Model Certification) is the DoD’s framework for ensuring that contractors are protecting sensitive government information appropriately. As of November 2025, it is no longer optional guidance. It is a contractual requirement. And the stakes are simple: no certification, no DoD contracts.
+CMMC (the Cybersecurity Maturity Model Certification) is the DoD’s framework for ensuring that contractors are protecting sensitive government information appropriately. As of November 2025, it is no longer optional guidance. It is a contractual requirement. And the stakes are simple: if a contract requires a CMMC status, you need that status to win it. Your contract determines whether that means a Level 2 self-assessment or a C3PAO assessment.
 
 ## What Is CMMC Level 2?
 

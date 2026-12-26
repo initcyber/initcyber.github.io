@@ -22,7 +22,7 @@ Level 1 is a lower bar, but it is not a rubber stamp. The 15 practices cover bas
 
 ### CMMC Level 2
 
-Level 2 applies to organizations handling CUI. It aligns to all 110 practices in NIST SP 800-171 Rev 2, organized across 14 domains. Most Level 2 contractors will be required to undergo a triennial assessment conducted by a C3PAO. The difference in preparation effort between Level 1 and Level 2 is substantial. Level 2 requires a documented System Security Plan, active Plans of Action and Milestones for any gaps, evidence collection across all 110 practices, and an environment that an external assessor can walk through and verify.
+Level 2 applies to organizations handling CUI. It aligns to all 110 practices in NIST SP 800-171 Rev 2, organized across 14 domains. Your contract determines whether you need a Level 2 self-assessment or a C3PAO assessment. Either one is repeated every three years. The difference in preparation effort between Level 1 and Level 2 is substantial. Level 2 requires a documented System Security Plan, active Plans of Action and Milestones for any gaps, evidence collection across all 110 practices, and an environment that an assessor can walk through and verify.
 
 ## Q1 2026 (January – March): Establish Your Baseline
 

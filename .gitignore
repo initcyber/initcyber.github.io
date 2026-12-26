@@ -13,6 +13,7 @@ Gemfile.lock
 
 # Local notes for Claude Code
 CLAUDE.md
+.claude/website-notes.md
 
 # Temporary files
 tmp

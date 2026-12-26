@@ -63,7 +63,7 @@ If your Phase II cost proposal doesn’t account for the cost of achieving and m
 
 Separate from CMMC level, the BAA explicitly requires a current NIST SP 800-171 assessment score uploaded to SPRS as a condition of award. This is DFARS 252.240-7997 territory. No active SPRS entry, no award.
 
-This isn’t new regulation… The requirement to conduct and document a 800-171 assessment has existed since 2017. What’s new is the enforcement posture. Contracting officers now have clear language in the solicitation to check SPRS before making an award. Firms that have never submitted an assessment score are now disqualifiable at award, not just technically non-compliant on paper.
+This isn’t new regulation… Contractors handling covered defense information have had to implement 800-171 since the end of 2017, and DoD [added the assessment and SPRS score requirement in November 2020](https://www.govinfo.gov/content/pkg/FR-2020-09-29/html/2020-21123.htm). What’s new is the enforcement posture. Contracting officers now have clear language in the solicitation to check SPRS before making an award. Firms that have never submitted an assessment score are now disqualifiable at award, not just technically non-compliant on paper.
 
 **What This Means for SBIR/STTR Firms Right Now**
 

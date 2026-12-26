@@ -15,7 +15,7 @@ Where companies get sideways is treating CMMC like a technical cleanup effort fo
 
 Before you talk tools, you have to talk obligations. If you do work with the DoD (or you’re in a supply chain that supports it), you’ve probably signed contracts with DFARS 252.204−7012. That clause has required contractors to provide “adequate security” and implement NIST SP 800-171 requirements for years.
 
-CMMC is the enforcement mechanism that validates whether you actually did what DFARS 7012 required. DFARS is the commitment; CMMC is the third party verifying it. If you’ve been signing 7012-covered work without treating 800-171 seriously, the exposure isn’t just an IT inconvenience—it can become a contract, legal, and revenue problem.
+CMMC is the enforcement mechanism that validates whether you actually did what DFARS 7012 required. DFARS is the commitment; CMMC is how DoD checks it, through a [self-assessment](https://www.ecfr.gov/current/title-32/section-170.16) or a [C3PAO assessment](https://www.ecfr.gov/current/title-32/section-170.17), depending on your contract. If you’ve been signing 7012-covered work without treating 800-171 seriously, the exposure isn’t just an IT inconvenience—it can become a contract, legal, and revenue problem.
 
 ### **The “hidden” CUI: you create more than you think**
 

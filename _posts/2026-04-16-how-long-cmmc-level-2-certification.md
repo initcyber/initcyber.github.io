@@ -3,7 +3,7 @@ title: "How Long Does CMMC Level 2 Certification Actually Take"
 description: "CMMC Level 2 certification usually takes 6 to 18 months. See what drives the timeline, how long each phase takes, and where organizations tend to stall."
 date: 2026-04-16
 categories: ["Assessment Prep"]
-excerpt: "*The realistic answer is 6 to 18 months from a standing start. Where you land in that range depends on your current posture, how much remediation you need, and how fast your organization can execute..."
+excerpt: "The realistic answer is 6 to 18 months from a standing start. Where you land in that range depends on your current posture, how much remediation you need, and how fast your organization can execute..."
 ---
 
 *The realistic answer is 6 to 18 months from a standing start. Where you land in that range depends on your current posture, how much remediation you need, and how fast your organization can execute on fixes.*
