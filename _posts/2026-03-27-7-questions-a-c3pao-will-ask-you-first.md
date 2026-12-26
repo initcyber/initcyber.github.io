@@ -15,7 +15,7 @@ Here are the seven questions that come up in nearly every initial engagement, an
 
 This is the foundational question. The C3PAO needs to understand where Controlled Unclassified Information lives, moves, and gets processed in your organization. That means identifying systems, networks, applications, and even people who touch CUI on a regular basis.
 
-A lot of contractors underestimate how broad this can get. If your engineering team uses a shared drive that also stores CUI, that drive is in scope. If a subcontractor receives CUI via email, their handling of that email is in scope. The boundary you draw here determines the size of your assessment, and the C3PAO will scrutinize it.
+A lot of contractors underestimate how broad this can get. If your engineering team uses a shared drive that also stores CUI, that drive is in scope. If you email CUI to a subcontractor, your email system is in scope, and [the CMMC requirement flows down](https://www.ecfr.gov/current/title-32/section-170.23) to them. The boundary you draw here determines the size of your assessment, and the C3PAO will scrutinize it.
 
 ## 2. Do you have a current System Security Plan?
 
@@ -31,7 +31,7 @@ The transmission and storage question often surfaces shadow IT problems. Organiz
 
 ## 4. What does your user access structure look like?
 
-Access control is one of the most frequently cited problem areas in CMMC assessments. The C3PAO will ask how you manage who gets access to CUI systems, how access is provisioned and revoked, and whether least privilege is actually being enforced or just written into a policy document nobody follows.
+In our experience, access control is a common problem area. The C3PAO will ask how you manage who gets access to CUI systems, how access is provisioned and revoked, and whether least privilege is actually being enforced or just written into a policy document nobody follows.
 
 They will also ask about privileged accounts, service accounts, and shared credentials. If your IT team uses a single admin account that three people log into, that is going to come up. Expect questions about multi-factor authentication at this point as well.
 
@@ -58,3 +58,9 @@ The concern here is not that you have open items. Most organizations do. The con
 The first conversation with a C3PAO is not a soft introduction. The answers you give to these questions influence scoping decisions, evidence requests, and the overall trajectory of the assessment. Organizations that walk in with clear, accurate answers to all seven are in a fundamentally different position than those who are working through the answers in real time.
 
 If you are preparing for an assessment and any of these questions would catch you off guard, that is worth addressing before you schedule your kickoff call.
+
+## Official Sources
+
+- [32 CFR 170.17](https://www.ecfr.gov/current/title-32/section-170.17): Level 2 certification assessments, including cloud and other service providers
+- [32 CFR 170.19](https://www.ecfr.gov/current/title-32/section-170.19): asset categories and scope
+- [32 CFR 170.21](https://www.ecfr.gov/current/title-32/section-170.21): which gaps can stay open on a POA&M
