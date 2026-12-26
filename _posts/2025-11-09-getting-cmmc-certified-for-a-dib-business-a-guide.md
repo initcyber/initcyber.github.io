@@ -9,7 +9,7 @@ excerpt: "The Cybersecurity Maturity Model Certification (CMMC) is a mandatory r
 
 The Cybersecurity Maturity Model Certification (CMMC) is a mandatory requirement for Defense Industrial Base (DIB) companies that want to continue working on Department of Defense contracts. It ensures that businesses protect sensitive government data against cybersecurity threats by meeting required maturity levels of cybersecurity practices.
 
-Certification deadlines are approaching, and all DoD contractors must achieve the appropriate CMMC level, typically Level 2, to handle Controlled Unclassified Information (CUI) effectively. This involves implementing technical controls, policies, and undergoing a formal assessment by a certified third-party assessor.​
+Certification deadlines are approaching, and contractors must hold the CMMC status their contract requires, typically Level 2 if they handle Controlled Unclassified Information (CUI). This involves implementing technical controls and policies, then completing a [self-assessment](https://www.ecfr.gov/current/title-32/section-170.16) or an [assessment by an authorized C3PAO](https://www.ecfr.gov/current/title-32/section-170.17), depending on the contract.​
 
 **How to Find Certified CCPs and CCAs in the Cyber AB Marketplace**
 
