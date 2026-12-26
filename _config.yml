@@ -5,7 +5,7 @@ title: 'Init Cyber'
 tagline: 'Start Secure.'
 lang: 'en-US'
 description: 'CMMC consulting and compliance services for defense contractors. C3PAO certified assessments and expertise.'
-hero_image: "images/hero-bg.webp"
+hero_image: "images/hero-background.webp"
 # Shared when a page has no image of its own (1200x630)
 social_image: "/images/social-default.png"
 
