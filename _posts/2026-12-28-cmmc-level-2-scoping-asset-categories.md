@@ -2,6 +2,7 @@
 title: "CMMC Level 2 Scoping: The Asset Categories Explained"
 description: "CMMC Level 2 sorts your assets into five categories. See what each one means, how it is assessed, and which labels contractors get wrong."
 date: 2026-12-28
+image: "/images/posts/12-28-2026/cmmc-level-2-scoping-asset-categories.jpg"
 categories: ["Assessment Prep"]
 excerpt: "CMMC Level 2 sorts everything in your environment into five asset categories. Four are in scope and one is not. The category decides how closely each asset is assessed."
 ---
