@@ -2,6 +2,7 @@
 title: "Impact of CMMC on Defense Supply Chain Security"
 description: "How CMMC changes supply chain security for prime contractors and subcontractors, and why every supplier in the Defense Industrial Base is affected."
 date: 2025-10-19
+last_modified_at: 2026-12-26
 image: "images/posts/10-19-2025/impact-of-cmmc-on-defense-supply-chain-security.png"
 categories: ["Compliance Strategy"]
 excerpt: "The Cybersecurity Maturity Model Certification (CMMC) is reshaping defense supply chain security in profound ways. At its core, CMMC aims to ensure that every link in the Defense Industrial Base..."

@@ -2,6 +2,7 @@
 title: "CMMC Implementation Update – November 10, 2025"
 description: "CMMC requirements began appearing in new DoD contracts on November 10, 2025. See what changed, what Phase 1 requires, and what contractors must report in SPRS."
 date: 2025-10-22
+last_modified_at: 2026-12-26
 image: "images/posts/10-22-2025/cmmc-implementation-update-november-10-2025.png"
 categories: ["DFARS & Regulatory"]
 excerpt: "After years of anticipation, the Department of Defense (DoD) officially begins enforcing the Cybersecurity Maturity Model Certification (CMMC) requirements as a mandatory condition in new defense..."

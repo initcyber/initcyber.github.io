@@ -2,6 +2,7 @@
 title: "What GCC High Doesn’t Cover"
 description: "GCC High is a platform, not a compliance program. See which CMMC Level 2 requirements it can't meet, from written policies to training and physical security."
 date: 2026-04-08
+last_modified_at: 2026-12-26
 image: "images/posts/04-08-2026/what-gcc-high-doesnt-cover.png"
 categories: ["Technical Implementation"]
 excerpt: "There’s a version of this conversation that happens constantly in the DIB. A contractor buys GCC High, gets their tenant stood up, turns on some security features, and concludes they’re CMMC..."

@@ -2,6 +2,7 @@
 title: "CUI Identification: How to Find It, Label It, and Document It"
 description: "Learn what counts as CUI, where it hides in a small defense contractor's systems, and how to label and document it before you set your SSP boundary."
 date: 2026-04-22
+last_modified_at: 2026-12-26
 image: "images/posts/04-22-2026/cui-identification-find-label-document.png"
 categories: ["Technical Implementation"]
 excerpt: "You cannot protect what you have not identified. CUI identification is the foundational step before any other CMMC work makes sense. If you do not know where your CUI is, your SSP boundary is a..."

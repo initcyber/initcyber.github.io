@@ -2,6 +2,7 @@
 title: "CMMC Level 1 Self-Assessment"
 description: "Init Cyber completed its CMMC Level 1 self-assessment. Follow the steps small DoD contractors take to meet FAR 52.204-21, register in PIEE, and submit a self-assessment."
 date: 2025-10-07
+last_modified_at: 2026-12-26
 categories: ["CMMC Fundamentals"]
 excerpt: "As of today, Init Cyber has completed its CMMC Level 1 self-assessment!"
 ---

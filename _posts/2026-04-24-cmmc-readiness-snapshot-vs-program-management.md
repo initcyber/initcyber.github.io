@@ -2,6 +2,7 @@
 title: "CMMC Gap Analysis vs Full Program Management: Which Do You Need"
 description: "Compare a CMMC gap analysis with full program management: what each one covers, how long it takes, and how to choose based on where you stand today."
 date: 2026-04-24
+last_modified_at: 2026-12-26
 categories: ["Compliance Strategy"]
 excerpt: "The right engagement depends on one question: do you know where you stand? If you do not have a current gap assessment, an accurate SPRS score, and a defined CUI boundary, start with a gap analysis..."
 ---

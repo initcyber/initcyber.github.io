@@ -2,6 +2,7 @@
 title: "Navigating the Final CMMC Rule and Compliance Deadlines"
 description: "Understand the final CMMC rule that took effect November 10, 2025: the phased rollout, assessment requirements, and the deadlines contractors should plan for."
 date: 2025-11-08
+last_modified_at: 2026-12-26
 image: "images/posts/11-08-2025/navigating-the-final-cmmc-rule-and-compliance-deadlines.png"
 categories: ["DFARS & Regulatory"]
 excerpt: "With the Department of Defense’s new final Cybersecurity Maturity Model Certification (CMMC) rule set to take effect on November 10, 2025, defense contractors face a critical juncture in..."

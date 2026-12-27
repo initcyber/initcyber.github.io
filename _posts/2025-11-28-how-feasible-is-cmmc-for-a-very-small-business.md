@@ -2,6 +2,7 @@
 title: "How Feasible is CMMC for a Very Small Business?"
 description: "Is CMMC realistic for a very small business? Learn how a narrow scope, a clear plan, and outside help can make Level 1 or Level 2 achievable."
 date: 2025-11-28
+last_modified_at: 2026-12-26
 image: "images/posts/11-28-2025/how-feasible-is-cmmc-for-a-very-small-business.jpg"
 categories: ["Small Business"]
 excerpt: "Many very small businesses (VSB) in the Defense Industrial Base (DIB) worry that the Cybersecurity Maturity Model Certification (CMMC) is out of reach. The CMMC is a mandatory DoD program designed to..."

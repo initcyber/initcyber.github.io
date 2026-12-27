@@ -2,6 +2,7 @@
 title: "The Top 10 Mistakes Companies Make with CMMC"
 description: "Avoid the ten most common CMMC mistakes, from misidentifying FCI and CUI to weak documentation, poor scoping, and overlooked supply chain risk."
 date: 2025-11-21
+last_modified_at: 2026-12-26
 image: "images/posts/11-21-2025/the-top-10-mistakes-companies-make-with-cmmc.png"
 categories: ["Assessment Prep"]
 excerpt: "The Cybersecurity Maturity Model Certification (CMMC) has become a critical requirement for defense contractors looking to secure or maintain contracts with the Department of Defense. Despite its..."
