@@ -27,13 +27,13 @@ That means dedicated admin accounts, MFA enforced for every privileged role, and
 
 With your admin accounts secured, Conditional Access policies go in next. MFA on every login, legacy authentication blocked, and device compliance enforced. Only managed, compliant devices get in. (Pro Tip: Want to constrict your boundary even further? Go the SaaS route and use W365 endpoints if you only handle digital CUI and don’t store it on prem)
 
-This isn’t optional configuration. It satisfies IA.L2-3.5.3 and closes off the most common attack paths into your environment. Skipping or softening these policies is a finding waiting to happen. Plus, if you go ahead and set up MFA from the start, you can figure out earlier if it’s misconfigured from the start before you try to onboard 20 users and then turn it on.
+This isn’t optional configuration. It covers the cloud sign-in part of IA.L2-3.5.3 and closes off the most common attack paths into your environment. The requirement also calls for MFA on local access to privileged accounts, such as an administrator signing in directly at a server or workstation. Conditional Access does not cover that, so you need a separate control for it. Skipping or softening these policies is a finding waiting to happen. Plus, if you go ahead and set up MFA from the start, you can figure out earlier if it’s misconfigured from the start before you try to onboard 20 users and then turn it on.
 
 **Onboard Users Last**
 
 Only after your boundary, identity layer, and access policies are locked down do you start moving users into the enclave. Every user gets enrolled in MFA, assigned the right license, and lands in an environment already governed by your security baseline.
 
-A controlled rollout also gives you something valuable at assessment time: documented evidence that you manage user provisioning deliberately. That directly supports your CM and AU practices.
+A controlled rollout also gives you something valuable at assessment time: documented evidence that you manage user provisioning deliberately. That directly supports your AC and IA practices.
 (Another Pro Tip: AC.L2-3.1.1 – Don’t just use Entra ID or Active Directory as your “source of truth” for whom the authorized users are. Those users ALREADY have access, the control is asking who has been identified to have access. Use a separate “approved” list (either your time keeping software, or an HR list) that you can vet against the actual Entra/AD list)
 
 **What This Actually Gets You**
@@ -43,3 +43,7 @@ Done in this order, GCC High stops being a line item on an IT invoice and become
 Your prime contractors want to see that you can protect CUI, but they also don’t expect you to scope your entire company and you can’t just buy GCCH and call it a day.
 
 Not sure where your CUI boundary actually starts? That’s usually the right place to begin. [Contact us](https://initcyber.com/contact/) and we’ll work through it.
+
+**Official Sources**
+
+- [NIST SP 800-171 Rev. 2](https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final): access control (3.1) and multi-factor authentication (3.5.3)

@@ -19,7 +19,7 @@ Only organizations on the Cyber AB Marketplace are eligible to conduct Level 2 c
 
 ## Who Is Behind Init Cyber
 
-Init Cyber is led by Justin Johnson, who holds the Lead CMMC Certified Assessor (LCCA) credential — the highest assessor designation issued by the CMMC Assessors and Instructors Certification Organization (CAICO) — alongside CISSP and PMP certifications and an MBA in IT Management. The firm was built exclusively to serve the Defense Industrial Base and those who sell to the Government.
+Init Cyber is led by Justin Johnson, who holds the Lead CMMC Certified Assessor (LCCA) credential alongside CISSP and PMP certifications and an MBA in IT Management. The firm was built exclusively to serve the Defense Industrial Base and those who sell to the Government.
 
 Our portfolio covers the full range of what DIB contractors need: [gap assessments](/cmmc-gap-analysis/), System Security Plan (SSP) development, Plan of Action and Milestones (POA&M) remediation support, and official CMMC Level 2 certification assessments. We work across the technology stacks common in the DIB — GCC High, Azure Virtual Desktop, Google Cloud, AWS, on-premises, cloud-native, and hybrid environments — and we have direct experience in DoD acquisition environments.
 
@@ -42,4 +42,4 @@ If you are working toward CMMC Level 2 certification or want to understand where
 
 ---
 
-*Init Cyber, LLC is a Canton, Georgia-based C3PAO and CMMC advisory firm serving the Defense Industrial Base, including [on-site consulting in Atlanta and North Georgia](/cmmc-consulting-atlanta/). We are fully authorized C3PAO and are currently in the accreditation process for ISO/IEC 17020:2012.*
+*Init Cyber, LLC is a Canton, Georgia-based C3PAO and CMMC advisory firm serving the Defense Industrial Base, including [on-site consulting in Atlanta and North Georgia](/cmmc-consulting-atlanta/). We are a fully authorized C3PAO and are currently in the accreditation process for ISO/IEC 17020:2012.*

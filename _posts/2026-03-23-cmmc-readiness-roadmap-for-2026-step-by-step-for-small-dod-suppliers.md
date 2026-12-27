@@ -6,7 +6,7 @@ categories: ["Compliance Strategy", "Small Business"]
 excerpt: "The rules changed. Under the final CMMC 2.0 rule, DoD contractors handling Federal Contract Information (FCI) or Controlled Unclassified Information (CUI) are required to meet specific cybersecurity..."
 ---
 
-The rules changed. Under the final CMMC 2.0 rule, DoD contractors handling Federal Contract Information (FCI) or Controlled Unclassified Information (CUI) are required to meet specific cybersecurity standards before they can bid on, win, and perform covered contracts. The question for most small suppliers is no longer whether this applies to them. It is whether they will be ready when their next contract requires it.
+The rules changed. Under the final CMMC 2.0 rule, DoD contractors handling Federal Contract Information (FCI) or Controlled Unclassified Information (CUI) are required to meet specific cybersecurity standards before they can be awarded covered contracts. The question for most small suppliers is no longer whether this applies to them. It is whether they will be ready when their next contract requires it.
 
 This roadmap breaks 2026 into four quarters with concrete actions for each. It covers both Level 1 and Level 2 requirements, and it is written for organizations at different starting points — whether you are building your compliance program from scratch or closing gaps in an existing one.
 
@@ -16,7 +16,7 @@ Before getting into the quarterly plan, it helps to be clear on what separates L
 
 ### CMMC Level 1
 
-Level 1 covers organizations that handle FCI but not CUI. It maps to 15 practices drawn from FAR 52.204-21. The compliance mechanism is an annual self-assessment, and a senior official from your company must affirm the results in the Supplier Performance Risk System (SPRS). No third-party assessor is required.
+Level 1 covers organizations that handle FCI but not CUI. It maps to 15 practices drawn from FAR 52.204-21 ([52.240-93](https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-40) in newer contracts). The compliance mechanism is an annual self-assessment, and a senior official from your company must affirm the results in the Supplier Performance Risk System (SPRS). No third-party assessor is required.
 
 Level 1 is a lower bar, but it is not a rubber stamp. The 15 practices cover basic cyber hygiene: access control, identification and authentication, media protection, physical protection, system and communications protection, and system integrity. Organizations that have not formally inventoried their systems and mapped controls to these requirements will find gaps.
 
@@ -36,7 +36,7 @@ If you do not know where you stand, every other step is guesswork. Q1 is about g
 
 - Document any gaps with honest, specific descriptions and assign ownership
 
-- Pull your current SPRS score and [verify it reflects reality](/sprs-score-validation/)
+- Check the Level 1 result and affirmation you have in SPRS, and confirm they reflect reality
 
 - Confirm annual affirmation schedule and identify the responsible senior official
 
@@ -52,9 +52,11 @@ If you do not know where you stand, every other step is guesswork. Q1 is about g
 
 - Identify all external service providers and cloud tools that touch your CUI environment
 
-- Confirm your Microsoft 365 licensing tier — GCC High vs. commercial is not optional for CUI
+- Confirm that any cloud service holding CUI is FedRAMP Moderate authorized or equivalent, including your Microsoft 365 tier
 
 - Open POA&M items for any practices not yet implemented, with realistic milestones
+
+- Pull your current SPRS score and [verify it reflects reality](/sprs-score-validation/)
 
 - Identify whether any current contracts already require CMMC compliance at award
 
@@ -70,13 +72,11 @@ The practices that assessors focus on most heavily are access control, audit and
 
 - Remediate all open items from your Q1 self-assessment
 
-- Verify multi-factor authentication is in place for all system access
-
-- Confirm least privilege is enforced, not just documented
+- Consider multi-factor authentication and least privilege. Both are good practice, but Level 1 does not require them
 
 - Confirm physical protection for systems handling FCI
 
-- Update SPRS score to reflect remediation progress
+- Confirm that all 15 requirements are now MET. Level 1 has no numeric score and no partial credit
 
 - Brief the responsible senior official on affirmation requirements and timeline
 
@@ -94,9 +94,9 @@ The practices that assessors focus on most heavily are access control, audit and
 
 - Assess supply chain: confirm subcontractors handling CUI have their own compliance path
 
-- Engage a C3PAO or CMMC consultant for a pre-assessment readiness review if your assessment is planned for the second half of 2026
+- Engage a CMMC consultant or a C3PAO for a pre-assessment readiness review if your assessment is planned for the second half of 2026. The C3PAO that helps you prepare [can't be the one that certifies you](https://www.ecfr.gov/current/title-32/section-170.8)
 
-Access control and audit logging are two of the most commonly cited deficiencies in CMMC assessments. For Level 2 organizations planning an assessment in Q3 or Q4, Q2 is the last realistic window for meaningful technical remediation. Changes made after you have engaged a C3PAO are harder to document as established, operational practice.
+In our experience, access control and audit logging are two of the most common deficiencies in CMMC assessments. For Level 2 organizations planning an assessment in Q3 or Q4, Q2 is the last realistic window for meaningful technical remediation. Changes made after you have engaged a C3PAO are harder to document as established, operational practice.
 
 ## Q3 2026 (July – September): Validate and Prepare for Assessment
 
@@ -108,7 +108,7 @@ By Q3, your controls should be largely in place. This quarter is about verificat
 
 - Prepare the senior official for SPRS affirmation submission
 
-- Submit or confirm SPRS score with updated assessment date
+- Submit or confirm your Level 1 result in SPRS with the updated assessment date
 
 - Review contract renewals and new solicitations for CMMC flow-down language
 
@@ -116,7 +116,7 @@ By Q3, your controls should be largely in place. This quarter is about verificat
 
 ### Level 2 — Q3 Actions
 
-- Complete a pre-assessment readiness review with a C3PAO or qualified CMMC consultant
+- Complete a pre-assessment readiness review with a qualified CMMC consultant or a C3PAO other than the one that will certify you
 
 - Update your SSP to reflect all Q2 remediations and the current environment state
 
@@ -156,9 +156,9 @@ Q4 is execution. Organizations that have done the work in Q1 through Q3 are posi
 
 - Receive and review the Final Assessment Report from your C3PAO
 
-- Pursue CMMC Level 2 certification through the Cyber AB upon successful assessment
+- Receive your Certificate of CMMC Status from your C3PAO if the assessment supports it. The Cyber AB does not certify contractors
 
-- Update SPRS with your certified score
+- Have your Affirming Official submit the affirmation in SPRS. Your C3PAO submits the results to CMMC eMASS, which sends them to SPRS
 
 - Establish a continuous monitoring schedule: log review cadence, vulnerability scanning, access reviews
 
@@ -172,14 +172,22 @@ CMMC Level 2 certification does not end your compliance obligations — it start
 
 - **An honest SSP beats a polished one.** A document that accurately describes your environment, including gaps, is a better starting point than a well-formatted plan that does not reflect reality. Assessors compare what the SSP says against what they observe — that gap is where findings come from.
 
-- **The Microsoft 365 licensing question is not optional.** If you handle CUI on commercial M365, that is a gap. GCC High exists for a reason, and the licensing tier affects your boundary, your SSP, and your assessment.
+- **Settle the Microsoft 365 question early.** CMMC does not require GCC High by name. It requires a cloud service that holds CUI to be [FedRAMP Moderate authorized or equivalent](https://www.ecfr.gov/current/title-32/section-170.17). DFARS 252.204-7012 and export controls can add more conditions, which is why GCC High is the common choice. The tier you pick affects your boundary, your SSP, and your assessment.
 
 - **MSP relationships require scrutiny.** Not all managed service providers understand CMMC. Get specifics on which practices they support and how CUI is handled on their end before counting their services toward your compliance posture.
 
-- **POA&Ms are a tool, not a liability.** Open items with honest milestones and documented progress are acceptable. A POA&M that has been sitting untouched for 18 months is not.
+- **POA&Ms are a tool, not a liability.** But [the limits are strict](https://www.ecfr.gov/current/title-32/section-170.21). Level 1 does not allow one. At Level 2, you need a score of at least 88, and only certain 1-point items can stay open, plus encryption that is in use but not FIPS-validated. You have 180 days to close them.
 
 ## Where Init Cyber Fits In
 
 Init Cyber works with small and mid-size DoD suppliers on CMMC readiness, gap analysis, SSP development, and pre-assessment preparation. We hold Cyber AB credentials and have worked through both Level 1 and Level 2 engagements with contractors at different stages of readiness.
 
 If you are working through this roadmap and hit a point where you need outside perspective on your environment, your documentation, or your timeline, we are available for a direct conversation about where you stand and what it would take to get where you need to be. Reach us at [initcyber.com](https://initcyber.com).
+
+## Official Sources
+
+- [32 CFR 170.15](https://www.ecfr.gov/current/title-32/section-170.15): Level 1 self-assessments
+- [32 CFR 170.17](https://www.ecfr.gov/current/title-32/section-170.17): Level 2 C3PAO assessments, including cloud services
+- [32 CFR 170.21](https://www.ecfr.gov/current/title-32/section-170.21): what a POA&M can include
+- [FAR 52.204-21](https://www.acquisition.gov/far/52.204-21): the 15 Level 1 requirements
+- [DFARS 252.204-7012](https://www.acquisition.gov/dfars/252.204-7012-safeguarding-covered-defense-information-and-cyber-incident-reporting.): cloud and incident reporting conditions

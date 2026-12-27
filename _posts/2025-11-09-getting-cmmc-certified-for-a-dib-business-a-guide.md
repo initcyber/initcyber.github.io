@@ -9,7 +9,7 @@ excerpt: "The Cybersecurity Maturity Model Certification (CMMC) is a mandatory r
 
 The Cybersecurity Maturity Model Certification (CMMC) is a mandatory requirement for Defense Industrial Base (DIB) companies that want to continue working on Department of Defense contracts. It ensures that businesses protect sensitive government data against cybersecurity threats by meeting required maturity levels of cybersecurity practices.
 
-Certification deadlines are approaching, and contractors must hold the CMMC status their contract requires, typically Level 2 if they handle Controlled Unclassified Information (CUI). This involves implementing technical controls and policies, then completing a [self-assessment](https://www.ecfr.gov/current/title-32/section-170.16) or an [assessment by an authorized C3PAO](https://www.ecfr.gov/current/title-32/section-170.17), depending on the contract.​
+Certification deadlines are approaching, and contractors must hold the CMMC status their contract requires, typically Level 2 if they handle Controlled Unclassified Information (CUI). DoD [estimates](https://www.govinfo.gov/content/pkg/FR-2025-09-10/html/2025-17359.htm) that about 62% of affected companies will need only Level 1. This involves implementing technical controls and policies, then completing a [self-assessment](https://www.ecfr.gov/current/title-32/section-170.16) or an [assessment by an authorized C3PAO](https://www.ecfr.gov/current/title-32/section-170.17), depending on the contract.​
 
 **How to Find Certified CCPs and CCAs in the Cyber AB Marketplace**
 
@@ -17,7 +17,7 @@ Certified professionals play a vital role in helping businesses prepare for and 
 
 Certified CMMC Professional (CCP): These individuals can assist companies in readiness activities, gap analysis, and cybersecurity program development.
 
-Certified CMMC Assessor (CCA): These professionals conduct the official assessments required for certification.
+Certified CMMC Assessor (CCA): These professionals work on a C3PAO's assessment team. Official certification assessments go through an authorized C3PAO, not an individual CCA.
 
 To find certified CCPs and CCAs, DIB contractors can use the[ Cyber AB Marketplace](https://cyberab.org/Catalog), the official directory of certified CMMC professionals and organizations. Here’s how:
 
@@ -43,7 +43,7 @@ Train Staff: Ensure your workforce understands cybersecurity best practices and 
 
 Maintain Documentation: Keep thorough records to prove adherence during the audit.
 
-Schedule Your Assessment: Coordinate with a CCA or Certified Third-Party Assessment Organization to conduct the formal audit.
+Schedule Your Assessment: If your contract requires a C3PAO assessment, schedule it with an authorized CMMC Third-Party Assessment Organization (C3PAO). Otherwise, complete your self-assessment.
 
 **Benefits of Using Certified Professionals**
 
@@ -53,8 +53,14 @@ Expert Guidance: They bring deep knowledge of CMMC requirements, reducing compli
 
 Efficiency: Streamlines readiness and assessment processes, cutting time and effort.
 
-Credibility: Certified professionals carry the DoD’s endorsement, ensuring recognized and trusted credentials.
-
 Ongoing Support: Many CCPs offer advisory services to keep your security program up to date post-certification.
 
 Leverage the expertise of certified CCPs and CCAs found in the Cyber AB Marketplace and your business can navigate the complexities of CMMC efficiently, meet compliance deadlines, and secure critical defense contracts.
+
+**Official Sources**
+
+- [DFARS CMMC rule, September 10, 2025](https://www.govinfo.gov/content/pkg/FR-2025-09-10/html/2025-17359.htm): DoD estimates of how many companies need each level
+- [32 CFR 170.9](https://www.ecfr.gov/current/title-32/section-170.9): C3PAO responsibilities
+- [32 CFR 170.11](https://www.ecfr.gov/current/title-32/section-170.11): CMMC Certified Assessors
+- [32 CFR 170.16](https://www.ecfr.gov/current/title-32/section-170.16): Level 2 self-assessments
+- [32 CFR 170.17](https://www.ecfr.gov/current/title-32/section-170.17): Level 2 C3PAO assessments

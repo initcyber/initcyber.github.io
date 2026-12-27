@@ -23,15 +23,15 @@ Similarly, the NIST Privacy Framework explicitly references these functions from
 
 ## The Intersection of Data Breaches and Compliance
 
-When managing an incident, legal processes often come into play. Most often, a data breach triggers compliance obligations if it constitutes a data breach. In this context, breach is a legal term that may be defined differently in different jurisdictions. Typically, a breach occurs when there is an unauthorized disclosure of private information.
+When managing an incident, legal processes often come into play. An incident usually triggers notification obligations when it meets the legal definition of a breach. That definition can differ from one jurisdiction to another. Typically, a breach occurs when there is an unauthorized disclosure of private information.
 
-Whether or not a disclosure is considered a breach depends on factors like the definition of Personal Identifiable Information (PII) in each jurisdiction, the definition of an unauthorized disclosure, whether and how the PII was encrypted, and other specific elements that define a breach in a given regulation. A breach in one state or country might not be considered a breach in another, so where the data is stored can impact when a breach is declared.
+Whether or not a disclosure is considered a breach depends on factors like the definition of Personal Identifiable Information (PII) in each jurisdiction, the definition of an unauthorized disclosure, whether and how the PII was encrypted, and other specific elements that define a breach in a given regulation. A breach in one state or country might not be considered a breach in another, so where the data is stored can impact when a breach is declared. Where the affected people live matters too, because many breach laws depend on it. [New York's law](https://www.nysenate.gov/legislation/laws/GBS/899-AA), for example, requires notice to any New York resident whose private information was accessed or acquired without valid authorization.
 
 ## The Role of Compliance Obligations
 
 When a breach occurs, compliance obligations most often include requirements to notify affected individuals and/or government agencies. Regulations vary in terms of how quickly an organization must make the notification, the method of delivering the notification, and exactly what such a notification must contain.
 
-Privacy managers must have procedures in place to stay abreast of all applicable breach notification laws as well as capabilities to deliver required notifications. This may involve collaborating with legal counsel to determine jurisdictional requirements and deliver notifications. Remember that communications between the privacy manager and legal counsel are considered privileged and are not subject to discovery requests.
+Privacy managers must have procedures in place to stay abreast of all applicable breach notification laws as well as capabilities to deliver required notifications. This may involve collaborating with legal counsel to determine jurisdictional requirements and deliver notifications. Some communications between the privacy manager and legal counsel may be privileged, depending on their purpose and the jurisdiction. Don't assume that they are. Ask counsel how to handle them.
 
 # Incident Response Procedures: More Than Just Documentation
 
@@ -66,3 +66,8 @@ In conclusion, incident response is a critical component of any organization’s
 - Develop a process for handling privacy complaints in a confidential and secure manner.
 
 By following these guidelines, organizations can ensure that they are prepared to respond effectively to security incidents and maintain the trust of their customers, employees, and partners.
+
+## Official Sources
+
+- [FTC data breach response guide](https://www.ftc.gov/business-guidance/resources/data-breach-response-guide-business): notification steps for businesses
+- [New York General Business Law 899-aa](https://www.nysenate.gov/legislation/laws/GBS/899-AA): an example of a state breach notification law

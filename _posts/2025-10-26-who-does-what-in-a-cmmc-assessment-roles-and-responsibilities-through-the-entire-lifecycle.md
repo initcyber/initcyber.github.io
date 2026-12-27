@@ -7,131 +7,99 @@ categories: ["Assessment Prep"]
 excerpt: "Successfully navigating a Cybersecurity Maturity Model Certification (CMMC) assessment requires clear understanding of the personnel involved and their responsibilities across all phases of the..."
 ---
 
-Successfully navigating a Cybersecurity Maturity Model Certification (CMMC) assessment requires clear understanding of the personnel involved and their responsibilities across all phases of the process. This post breaks down the lifecycle phases of a CMMC Level 2 assessment and clarifies who is responsible for what during each stage.
+Successfully navigating a Cybersecurity Maturity Model Certification (CMMC) assessment requires clear understanding of the personnel involved and their responsibilities across all phases of the process. This post breaks down the lifecycle phases of a CMMC Level 2 certification assessment and clarifies who is responsible for what during each stage.
 
-### the CMMC Assessment Lifecycle
+### The CMMC Assessment Lifecycle
 
-The CMMC Assessment Process defines four phases:
+The [CMMC Assessment Process (CAP) v2.0](https://cyberab.org/Portals/0/CMMC%20Assessment%20Process%20v2.0.pdf) is the Cyber AB’s procedural guide for C3PAOs. It defines four phases:
 
-- **Phase 1: Plan and Prepare the Assessment**
-
-- **Phase 2: Conduct the Assessment**
-
-- **Phase 3: Report Recommended Assessment Results**
-
-- **Phase 4: Close-Out POA&Ms and Assessment**
-
-- 
+- **Phase 1: Conduct the Pre-Assessment**
+- **Phase 2: Assess Conformity to Security Requirements**
+- **Phase 3: Complete and Report Assessment Results**
+- **Phase 4: Issue Certificate and Close Out POA&M**
 
 Each phase requires active engagement of several key roles to ensure fairness, accuracy, and thoroughness.
 
-### Phase 1 — Plan and Prepare the Assessment
+### Who Is Involved
 
-##### Primary Roles
+- **Organization Seeking Certification (OSC):** The company being assessed. It implements the security requirements and provides the evidence.
+- **Affirming Official:** The senior representative of the OSC who is responsible for its CMMC compliance and has the authority to affirm it.
+- **OSC Point of Contact (POC):** Handles daily coordination between the OSC and the Assessment Team. This can be an employee, or a consultant such as a Registered Practitioner (RP).
+- **C3PAO:** The authorized or accredited organization contracted to conduct the assessment and issue the certificate.
+- **Lead CCA:** The CMMC Certified Assessor who manages the Assessment Team for the C3PAO.
+- **Assessment Team:** The Lead CCA and at least one other CCA. More CCAs and CMMC Certified Professionals (CCPs) can also take part.
+- **Quality assurance individual:** A CCA at the C3PAO who is not on the Assessment Team. This person reviews the work, uploads it to CMMC eMASS, and manages appeals.
+- **Authorized Certifying Official:** The C3PAO employee who signs the certificate.
 
-- **Organization Seeking Certification (OSC):** The company or entity pursuing CMMC certification, responsible for implementing required cybersecurity practices and responding cooperatively during the assessment.
+### Before Phase 1
 
-- **OSC Assessment Official:** The most senior OSC employee responsible for managing the assessment engagement with decision-making authority. This individual signs contracts and ensures organizational support.
+- The OSC contacts a C3PAO. The two confirm the legal entity, the CAGE codes, the expected scope, and the schedule.
+- The C3PAO proposes a Lead CCA, and both sides check for conflicts of interest. If a conflict cannot be mitigated, the C3PAO cannot proceed.
+- The C3PAO and the OSC sign a written contract and a non-disclosure agreement. The C3PAO cannot promise a result.
 
-- **OSC Point of Contact (POC):** Coordinates daily communication between OSC and C3PAO assessment team; may be an employee or external consultant such as a Registered Practitioner (RP).
+### Phase 1: Conduct the Pre-Assessment
 
-- **C3PAO (Third-Party Assessment Organization):** Authorized independent body contracted to conduct and certify the assessment.
+- The C3PAO reviews the System Security Plan (SSP) for completeness, accuracy, and consistency.
+- The Lead CCA validates the assessment scope, including any external service providers. Disagreements about scope have to be settled before Phase 2.
+- The Lead CCA confirms that evidence and people will be available, then decides whether the OSC is ready to proceed.
+- The C3PAO names the Assessment Team and checks its members for conflicts of interest.
+- The quality assurance individual reviews the Pre-Assessment Form and uploads it to CMMC eMASS.
 
-- **Lead Assessor:** Certified CMMC Assessor (CCA) appointed by the C3PAO to manage the assessment engagement and team.
+If the OSC is not ready, the Lead CCA explains why in writing. The C3PAO cannot advise on how to fix it.
 
-- **Assessment Team Members:** Certified individuals conducting evidence collection, interviews, and testing.
+### Phase 2: Assess Conformity to Security Requirements
 
-- **CMMC Quality Assurance Professional (CQAP):** Ensures completeness and procedural integrity of assessment documentation for quality assurance before submission.
+- The Lead CCA holds an in-brief meeting to cover scope, procedures, schedule, and the right to appeal.
+- The Assessment Team examines evidence, interviews staff, and tests how the requirements are implemented.
+- The OSC and any in-scope service providers provide evidence, answer questions, and give demonstrations.
+- The Assessment Team meets with the OSC at the end of each day to review progress and open items.
+- Each requirement is scored MET, NOT MET, or NOT APPLICABLE.
+- The quality assurance individual observes how the assessment is run.
 
-- 
+A NOT MET requirement can be [re-evaluated](https://www.ecfr.gov/current/title-32/section-170.17) during the assessment and for 10 business days afterward, if all three of these are true:
 
-##### Key Activities
+- More evidence is available to show the requirement is MET.
+- The change does not affect other requirements already scored MET.
+- The CMMC Assessment Findings Report has not been delivered.
 
-- The OSC submits a formal request and organizes supporting documentation, including the System Security Plan (SSP), evidence lists, and inventory of assets within assessment scope.
+### Phase 3: Complete and Report Assessment Results
 
-- The C3PAO and OSC collaborate to frame the assessment, define scope boundaries (including Host Units and Supporting Organizations), and agree on schedules.
+- The Assessment Team compiles the results.
+- A quality assurance individual reviews them before the OSC sees them.
+- The Lead CCA presents the results to the OSC at the out-brief meeting. The briefing cannot include advice on how to fix findings.
+- The OSC hashes its evidence files, gives the C3PAO the list of hash values, and keeps the files for six years.
+- The quality assurance individual uploads the results to CMMC eMASS, which sends them to SPRS.
 
-- The Lead Assessor is assigned and assembles qualified assessment team members, verifying no conflicts of interest exist.
+The result is a Final Level 2 status, a Conditional Level 2 status with a [plan of action and milestones (POA&M)](https://www.ecfr.gov/current/title-32/section-170.21), or no certificate.
 
-- The OSC Assessment Official approves the assessment framing and signs the contractual agreement with the C3PAO.
+If the OSC disagrees with the results, it appeals to the C3PAO first. It then has 15 business days after the C3PAO’s written decision to take the appeal to the Cyber AB, whose decision is final.
 
-- The Lead Assessor performs a readiness review confirming evidence adequacy and sufficiency, establishes evidence collection approaches, and ensures logistical preparations.
+### Phase 4: Issue Certificate and Close Out POA&M
 
-- 
-
-### Phase 2 — Conduct the Assessment
-
-##### Primary Roles
-
-- **Lead Assessor:** Facilitates kickoff meeting, plans and coordinates assessment activities, oversees evidence collection and scoring, and leads daily checkpoint meetings.
-
-- **Assessment Team Members:** Execute interviews, exams, observations, and tests to gather evidence supporting the presence or absence of implemented practices.
-
-- **OSC POC and Relevant OSC Staff:** Provide evidence, participate in interviews and demonstrations, offer access to assets, and clarify procedures as requested.
-
-- 
-
-##### Key Activities
-
-- The Lead Assessor convenes an in-brief meeting to outline scope, methodology, and schedule, including participation expectations for OSC personnel.
-
-- Evidence is collected by examining artifacts, conducting interviews with knowledgeable staff, and observing operational tests or demonstrations.
-
-- The Assessment Team documents any evidence gaps and engages in daily checkpoints with the OSC to review findings and clarify further evidence needs.
-
-- Practices are scored as MET, NOT MET, or NOT APPLICABLE according to the official scoring methodology, with limited deficiency corrections allowed for minor issues.
-
-### Phase 3 — Report Recommended Assessment Results
-
-##### Primary Roles
-
-- **Lead Assessor:** Presents final assessment findings to the OSC Assessment Official and key OSC participants.
-
-- **CMMC Quality Assurance Professional (CQAP):** Conducts detailed quality assurance on the assessment documentation package to verify accuracy and completeness before official submission.
-
-- **OSC Assessment Official:** Receives final findings, discusses results, and coordinates follow-up actions including corrective plans if needed.
-
-- 
-
-##### Key Activities
-
-- The Lead Assessor delivers a formal brief of assessment results with detailed justification of scores.
-
-- The CQAP reviews the documentation and submits the official results package to the CMMC eMASS system for record keeping and DoD tracking.
-
-- The OSC receives either full certification, conditional certification with a plan of action and milestones (POA&M), or requirements for reassessment, depending on results.
-
-- 
-
-### Phase 4 — Close-Out POA&Ms and Finalize Certification
-
-##### Primary Roles
-
-- **OSC:** Implements remediation actions for deficiencies documented in POA&Ms within specified deadlines, typically 180 days.
-
-- **Lead Assessor and Assessment Team:** Validate remediation efforts and evidence during the POA&M close-out assessment.
-
-- **C3PAO:** Manages scheduling and conducts POA&M closeout assessments to award final certification status.
-
-- 
-
-##### Key Activities
-
-- OSC performs remediation and submits evidence to the C3PAO for validation.
-
-- Upon successful remediation validation, the Lead Assessor recommends final certification issuance; otherwise, the OSC must reapply for certification.
-
-- 
+- An Authorized Certifying Official signs the Certificate of CMMC Status, and the C3PAO delivers it to the OSC.
+- The Affirming Official submits the affirmation in SPRS.
+- With a Conditional status, the OSC has 180 days from its CMMC Status Date to fix the open items and pass a POA&M closeout assessment. The OSC can use the same C3PAO or a different one.
+- If the closeout succeeds, the C3PAO issues the Final certificate. If the 180 days run out, the Conditional status expires.
 
 ### Summary Table of Roles and Responsibilities
 
- | Role | Primary Responsibilities
- | OSC | Implement CMMC practices, provide evidence, support assessment
- | OSC Assessment Official | Lead internal coordination, authorize contracts, approve framing
- | OSC Point of Contact (POC) | Daily liaison with assessment team, coordinate logistics
- | C3PAO | Conduct assessment, assign Lead Assessor and team
- | Lead Assessor | Manage assessment process, conduct kickoff, evidence collection, scoring, reporting
- | Assessment Team Members | Conduct interviews, evidence examination, tests, scoring
- | CMMC Quality Assurance Professional (CQAP) | Review documentation for accuracy and procedural compliance
+| Role | Primary responsibilities |
+| --- | --- |
+| OSC | Implement the requirements, provide evidence, fix open POA&M items |
+| Affirming Official | Represent the OSC, submit affirmations in SPRS |
+| OSC Point of Contact | Coordinate daily with the Assessment Team |
+| C3PAO | Contract with the OSC, manage conflicts of interest, assign the team, issue the certificate |
+| Lead CCA | Validate scope, decide readiness, manage the team, present results |
+| Assessment Team | Examine, interview, test, and score |
+| Quality assurance individual | Review the work, upload it to CMMC eMASS, manage appeals |
+| Authorized Certifying Official | Review and sign the certificate |
 
 Maintaining a clear understanding of these roles and the assessment lifecycle phases helps organizations prepare adequately, facilitates a smooth assessment experience, and positions the OSC for timely certification.
+
+### Official Sources
+
+- [CMMC Assessment Process (CAP) v2.0](https://cyberab.org/Portals/0/CMMC%20Assessment%20Process%20v2.0.pdf): the four phases and the role descriptions, from the Cyber AB
+- [32 CFR 170.9](https://www.ecfr.gov/current/title-32/section-170.9): C3PAO requirements, including team size, quality assurance, and appeals
+- [32 CFR 170.17](https://www.ecfr.gov/current/title-32/section-170.17): Level 2 certification assessments and re-evaluation
+- [32 CFR 170.21](https://www.ecfr.gov/current/title-32/section-170.21): POA&M limits and the 180-day closeout
+- [32 CFR 170.22](https://www.ecfr.gov/current/title-32/section-170.22): affirmations

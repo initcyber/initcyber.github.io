@@ -43,7 +43,7 @@ Phase I CMMC levels are projected at the time the topic is published. The BAA is
 
 What does that mean practically?
 
-A C3PAO assessment requires engaging an accredited third-party assessment organization through the Cyber AB marketplace. Lead times are currently running three to six months just to get on the schedule. The assessment itself takes weeks. Remediation of findings takes additional time. The full cycle from “we should probably get assessed” to “we have a CMMC Level 2 certification in eMASS” is realistically six to twelve months for most small businesses.
+A C3PAO assessment requires engaging an authorized C3PAO through the Cyber AB marketplace. Lead times are currently running three to six months just to get on the schedule. The assessment itself takes weeks. Remediation of findings takes additional time. The full cycle from “we should probably get assessed” to “we have a CMMC Level 2 certification in eMASS” is realistically 6 to 18 months.
 
 Phase I SBIR awards are typically four to six months long.
 
@@ -55,13 +55,15 @@ The BAA also says this:
 
 *“Proposing SBCs should carefully review and consider the CMMC requirements as compliance may impact proposed costs and technical approach.”*
 
-This is the government telling you to price it in. CMMC readiness costs are allowable on SBIR contracts. The Technical and Business Assistance (TABA) provision exists specifically to help small businesses address compliance costs — though TABA is not available for Phase I open topics under this particular CSO.
+This is the government telling you to price it in. CMMC readiness costs may be allowable; ask your contracting officer. Technical and Business Assistance (TABA) funding is broader than compliance. It [covers technical and business help](https://www.law.cornell.edu/uscode/text/15/638) such as market research and commercialization, and cybersecurity assistance is on the list — though TABA is not available for Phase I open topics under this particular CSO.
 
 If your Phase II cost proposal doesn’t account for the cost of achieving and maintaining CMMC Level 2 certification, you’re either underbidding or you’re hoping the requirement goes away. Neither is a good position.
 
 **The SPRS Requirement**
 
-Separate from CMMC level, the BAA explicitly requires a current NIST SP 800-171 assessment score uploaded to SPRS as a condition of award. This is DFARS 252.240-7997 territory. No active SPRS entry, no award.
+Separate from CMMC level, the solicitation says that to be considered for award, you must implement NIST SP 800-171 and have a current assessment uploaded to SPRS. It cites DFARS 252.240-7997 for that.
+
+The clause itself says something narrower. [The version effective February 1, 2026](https://www.acquisition.gov/sites/default/files/page_file_uploads/DoD_RFO_Deviation_Part-40.pdf) covers Medium and High assessments done by the government. It no longer includes the contractor’s own Basic self-assessment. But the solicitation still asks for a current assessment in SPRS, so follow the solicitation. If the wording is unclear for your topic, ask the contracting officer.
 
 This isn’t new regulation… Contractors handling covered defense information have had to implement 800-171 since the end of 2017, and DoD [added the assessment and SPRS score requirement in November 2020](https://www.govinfo.gov/content/pkg/FR-2020-09-29/html/2020-21123.htm). What’s new is the enforcement posture. Contracting officers now have clear language in the solicitation to check SPRS before making an award. Firms that have never submitted an assessment score are now disqualifiable at award, not just technically non-compliant on paper.
 
@@ -105,3 +107,5 @@ If you’re an SBIR/STTR firm trying to figure out where you stand, feel free to
 
 - [32 CFR 170.16](https://www.ecfr.gov/current/title-32/section-170.16): Level 2 self-assessment requirements
 - [32 CFR 170.17](https://www.ecfr.gov/current/title-32/section-170.17): Level 2 C3PAO assessment requirements
+- [DFARS 252.240-7997](https://www.acquisition.gov/sites/default/files/page_file_uploads/DoD_RFO_Deviation_Part-40.pdf): NIST SP 800-171 DoD Assessment Requirements, in the DoD class deviation effective February 1, 2026
+- [15 U.S.C. 638(q)](https://www.law.cornell.edu/uscode/text/15/638): what technical and business assistance can cover

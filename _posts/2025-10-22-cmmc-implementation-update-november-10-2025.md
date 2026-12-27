@@ -7,11 +7,13 @@ categories: ["DFARS & Regulatory"]
 excerpt: "After years of anticipation, the Department of Defense (DoD) officially begins enforcing the Cybersecurity Maturity Model Certification (CMMC) requirements as a mandatory condition in new defense..."
 ---
 
+*Published October 2025.*
+
 After years of anticipation, the Department of Defense (DoD) officially begins enforcing the Cybersecurity Maturity Model Certification (CMMC) requirements as a mandatory condition in new defense contracts starting November 10, 2025. This long-awaited enforcement marks a pivotal shift for defense contractors: CMMC compliance is no longer optional but a contract eligibility prerequisite.
 
 ## What Changes Starting November 10, 2025
 
-Effective with the end of the required 60-day implementation after the September 10 Federal Acquisition Regulation (48 CFR) rule publication, DoD contracting officers gain the authority to include CMMC clauses in all new contract solicitations. Specifically:
+Effective with the end of the required 60-day implementation after the September 10 publication of the DFARS (48 CFR) rule, DoD contracting officers gain the authority to include CMMC clauses in applicable new solicitations. Specifically:
 
 - DFARS clause 252.204-7021 becomes mandatory for contracts handling Federal Contract Information (FCI) or Controlled Unclassified Information (CUI).
 
@@ -19,9 +21,7 @@ Effective with the end of the required 60-day implementation after the September
 
 - Annual compliance affirmations must be submitted by designated “affirming officials,” ensuring ongoing adherence.
 
-- 
-
-## Phase 1 Requirements: November 2025 to November 2026
+## Phase 1 Requirements: Starting November 2025
 
 During this initial enforcement phase:
 
@@ -33,37 +33,31 @@ During this initial enforcement phase:
 
 - [DoD estimated in the rule](https://www.govinfo.gov/content/pkg/FR-2025-09-10/html/2025-17359.htm) that, once CMMC is fully in place, 64% of affected companies will need only a self-assessment: 62% at Level 1 and 2% at Level 2.
 
-- 
-
 ## Looking Ahead: Implementation Timeline
 
-The CMMC enforcement roadmap envisions progressive certification mandates:
+The CMMC roadmap adds requirements in steps:
 
-- **Phase 2 (November 2026):** Level 2 certification through accredited C3PAO assessments becomes mandatory for applicable contracts.
+- **Level 2 (C3PAO):** You need an assessment by an authorized C3PAO when your contract requires it.
 
-- **Phase 3 (November 2027):** Initiation of Level 3 assessments to protect higher-impact data.
+- **Level 3:** DCMA DIBCAC assesses companies whose contracts require Level 3 to protect higher-impact data.
 
-- **Phase 4 (November 2028):** Full CMMC implementation across all Department of Defense contracts.
-
-- 
+- **Full implementation:** CMMC applies across all applicable Department of Defense contracts. [Purchases solely for commercially available off-the-shelf (COTS) items are excluded](https://www.ecfr.gov/current/title-32/section-170.3).
 
 ## Business Impact and Challenges
 
 The new rule has immediate and significant business repercussions:
 
-- Companies lacking a current and valid CMMC status will be ineligible to bid on DoD contracts involving FCI or CUI.
+- Companies lacking a current and valid CMMC status will be ineligible for award of DoD contracts that require one.
 
 - Assessment backlogs are emerging, with wait times stretching from three to six months amid a surge in compliance efforts.
 
-- Achieving Level 2 certification often demands 12 to 18 months of preparation due to the complexity of required controls.
+- Achieving Level 2 certification often takes 6 to 18 months of preparation due to the complexity of required controls.
 
 - [DoD estimates](https://www.govinfo.gov/content/pkg/FR-2025-09-10/html/2025-17359.htm) that about 118,000 companies will need a Level 2 certificate and about 3,400 will need Level 3, starting in the fourth year.
 
-- 
-
 ## Critical Takeaway
 
-The era of delay and extensions has ended. CMMC compliance is now a contractual requirement integral to DoD contract eligibility. Defense contractors and subcontractors must prioritize their cybersecurity maturity to continue competing for federal defense work.
+CMMC compliance is now a contractual requirement integral to DoD contract eligibility. Defense contractors and subcontractors must prioritize their cybersecurity maturity to continue competing for federal defense work.
 
 ## Helpful Resources
 
@@ -71,6 +65,13 @@ The era of delay and extensions has ended. CMMC compliance is now a contractual 
 
 - Federal Register for Acquisition Rule details: [https://www.federalregister.gov/](https://www.federalregister.gov/)
 
-- Cyber AB – Accredited Assessment Bodies: [https://cyberab.org/](https://cyberab.org/)
+- Cyber AB – Authorized C3PAOs: [https://cyberab.org/](https://cyberab.org/)
 
 - USFCR CMMC Final Rule Blog: [https://blogs.usfcr.com/cmmc-final-rule](https://blogs.usfcr.com/cmmc-final-rule)
+
+## Official Sources
+
+- [DFARS CMMC rule, September 10, 2025](https://www.govinfo.gov/content/pkg/FR-2025-09-10/html/2025-17359.htm): the contract clause, eligibility for award, and DoD estimates
+- [32 CFR 170.3](https://www.ecfr.gov/current/title-32/section-170.3): which contracts CMMC applies to, and how it phases in
+- [32 CFR 170.17](https://www.ecfr.gov/current/title-32/section-170.17): Level 2 C3PAO assessments
+- [32 CFR 170.18](https://www.ecfr.gov/current/title-32/section-170.18): Level 3 assessments

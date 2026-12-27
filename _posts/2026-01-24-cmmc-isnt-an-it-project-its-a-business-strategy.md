@@ -53,7 +53,7 @@ Compliance is expensive, both in terms of money and man-hours. To avoid burning 
 
 **Scope Small, Think Big:** Don’t try to certify your entire company if only 10% of your staff handles Controlled Unclassified Information (CUI). By “enclaving” your data—creating a specific, locked-down environment for defense work—you can drastically reduce the number of devices and people that need to meet the high-level CMMC standards.
 
-**Gap Assessment First:** Don’t buy new software yet. Use your existing resources to see where you already stand. You might find you’re already 60% of the way there just by turning on features you already pay for in Microsoft 365 or Google Workspace.
+**Gap Assessment First:** Don’t buy new software yet. Use your existing resources to see where you already stand. You might find you can close some gaps just by turning on features you already pay for in Microsoft 365 or Google Workspace.
 
 **Continuous Monitoring vs. One-Time Project:** The ***biggest waste*** of resources is treating CMMC like a final exam you “cram” for. If you don’t build it into your daily operations, you’ll spend twice as much fixing it when the next audit rolls around.
 
@@ -73,7 +73,7 @@ While the hurdles are high, the benefits are real. Beyond just “keeping your c
 
 **Supply Chain Trust:** Large Prime contractors are currently pruning their lists. They want to work with subcontractors who won’t get them kicked off a project due to a data breach.
 
-**Reduced Liability & Claim Success:** Certification acts as a “seal of due diligence.” Reports from security firms like [BitLyft](https://www.bitlyft.com/bitlyftnews/the-role-of-cmmc-in-cybersecurity-insurance-and-liability-protection) indicate that businesses adhering to advanced standards like CMMC are significantly less likely to face liability claims following a breach, as they can demonstrate they met rigorous, federally mandated protocols. Furthermore, having these controls in place reduces the risk of insurance claim denials, which often occur when an organization fails to maintain the “adequate security” promised in their policy.
+**Due Diligence:** If a breach leads to a claim, your assessment records can help show which protections you had in place. They can also help show your insurer that you maintained the security you promised in your policy.
 
 ### **Bottom line**
 

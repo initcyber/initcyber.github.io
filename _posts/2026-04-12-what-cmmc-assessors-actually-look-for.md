@@ -17,7 +17,7 @@ A CMMC Level 2 assessment covers all 110 practices across 14 domains. The assess
 
 Examine means they’re looking at documentation. Interview means they’re talking to your people. Test means they’re running something in your environment or watching you run it. For most practices, they’ll use a combination of all three.
 
-The assessment results in a finding of MET or NOT MET for each practice. You need all 110 to hit MET to achieve certification. If practices are NOT MET, you go into a POA&M process for some, but not all, deficiencies. Some findings are immediate disqualifiers.
+The assessment results in a finding of [MET, NOT MET, or NOT APPLICABLE](https://www.ecfr.gov/current/title-32/section-170.24) for each practice. For Final Level 2 status, all 110 have to be MET or NOT APPLICABLE. If some are NOT MET, you may still get Conditional status if you score at least 88 and every open item is one [the rule allows on a POA&M](https://www.ecfr.gov/current/title-32/section-170.21). You then have 180 days to close those items. Gaps the rule does not allow on a POA&M block even Conditional status.
 
 **What They’re Actually Evaluating**
 
@@ -65,3 +65,5 @@ If you’re preparing for an upcoming assessment and want an outside perspective
 
 - [NIST SP 800-171A](https://csrc.nist.gov/pubs/sp/800/171/a/final): the examine, interview, and test methods for each requirement
 - [32 CFR 170.17](https://www.ecfr.gov/current/title-32/section-170.17): Level 2 certification assessment requirements
+- [32 CFR 170.21](https://www.ecfr.gov/current/title-32/section-170.21): what a POA&M can include, and the 180-day closeout
+- [32 CFR 170.24](https://www.ecfr.gov/current/title-32/section-170.24): assessment findings and scoring

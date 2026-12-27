@@ -10,7 +10,7 @@ excerpt: "Level 1 is a 15-control annual self-attestation. Level 2 is a 110-cont
 
 ## What Is CMMC Level 1?
 
-CMMC Level 1 applies to contractors who handle Federal Contract Information (FCI) but not Controlled Unclassified Information (CUI). It covers 15 practices drawn from FAR 52.204-21: basic cybersecurity hygiene covering antivirus, access control, password management, and similar foundational controls.
+CMMC Level 1 applies to contractors who handle Federal Contract Information (FCI) but not Controlled Unclassified Information (CUI). It covers 15 practices drawn from FAR 52.204-21 ([52.240-93](https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-40) in newer contracts): basic cybersecurity hygiene covering antivirus, access control, password management, and similar foundational controls.
 
 Level 1 is self-attested annually. You document your implementation, a senior official signs off, and you submit to the Supplier Performance Risk System (SPRS). No third-party assessor required.
 
@@ -34,13 +34,22 @@ This is why the readiness phase matters. Before you spend on remediation, you ne
 
 ## What If I Am a Subcontractor to a Prime?
 
-Flow-down is the key concept. If a prime contractor receives CUI and passes any portion of that work or related data to you, the CMMC requirement flows down. Your level depends on what data you touch, not whether your name is on the prime contract.
+Flow-down is the key concept. If a prime contractor receives CUI and passes any portion of that work or related data to you, the CMMC requirement flows down. Your level depends on what data you process, store, or transmit on your own systems, not whether your name is on the prime contract.
 
-Many subcontractors underestimate this. If you manufacture to controlled specifications, support a system that processes CUI, or access any government IT system as part of your work, assume Level 2 applies and verify with your prime.
+[The rule](https://www.ecfr.gov/current/title-32/section-170.23) sets these minimums:
+
+| What you handle | What the prime contract requires | Your minimum status |
+| --- | --- | --- |
+| FCI only | Any level | Level 1 (Self) |
+| CUI | Level 2 (Self) | Level 2 (Self) |
+| CUI | Level 2 (C3PAO) or Level 3 | Level 2 (C3PAO) |
+
+Many subcontractors underestimate this. If you manufacture to controlled specifications or support a system that processes CUI, assume Level 2 applies and verify with your prime.
 
 ## Official Sources
 
 - [32 CFR 170.15](https://www.ecfr.gov/current/title-32/section-170.15): Level 1 self-assessment requirements
 - [32 CFR 170.17](https://www.ecfr.gov/current/title-32/section-170.17): Level 2 certification assessment requirements
+- [32 CFR 170.23](https://www.ecfr.gov/current/title-32/section-170.23): which level flows down to subcontractors
 
 *Init Cyber provides fixed-fee or hourly CMMC Level 2 gap assessments and program management for DoD prime and subcontractors.*
