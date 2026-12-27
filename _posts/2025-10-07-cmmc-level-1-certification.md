@@ -14,7 +14,7 @@ Level 1 is the most basic tier. It’s designed for companies that handle **Fede
 
 #### Step 1: Know the Requirements
 
-CMMC Level 1 is built on **[FAR 52.204-21](https://www.acquisition.gov/far/52.204-21)**, which outlines 15 safeguarding practices. These are fundamental cybersecurity measures such as:
+CMMC Level 1 is built on **[FAR 52.204-21](https://www.acquisition.gov/far/52.204-21)** ([52.240-93](https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-40) in newer contracts), which outlines 15 safeguarding practices. These are fundamental cybersecurity measures such as:
 
 1. Restricting access to systems and data
 
@@ -33,7 +33,7 @@ If you have basic IT hygiene in place, you’re already covering much of this.
 
 To submit your CMMC Level 1 self-assessment, you need access to the **Procurement Integrated Enterprise Environment (PIEE)**.
 
-1. Go to [https://piee.eb.mil]
+1. Go to [https://piee.eb.mil](https://piee.eb.mil/)
 
 2. Click **Register**
 
@@ -69,12 +69,13 @@ Log into PIEE, open SPRS, and submit your results. You’ll need to provide:
 
 4. Your CAGE Code and company details
 
-5. The name and title of the person who performed the assessment – This person is held responsible for attesting to meeting the controls outlined.
+5. An affirmation from your [Affirming Official](https://www.ecfr.gov/current/title-32/section-170.4), a senior-level representative with the authority to affirm that your company complies. This may not be the person who did the assessment.
+
 This submission is what primes and contracting officers look for to verify compliance.
 
 #### Step 5: Maintain Compliance
 
-Once you submit, you’re attesting that your company is actually following these practices. That means you need to keep them in place over time and maintain evidence.
+Once you submit, you’re attesting that your company is actually following these practices. That means you need to keep them in place over time and maintain evidence. You must keep the evidence you used for [six years from the CMMC Status Date](https://www.ecfr.gov/current/title-32/section-170.15).
 
 Examples of evidence include*:
 
@@ -105,3 +106,10 @@ The process is straightforward:
 5. Maintain compliance
 
 If you’ve already been practicing basic cybersecurity hygiene, you’re well on your way. If you have questions about completing or maintaining your Level 1 self-assessment, [reach out to us](https://initcyber.com/contact/), we will be happy to help!
+
+#### Official Sources
+
+- [32 CFR 170.4](https://www.ecfr.gov/current/title-32/section-170.4): definition of the Affirming Official
+- [32 CFR 170.15](https://www.ecfr.gov/current/title-32/section-170.15): Level 1 self-assessments and evidence retention
+- [32 CFR 170.22](https://www.ecfr.gov/current/title-32/section-170.22): affirmations
+- [FAR 52.204-21](https://www.acquisition.gov/far/52.204-21): the 15 Level 1 requirements

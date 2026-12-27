@@ -25,7 +25,7 @@ Interestingly, conducting a personal information inventory overlaps significantl
 
 ## Conducting a Privacy Assessment
 
-With your PII inventory in place, it’s time to assess your current privacy practices using a standard framework, such as ISO 27701 or the NIST Cybersecurity Framework. This assessment will help identify gaps between your existing practices and the desired level of control required by the chosen standard.
+With your PII inventory in place, it’s time to assess your current privacy practices using a standard framework, such as ISO 27701 or the [NIST Privacy Framework](https://www.nist.gov/privacy-framework). This assessment will help identify gaps between your existing practices and the desired level of control required by the chosen standard.
 
 ## Implementing Privacy Controls
 
