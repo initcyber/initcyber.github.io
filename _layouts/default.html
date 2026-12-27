@@ -18,6 +18,8 @@
   {% comment %} The plugin's JSON-LD is dropped in favour of structured-data.html {% endcomment %}
   {% capture seo_tags %}{% seo title=false %}{% endcapture %}
   {% assign seo_tags = seo_tags | split: '<script type="application/ld+json">' | first %}
+  {% comment %} The plugin treats an image path without a leading slash as relative to the page {% endcomment %}
+  {% if page.image %}{% assign page_relative_image = page.url | absolute_url | append: page.image %}{% assign site_image = page.image | absolute_url %}{% assign seo_tags = seo_tags | replace: page_relative_image, site_image %}{% endif %}
   {% if page.image %}{{ seo_tags }}{% else %}{{ seo_tags | replace: 'name="twitter:card" content="summary"', 'name="twitter:card" content="summary_large_image"' }}
   <meta property="og:image" content="{{ site.social_image | absolute_url }}" />
   <meta property="og:image:width" content="1200" />
