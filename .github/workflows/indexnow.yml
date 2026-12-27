@@ -1,0 +1,39 @@
+# Tells search engines which pages changed, using IndexNow (https://www.indexnow.org).
+# It runs only after "Deploy Jekyll site to Pages" succeeds. It is a separate workflow,
+# so nothing here can block or fail a deployment.
+name: Submit changed pages to IndexNow
+
+on:
+  workflow_run:
+    workflows: ["Deploy Jekyll site to Pages"] # Must match the name in jekyll.yml
+    types: [completed]
+    branches: ["main"]
+
+permissions:
+  contents: read
+  actions: read # To find the previous successful deployment
+
+jobs:
+  submit:
+    name: Submit changed pages
+    if: github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout the deployed commit
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Submit changed pages
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          RUN_NUMBER: ${{ github.event.workflow_run.run_number }}
+        run: |
+          # Compare with the last deployment that succeeded, so changes from a skipped or failed one are included
+          BASE_SHA=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/jekyll.yml/runs?branch=main&status=success&per_page=100" \
+            --jq "[.workflow_runs[] | select(.run_number < $RUN_NUMBER)] | max_by(.run_number) | .head_sha // empty")
+          python3 .github/scripts/indexnow.py "$BASE_SHA" "$HEAD_SHA"
