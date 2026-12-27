@@ -31,7 +31,7 @@ During this initial enforcement phase:
 
 - The DoD retains discretion to require Level 2 certified third-party assessments (via C3PAOs) for contracts deemed critical.
 
-- Roughly 65% of the Defense Industrial Base will face immediate impact from these requirements.
+- [DoD estimated in the rule](https://www.govinfo.gov/content/pkg/FR-2025-09-10/html/2025-17359.htm) that, once CMMC is fully in place, 64% of affected companies will need only a self-assessment: 62% at Level 1 and 2% at Level 2.
 
 - 
 
@@ -57,7 +57,7 @@ The new rule has immediate and significant business repercussions:
 
 - Achieving Level 2 certification often demands 12 to 18 months of preparation due to the complexity of required controls.
 
-- The DoD estimates over 80,000 companies require Level 2 certification, with more than 1,500 needing Level 3 certification in the coming years.
+- [DoD estimates](https://www.govinfo.gov/content/pkg/FR-2025-09-10/html/2025-17359.htm) that about 118,000 companies will need a Level 2 certificate and about 3,400 will need Level 3, starting in the fourth year.
 
 - 
 

@@ -46,3 +46,9 @@ This shows up in a few specific ways. An IT administrator cannot explain how pri
 All three of these issues share the same root cause: a gap between what an organization has written down and what is actually happening. CMMC assessments are designed to find that gap. Organizations that have done the work to close it before the assessment starts move through the process faster and with fewer surprises.
 
 If you are preparing for a CMMC Level 2 assessment and are not sure whether any of these situations apply to your organization, a [mock assessment](/cmmc-mock-assessment/) is worth the investment. Finding these issues on your own timeline is a much better position than finding them during a formal assessment.
+
+## Official Sources
+
+- [NIST SP 800-171 Rev. 2](https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final): requirement 3.12.4 on the system security plan, and 3.2.1 and 3.2.2 on training
+- [NIST SP 800-171A](https://csrc.nist.gov/pubs/sp/800/171/a/final): the examine, interview, and test methods assessors use
+- [32 CFR 170.19](https://www.ecfr.gov/current/title-32/section-170.19): how the assessment scope is set

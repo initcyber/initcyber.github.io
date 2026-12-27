@@ -50,3 +50,8 @@ GCC High, properly configured, can satisfy a significant portion of your technic
 The rest is policy, process, training, and evidence. That work happens outside the platform and takes longer than most contractors expect.
 
 If you’ve already got GCC High stood up and want to know what’s left to close before an assessment, that’s a conversation worth having before you’re on the clock. Reach out at [info@initcyber.com](mailto:info@initcyber.com) or book a call [Here](https://cal.com/initcyber/cmmc-consultation).
+
+**Official Sources**
+
+- [NIST SP 800-171 Rev. 2](https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final): the text of every requirement cited here
+- [32 CFR 170.19](https://www.ecfr.gov/current/title-32/section-170.19): what is in scope, including cloud providers and virtual desktops

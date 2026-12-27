@@ -30,3 +30,8 @@ After certification, remember that maintaining compliance is an ongoing effort a
 Finally, stay informed about contract clause updates and any changes to CMMC requirements or DoD guidance. Compliance isn’t just about passing one audit. It’s about staying ready, maintaining trust, and safeguarding critical defense information for the long haul.
 
 Following this checklist and embracing these best practices puts you in a strong position to achieve CMMC certification and keep it, protecting your contracts and your organization’s reputation.
+
+**Official Sources**
+
+- [NIST SP 800-171A](https://csrc.nist.gov/pubs/sp/800/171/a/final): the objectives behind each requirement
+- [32 CFR 170.24](https://www.ecfr.gov/current/title-32/section-170.24): how requirements are scored, and why one missed objective makes a requirement Not Met
