@@ -2,6 +2,7 @@
 title: "CMMC Level 1 vs Level 2: What’s the Actual Difference for Subcontractors"
 description: "CMMC Level 1 or Level 2? Compare the controls, assessment type, and effort for subcontractors, and learn which contract clauses tell you what applies."
 date: 2026-04-14
+last_modified_at: 2026-12-26
 categories: ["CMMC Fundamentals"]
 excerpt: "Level 1 is a 15-control annual self-attestation. Level 2 is a 110-control requirement for DoD subcontractors handling CUI. Your contract determines whether you need a Level 2 self-assessment or a C3PAO assessment."
 ---

@@ -2,6 +2,7 @@
 title: "What CMMC Assessors Actually Look For"
 description: "See how a CMMC Level 2 assessment works, what assessors examine, interview, and test, and how to build an evidence package that shows your controls work."
 date: 2026-04-12
+last_modified_at: 2026-12-26
 image: "images/posts/04-12-2026/what-cmmc-assessors-actually-look-for.png"
 categories: ["Assessment Prep"]
 excerpt: "The C3PAO assessment process is not a mystery, but most contractors walk in underprepared because they spent all their time implementing controls and none of their time thinking about how to..."

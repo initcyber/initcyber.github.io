@@ -2,6 +2,7 @@
 title: "Who Does What in a CMMC Assessment: Roles and Responsibilities Through the Entire Lifecycle"
 description: "Who does what in a CMMC Level 2 assessment? A phase-by-phase guide to the roles of the OSC, the C3PAO, and the assessment team, from planning to close-out."
 date: 2025-10-26
+last_modified_at: 2026-12-26
 image: "images/posts/10-26-2025/who-does-what-in-a-cmmc-assessment-roles-and-responsibilities-through-the-entire-lifecycle.jpg"
 categories: ["Assessment Prep"]
 excerpt: "Successfully navigating a Cybersecurity Maturity Model Certification (CMMC) assessment requires clear understanding of the personnel involved and their responsibilities across all phases of the..."

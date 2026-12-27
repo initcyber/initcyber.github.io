@@ -2,6 +2,7 @@
 title: "Understanding the Different CMMC Levels"
 description: "Compare CMMC Levels 1, 2, and 3: the information each one protects, the controls required, how each is assessed, and how to tell which applies to you."
 date: 2025-11-21
+last_modified_at: 2026-12-26
 image: "images/posts/11-21-2025/the-top-10-mistakes-companies-make-with-cmmc.png"
 categories: ["CMMC Fundamentals"]
 excerpt: "If you’re working with the Department of Defense or in the defense industrial base, understanding the different CMMC levels is key to meeting compliance and protecting sensitive information. The..."

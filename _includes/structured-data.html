@@ -81,6 +81,7 @@
       "description": {{ page.description | default: page.excerpt | strip_html | normalize_whitespace | jsonify }},
       "image": {{ page.image | default: site.social_image | absolute_url | jsonify }},
       "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+      {% if page.last_modified_at %}"dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }},{% endif %}
       "articleSection": {{ page.categories | jsonify }},
       "url": {{ page_url | jsonify }},
       "mainEntityOfPage": {{ page_url | jsonify }},

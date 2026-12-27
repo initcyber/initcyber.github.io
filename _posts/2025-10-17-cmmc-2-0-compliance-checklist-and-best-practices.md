@@ -2,6 +2,7 @@
 title: "CMMC 2.0 Compliance Checklist and Best Practices"
 description: "A step-by-step CMMC 2.0 checklist for defense contractors: confirm your level, run a gap assessment, close the gaps, and keep your compliance current."
 date: 2025-10-17
+last_modified_at: 2026-12-26
 image: "images/posts/10-17-2025/cmmc-2-0-compliance-checklist-and-best-practices.png"
 categories: ["CMMC Fundamentals"]
 excerpt: "Achieving and maintaining CMMC 2.0 compliance requires a clear, step-by-step approach. With the latest updates to the requirements and DoD contract clauses, contractors need to understand what’s..."

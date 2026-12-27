@@ -2,6 +2,7 @@
 title: "Incident Response in a Changing World: Navigating the Complexities of Data Privacy"
 description: "How to plan incident response with data privacy in mind, using the NIST Cybersecurity and Privacy Frameworks to detect, respond to, and recover from incidents."
 date: 2024-09-11
+last_modified_at: 2026-12-26
 image: "images/posts/09-11-2024/incident-response-privacy.png"
 categories: ["Privacy & GRC"]
 excerpt: "Incident Response in a Changing World: Navigating the Complexities of Data Privacy"

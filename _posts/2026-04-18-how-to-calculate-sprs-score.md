@@ -2,6 +2,7 @@
 title: "How to Calculate Your SPRS Score Before Your Assessment"
 description: "Learn how SPRS scoring works, how the 1, 3, and 5 point deductions add up, and how to calculate your own score before a C3PAO assessment."
 date: 2026-04-18
+last_modified_at: 2026-12-26
 image: "images/posts/04-18-2026/how-to-calculate-sprs-score.png"
 categories: ["Assessment Prep"]
 excerpt: "Your SPRS score is visible to every DoD contracting officer who pulls your record. Knowing what it should be before a C3PAO confirms it lets you make informed decisions about remediation spending..."

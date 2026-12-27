@@ -2,6 +2,7 @@
 title: "7 Questions a C3PAO Will Ask You First"
 description: "Prepare for your first C3PAO conversation. Here are seven questions assessors ask about CUI scope, your SSP, and data handling, and why each one matters."
 date: 2026-03-27
+last_modified_at: 2026-12-26
 image: "images/posts/03-27-2026/7-questions-a-c3pao-will-ask-you-first.png"
 categories: ["Assessment Prep"]
 excerpt: "Before a Certified Third-Party Assessment Organization (C3PAO) ever opens your System Security Plan or starts walking through your practices, they need to understand your environment at a basic..."

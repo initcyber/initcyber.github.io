@@ -2,6 +2,7 @@
 title: "The importance of a Privacy Program"
 description: "Why your business needs a privacy program, how to start with a personal information inventory, and how privacy and security teams can share the work."
 date: 2024-09-09
+last_modified_at: 2026-12-26
 image: "images/posts/09-09-2024/the-importance-of-a-privacy-program.png"
 categories: ["Privacy & GRC"]
 excerpt: "In today’s digital world, businesses are gathering and storing huge amounts of personal information from customers, employees, and partners. However, this wealth of data also brings significant risks..."

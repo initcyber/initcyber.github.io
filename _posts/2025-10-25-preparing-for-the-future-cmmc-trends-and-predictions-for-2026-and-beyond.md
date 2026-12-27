@@ -2,6 +2,7 @@
 title: "Preparing for the Future: CMMC Trends and Predictions for 2026 and Beyond"
 description: "CMMC trends to watch in 2026 and beyond, from continuous monitoring to more rigorous assessments and automation, and how contractors can prepare now."
 date: 2025-10-25
+last_modified_at: 2026-12-26
 image: "images/posts/10-25-2025/preparing-for-the-future-cmmc-trends-and-predictions-for-2026-and-beyond.png"
 categories: ["DFARS & Regulatory"]
 excerpt: "If you’re involved in the defense contracting world, you know how fast things change when it comes to cybersecurity requirements like CMMC. The rules that apply today might look very different in..."
