@@ -19,17 +19,17 @@ For CMMC Level 2, your CA policies need to address three things: enforcing MFA u
 
 **Policy 1: Require MFA for All Users**
 
-This is the baseline. Every user in your GCC High enclave, not just admins, authenticates with MFA on every login. No exceptions for convenience, no exclusions for executives who find it annoying.
+This is the baseline. Every user in your GCC High enclave, not just admins, authenticates with MFA on every login. The only exclusions are documented break-glass accounts, covered in Policy 4. No exceptions for convenience, and none for executives who find it annoying.
 
-Scope this policy to all users and all cloud applications. Use phishing-resistant MFA methods where possible. Microsoft Authenticator with number matching is the minimum. FIDO2 security keys are better for high-privilege accounts.
+Scope this policy to all users except documented break-glass accounts, and to all cloud applications. Use phishing-resistant MFA methods where possible. CMMC does not name a specific product or method. We recommend Microsoft Authenticator with number matching as a minimum, and FIDO2 security keys for high-privilege accounts.
 
-This directly satisfies IA.L2-3.5.3.
+This covers the cloud sign-in part of IA.L2-3.5.3, not all of it. The requirement also calls for MFA on local access to privileged accounts, such as an administrator signing in directly at a server or workstation. Conditional Access does not cover that sign-in, so you need a separate control for it.
 
 **Policy 2: Block Legacy Authentication**
 
 Legacy authentication protocols like SMTP AUTH, IMAP, POP3, and older Office clients don’t support modern MFA. If legacy authentication is enabled in your tenant, an attacker with a valid password can bypass your MFA policies entirely.
 
-Create a CA policy that blocks all legacy authentication for all users with no exceptions. Yes, this will break things. Old email clients, shared mailbox configurations, and certain line-of-business applications often rely on legacy auth. Find those dependencies before you turn the policy on, and fix them. Running legacy auth in a CMMC environment is not an option.
+Create a CA policy that blocks all legacy authentication for all users except documented break-glass accounts. Yes, this will break things. Old email clients, shared mailbox configurations, and certain line-of-business applications often rely on legacy auth. Find those dependencies before you turn the policy on, and fix them. Running legacy auth in a CMMC environment is not an option.
 
 **Policy 3: Require Compliant Devices**
 
@@ -43,7 +43,7 @@ This satisfies several requirements across the CM and SC domains and gives you a
 
 Your privileged accounts need their own CA policies with tighter controls. Consider requiring phishing-resistant MFA specifically for admin roles, restricting admin access to specific trusted locations or compliant privileged access workstations, and enforcing sign-in frequency limits so admin sessions don’t persist indefinitely.
 
-Break-glass accounts need to be excluded from CA policies so you can recover access if something goes wrong, but those accounts should have long, complex passwords, be stored securely, and every use should trigger an alert.
+Break-glass accounts need to be excluded from CA policies that block or restrict sign-in, so you can recover access if something goes wrong. That does not mean leaving them without MFA. Microsoft [recommends passkeys (FIDO2)](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access) for these accounts, or certificates if you already have a PKI, and says both meet its mandatory MFA requirement. Store the credentials securely, document the accounts, and set an alert for every use.
 
 **Test Before You Enforce**
 
@@ -63,3 +63,4 @@ If you want a second set of eyes on your CA configuration before an assessment, 
 
 - [NIST SP 800-171 Rev. 2](https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final): the text of requirement 3.5.3 on multi-factor authentication
 - [Block legacy authentication with Conditional Access](https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-block-legacy-authentication): Microsoft's setup steps
+- [Manage emergency access accounts](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access): Microsoft's guidance on break-glass accounts

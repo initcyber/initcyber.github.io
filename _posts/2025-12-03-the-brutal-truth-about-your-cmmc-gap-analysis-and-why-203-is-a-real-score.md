@@ -23,17 +23,19 @@ Most people are shocked to learn that the lowest possible score for a CMMC asses
 
 How is that possible?
 
-The DoD’s scoring methodology weights controls by importance.
+The DoD’s scoring methodology weights each control by what a gap would do to your security.
 
-- **Basic hygiene** controls cost you **1 point** if missed.
+- **1 point:** a limited or indirect effect.
 
-- **Moderate impact** controls cost you **3 points**.
+- **3 points:** a specific and confined effect.
 
-- **Critical controls** (the “heavy hitters”) cost you **5 points**.
+- **5 points:** a gap that could lead to significant exploitation of your network or loss of CUI.
+
+Don’t assume the basics are cheap. Many basic requirements are worth 5 points.
 
 Here is the kicker: If you miss a 5-point control, like  CA.L2-3.12.1 – SECURITY CONTROL ASSESSMENT, you don’t just get a zero for that question. You *lose* those 5 points from your total score.
 
-If you have absolutely no security program in place, you technically start at -203. Most contractors doing their first honest self-assessment land somewhere between **-50 and +20**. If that’s you, don’t panic. That is normal for a first run. But you need to know that number so you can fix it.
+If you have a System Security Plan and nothing else in place, you score -203. Without a current System Security Plan, there is no valid score at all. In our experience, most contractors doing their first honest self-assessment land somewhere between **-50 and +20**. If that’s you, don’t panic. That is normal for a first run. But you need to know that number so you can fix it.
 
 ## The “Pencil Whipping” Trap
 
@@ -47,7 +49,7 @@ This happens when you mark a control as “Met” because you *kind of* do it.
 
 - **The Reality:** The assessment objective really asks: *Have you identified the authorized users? What about those processes acting on behalf of those users? What about those devices? (oh, by the way, is this written in a policy/procedure anywhere to show you have proof of doing so?)*
 
-If you miss **one** part of that objective ([Check out the CMMC L2 Assessment Guide Here](https://dodcio.defense.gov/Portals/0/Documents/CMMC/AssessmentGuideL2v2.pdf)), the score for the entire control is **zero**. There is no partial credit in CMMC (with the sole exception of MFA, but don’t bank on that saving you… Furthermore, you can get a conditional certification with less than 110 but you need 110 for the final certification!
+If you miss **one** part of that objective ([Check out the CMMC L2 Assessment Guide Here](https://dodcio.defense.gov/Portals/0/Documents/CMMC/AssessmentGuideL2v2.pdf)), the score for the entire control is **zero**. There is almost no partial credit in CMMC. The [only two exceptions](https://www.ecfr.gov/current/title-32/section-170.24) are multi-factor authentication (3.5.3) and FIPS-validated encryption (3.13.11), but don’t bank on those saving you. Furthermore, you can get a conditional certification with less than 110 but you need 110 for the final certification!
 
 ## The Two Documents You Can’t Live Without
 
@@ -64,3 +66,8 @@ If you are serious about keeping your DoD contracts, you need to stop assuming y
 Open our [SPRS score calculator](/sprs-score-calculator/) and go through the 110 controls. Be honest. If your score is negative, that’s fine. But you can’t fix what you don’t measure.
 
 Get your number. Then let’s get to work.
+
+## Official Sources
+
+- [32 CFR 170.24](https://www.ecfr.gov/current/title-32/section-170.24): the scoring methodology, including point values and partial credit
+- [32 CFR 170.21](https://www.ecfr.gov/current/title-32/section-170.21): what a Conditional status allows

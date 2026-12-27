@@ -49,29 +49,35 @@ The 14 CMMC Level 2 Practice Domains
 
 - System & Information Integrity (SI)
 
-To achieve certification, an accredited Third-Party Assessment Organization, known as a **C3PAO**, will assess your organization against all 110 controls and their 320 underlying assessment objectives. Pass everything, and you receive a Final Level 2 certificate valid for three years. Fall short but hit at least 80% (with all critical controls in place), and you can receive a Conditional certificate, but you’ll have exactly **180 days** to close the gaps before that certification lapses.
+To achieve certification, an authorized CMMC Third-Party Assessment Organization, known as a **C3PAO**, will assess your organization against all 110 controls and their 320 underlying assessment objectives. Pass everything, and you receive a Final Level 2 certificate valid for three years. Fall short but score at least 88 out of 110, with nothing open except items [the rule allows on a POA&M](https://www.ecfr.gov/current/title-32/section-170.21), and you can receive a Conditional certificate, but you’ll have exactly **180 days** to close the gaps before that certification lapses.
 
 ## Why Printing CUI Is a Bigger Deal Than Most Executives Realize
 
 Here is a common misconception: CMMC is a cybersecurity program, so it mainly applies to our IT systems. In reality, **any printed document containing CUI is subject to the same protections as digital CUI** — and that is where many manufacturing and defense contractor organizations are the most exposed.
 
-Under CMMC Level 2, hardcopy documents, printed technical drawings, engineering specifications, procurement documents, are treated as “media” in the same category as USB drives or laptops. That means the following requirements apply directly to your printers and the documents they produce:
+Under CMMC Level 2, hardcopy documents, printed technical drawings, engineering specifications, procurement documents, are treated as “media” in the same category as USB drives or laptops. Some of what follows is required for your printers and the documents they produce. The rest is good practice that makes the requirements easier to meet and to prove.
 
-CUI Printing Requirements at a Glance
+**Required by NIST SP 800-171**
 
-- **Marking:** Every printed CUI document must be visibly labeled as “CUI” per DoD guidelines
+- **Marking:** Mark printed CUI with the necessary CUI markings and distribution limitations (3.8.4)
 
-- **Access control:** Only authorized personnel may access CUI printers, authentication at the device (badge, PIN, or card) is required
+- **Access:** Limit access to printed CUI to authorized users (3.8.2)
 
-- **Physical location:** CUI printers should be in controlled, access-restricted areas, not in open common spaces
+- **Physical access:** Limit physical access to printers and other equipment to authorized people (3.10.1)
 
-- **Storage:** Printed CUI must be stored in locked cabinets or secure rooms when not in use
+- **Storage:** Physically control and securely store paper that contains CUI (3.8.1)
 
-- **Audit logging:** Print jobs must be logged… who printed what, on which device, and when
+- **Sanitization and destruction:** Sanitize or destroy paper, printer memory, and internal drives that hold CUI before disposal or reuse (3.8.3). Sanitize equipment before it leaves for off-site maintenance (3.7.3)
 
-- **Sanitization:** Printer memory and internal hard drives must be purged before maintenance or disposal
+**Good practice**
 
-- **Destruction:** CUI documents must be destroyed via cross-cut shredding (or stronger) with a record kept
+- Badge or PIN release at the printer
+
+- A log of print jobs: who printed what, on which device, and when
+
+- Cross-cut shredding
+
+- A record of what was destroyed and when
 
 > 
 
@@ -93,7 +99,7 @@ Multi-Site Assessment Focus Areas
 
 - Whether physical security controls (badge readers, visitor logs, secure rooms) are consistent across all facilities
 
-- Whether all CUI printers across every location are inventoried, access-controlled, and logged
+- Whether all CUI printers across every location are inventoried and access-controlled
 
 - Whether employees at every location have received security awareness training
 
@@ -105,11 +111,11 @@ Multi-Site Assessment Focus Areas
 
 ## The Certification Process: What to Expect
 
-Getting to CMMC Level 2 certification is not a quick project. For most organizations starting from scratch, the realistic timeline from beginning to final certificate is **12 to 24 months**. Here is a high-level view of the process:
+Getting to CMMC Level 2 certification is not a quick project. For most organizations starting from scratch, the realistic timeline from beginning to final certificate is **6 to 18 months**. Here is a high-level view of the process:
 
 ### 1. Gap Assessment & Scoping
 
-Before anything else, you need an honest picture of where you stand against all 110 controls, across every location. This is often done through a readiness assessment with a CMMC consultant or your chosen C3PAO. The output is a clear gap analysis tied to each of your facilities.
+Before anything else, you need an honest picture of where you stand against all 110 controls, across every location. This is often done through a readiness assessment with a CMMC consultant or a C3PAO that offers consulting. The C3PAO that helps you prepare [can't be the one that certifies you](https://www.ecfr.gov/current/title-32/section-170.8). The output is a clear gap analysis tied to each of your facilities.
 
 ### 2. Remediation & Implementation
 
@@ -121,7 +127,7 @@ Your SSP must describe how every one of the 110 controls is implemented across y
 
 ### 4. C3PAO Assessment
 
-An accredited C3PAO will conduct a formal assessment, reviewing your documentation, interviewing key personnel, observing security practices, and in the case of multi-site organizations, visiting each location in scope. Assessment itself typically takes one to two weeks, with the final report delivered within two weeks after.
+An authorized C3PAO will conduct a formal assessment, reviewing your documentation, interviewing key personnel, observing security practices, and in the case of multi-site organizations, visiting each location in scope. Assessment itself typically takes one to two weeks, with the final report delivered within two weeks after.
 
 ### 5. Certification & Ongoing Compliance
 
@@ -129,9 +135,9 @@ Upon passing, you receive your certificate which is valid for three years. You�
 
 ## The Timeline Pressure Is Real
 
-As of November 2025, CMMC Level 2 self-assessments are already a condition of award for many DoD contracts. Third-party assessments by a C3PAO are expected to become required on a broader range of contracts through 2026 and 2027. By November 2027, the requirement extends to existing contracts — not just new ones.
+As of November 2025, CMMC Level 2 self-assessments are already a condition of award for many DoD contracts. You need a C3PAO assessment when your contract requires it.
 
-That means organizations that have not started their compliance journey are already behind. And with demand for C3PAO assessors far outpacing supply, scheduling delays are common. The companies getting certified are the ones that started planning 12 to 18 months ago.
+That means organizations that have not started their compliance journey are already behind. And with demand for C3PAO assessors far outpacing supply, scheduling delays are common. The companies getting certified are the ones that started planning early.
 
 > 
 
@@ -142,3 +148,9 @@ Waiting until a contract requires CMMC certification before starting the process
 If you are operating multiple locations and handling CUI, especially if your teams are printing technical documents, drawings, or specs — the place to start is a clear-eyed [gap assessment](/cmmc-gap-analysis/). You need to know which of your 110 required controls are already in place, which are partially implemented, and which are missing entirely — and you need that picture across every site, not just headquarters.
 
 From there, the path forward is a prioritized remediation plan, a well-documented SSP, and a realistic timeline that accounts for the complexity of your multi-site environment. The organizations that approach this methodically — treating it as an enterprise-wide program rather than an IT project — are the ones that reach certification without surprises.
+
+## Official Sources
+
+- [NIST SP 800-171 Rev. 2](https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final): media protection (3.8), maintenance (3.7), and physical protection (3.10)
+- [32 CFR 170.17](https://www.ecfr.gov/current/title-32/section-170.17): Level 2 C3PAO assessments
+- [32 CFR 170.21](https://www.ecfr.gov/current/title-32/section-170.21): what a POA&M can include and the 180-day limit
