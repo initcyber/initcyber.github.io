@@ -39,13 +39,13 @@ High‑impact priorities for IT leaders wearing the CISO hat include:
 
 - Getting scoping right: clearly defining what systems store or process FCI/CUI, and limiting that footprint.​
 
-- Closing obvious control gaps: MFA everywhere, strong backups, patching, endpoint protection, and basic logging.​
+- Closing obvious control gaps: MFA everywhere, patching, endpoint protection, and basic logging. Strong backups are good practice too, but the CMMC Level 2 requirement is to protect the confidentiality of backed-up CUI (3.8.9).​
 
 - Building minimal but real governance: written policies, repeatable procedures, training, and evidence collection for assessors.​
 
 ## How IT and Finance Share the CISO Hat
 
-CMMC 2.0 success in smaller organizations comes from tight collaboration between the people who understand the technology and the people who control the money and risk posture. IT leaders can map CMMC requirements to specific projects, while CFOs decide how quickly to close gaps and how much residual risk is acceptable.​
+CMMC 2.0 success in smaller organizations comes from tight collaboration between the people who understand the technology and the people who control the money and risk posture. IT leaders can map CMMC requirements to specific projects, while CFOs decide how quickly to close gaps and how much residual risk is acceptable. There is one limit: you can't accept the risk of an unmet CMMC requirement. Each one has to be [MET or not applicable](https://www.ecfr.gov/current/title-32/section-170.24), or be on a POA&M [the rule allows](https://www.ecfr.gov/current/title-32/section-170.21).​
 
 A practical division of labor often looks like:
 
@@ -58,3 +58,9 @@ A practical division of labor often looks like:
 Because CMMC 2.0 is nuanced and evolving, many SMBs augment their in‑house “CISO by necessity” with external expertise such as a virtual CISO (vCISO) or specialized CMMC consultants. These partners can help interpret requirements, prioritize remediation, and prepare for assessments, while the internal IT and finance leaders still retain ultimate accountability.​
 
 This model lets IT leaders and CFOs keep the CISO hat for strategy and decision‑making, while offloading some of the heavy lifting around frameworks, documentation, and readiness reviews. For most small and medium defense contractors, that blend of internal ownership and targeted outside help is the most realistic path to sustainable CMMC 2.0 compliance.
+
+## Official Sources
+
+- [NIST SP 800-171 Rev. 2](https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final): protecting backup CUI (3.8.9)
+- [32 CFR 170.21](https://www.ecfr.gov/current/title-32/section-170.21): what a POA&M can include
+- [32 CFR 170.24](https://www.ecfr.gov/current/title-32/section-170.24): how requirements are scored

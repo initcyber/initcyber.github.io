@@ -7,6 +7,8 @@ categories: ["DFARS & Regulatory"]
 excerpt: "If you’re involved in the defense contracting world, you know how fast things change when it comes to cybersecurity requirements like CMMC. The rules that apply today might look very different in..."
 ---
 
+*These predictions are our opinion as of October 2025. They are not official DoD guidance.*
+
 If you’re involved in the defense contracting world, you know how fast things change when it comes to cybersecurity requirements like CMMC. The rules that apply today might look very different in just a year or two. That’s why preparing for the future isn’t just smart, it’s necessary. Staying ahead of CMMC trends and understanding what’s coming in 2026 and beyond can save you a lot of headaches and help you keep your contracts.
 
 One of the biggest trends we’re seeing is that compliance is becoming more demanding. The Department of Defense isn’t just interested in seeing that you can check boxes; they want proof that you have real, effective cybersecurity controls in place all the time. The push is toward continuous monitoring, stronger incident response capabilities, and better supply chain security. If you aren’t focusing on these, now is the time to start.

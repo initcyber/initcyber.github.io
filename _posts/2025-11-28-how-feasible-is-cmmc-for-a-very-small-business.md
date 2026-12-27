@@ -19,7 +19,7 @@ Before spending a dime, determine if you handle Federal Contract Information (FC
 
 2. **CUI** triggers CMMC Level 2, which requires significantly more controls.
 
-**Action:** Read your contract for DFARS clauses. If DFARS 252.204-7012 is present, check whether you'll receive or create CUI. The clause appears in most DoD contracts, so its presence alone doesn't mean Level 2 applies. FAR 52.204-21 indicates FCI (Level 1). Keep your scope small: fewer people and devices touching this data means less work.
+**Action:** Read your contract for DFARS clauses. If DFARS 252.204-7012 is present, check whether you'll receive or create CUI. The clause appears in most DoD contracts, so its presence alone doesn't mean Level 2 applies. FAR 52.204-21 ([52.240-93](https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-40) in newer contracts) indicates FCI (Level 1). Keep your scope small: fewer people and devices touching this data means less work.
 
 ### 2. Learn the CMMC levels in plain terms
 
@@ -73,7 +73,7 @@ Leveraging secure cloud providers can “inherit” security controls, saving yo
 
 Documentation is often the hardest part for small firms, but it is mandatory.
 
-1. **Level 1** requires you to document that the practices are done.
+1. **Level 1** requires you to document that the practices are done. A POA&M is not allowed at Level 1, so every practice has to be met.
 
 2. **Level 2** requires a System Security Plan (SSP) describing how you meet requirements and a Plan of Action and Milestones (POA&M) for fixing gaps.
 
@@ -109,7 +109,7 @@ The most effective way to cut costs is to reduce the number of assets that need 
 
 ### 12. Prepare for assessment
 
-1. **Level 1:** You must perform a **self-assessment** annually and submit the score to the Supplier Performance Risk System (SPRS).
+1. **Level 1:** You must perform a **self-assessment** annually and submit the result and an affirmation in the Supplier Performance Risk System (SPRS). Level 1 has no numeric score.
 
 2. **Level 2:** Your contract determines whether you need a Level 2 self-assessment or a C3PAO assessment. Either one is repeated every three years.
 
@@ -136,3 +136,11 @@ Security is a habit, not a checklist. Update your SSP whenever you add new softw
 ## Conclusion
 
 CMMC is doable for a very small business if you plan well and strictly limit your scope. For most VSBs, the journey starts with Level 1, which focuses on basic, common-sense hygiene that protects your business anyway. By fixing high-impact controls like MFA and backups first, and accurately scoping your environment, you can meet DoD requirements and continue winning contracts.
+
+## Official Sources
+
+- [32 CFR 170.15](https://www.ecfr.gov/current/title-32/section-170.15): Level 1 self-assessments and affirmations
+- [32 CFR 170.16](https://www.ecfr.gov/current/title-32/section-170.16): Level 2 self-assessments
+- [32 CFR 170.17](https://www.ecfr.gov/current/title-32/section-170.17): Level 2 C3PAO assessments
+- [32 CFR 170.21](https://www.ecfr.gov/current/title-32/section-170.21): what a POA&M can include
+- [FAR 52.204-21](https://www.acquisition.gov/far/52.204-21): the 15 Level 1 requirements
