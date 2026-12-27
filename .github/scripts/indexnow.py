@@ -67,6 +67,8 @@ def changed_paths(base, head):
     items = git("diff", "--name-status", "--no-renames", "-z", base, head).split("\0")
     current, removed = set(), set()
     for path in items[1::2]:
+        if not path.endswith((".md", ".markdown", ".html")):
+            continue  # Images and other files are never pages, and may not be text
         new = page_path(path, source(head, path))
         old = page_path(path, source(base, path))
         if new:
