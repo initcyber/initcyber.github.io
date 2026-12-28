@@ -54,7 +54,7 @@ Compliance is expensive, both in terms of money and man-hours. To avoid burning 
 
 **Scope Small, Think Big:** Don’t try to certify your entire company if only 10% of your staff handles Controlled Unclassified Information (CUI). By “enclaving” your data—creating a specific, locked-down environment for defense work—you can drastically reduce the number of devices and people that need to meet the high-level CMMC standards.
 
-**Gap Assessment First:** Don’t buy new software yet. Use your existing resources to see where you already stand. You might find you can close some gaps just by turning on features you already pay for in Microsoft 365 or Google Workspace.
+**[Gap Assessment](/cmmc-gap-analysis/) First:** Don’t buy new software yet. Use your existing resources to see where you already stand. You might find you can close some gaps just by turning on features you already pay for in Microsoft 365 or Google Workspace.
 
 **Continuous Monitoring vs. One-Time Project:** The ***biggest waste*** of resources is treating CMMC like a final exam you “cram” for. If you don’t build it into your daily operations, you’ll spend twice as much fixing it when the next audit rolls around.
 

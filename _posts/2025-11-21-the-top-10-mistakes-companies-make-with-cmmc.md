@@ -42,4 +42,4 @@ Without clear leadership support and defined accountability, CMMC initiatives st
 **10. Attempting to Navigate CMMC Alone**
 The complexity of CMMC 2.0 means that many organizations benefit from outside expertise. Trying to “go it alone” often results in costly mistakes or delays. Engaging trusted third-party consultants or advisors can help you avoid pitfalls, streamline certification, and ensure you meet all requirements.
 
-Avoiding these common mistakes sets you on a smoother path to CMMC certification and helps protect your ability to compete for and win DoD contracts. If you want help building your readiness plan, [book a free 20-minute consultation](https://cal.com/initcyber/cmmc-consultation).
+Avoiding these common mistakes sets you on a smoother path to CMMC certification and helps protect your ability to compete for and win DoD contracts. If you want help building your [readiness plan](/cmmc-gap-analysis/), [book a free 20-minute consultation](https://cal.com/initcyber/cmmc-consultation).

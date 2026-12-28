@@ -34,7 +34,7 @@ Before spending a dime, determine if you handle Federal Contract Information (FC
 
 ### 3. Do a gap analysis (find what’s missing)
 
-Compare your current security posture against the requirements.
+A [CMMC gap analysis](/cmmc-gap-analysis/) compares your current security posture against the requirements.
 
 1. For **Level 1**, check if you meet the 15 basic practices (like password protection and antivirus).
 
