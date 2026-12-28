@@ -34,6 +34,8 @@ jobs:
           RUN_NUMBER: ${{ github.event.workflow_run.run_number }}
         run: |
           # Compare with the last deployment that succeeded, so changes from a skipped or failed one are included
-          BASE_SHA=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/jekyll.yml/runs?branch=main&status=success&per_page=100" \
-            --jq "[.workflow_runs[] | select(.run_number < $RUN_NUMBER)] | max_by(.run_number) | .head_sha // empty")
-          python3 .github/scripts/indexnow.py "$BASE_SHA" "$HEAD_SHA"
+          BASE=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/jekyll.yml/runs?branch=main&status=success&per_page=100" \
+            --jq "[.workflow_runs[] | select(.run_number < $RUN_NUMBER)] | max_by(.run_number) | \"\(.head_sha) \(.run_started_at)\"")
+          # The start time finds posts that were merged earlier and went live today
+          read -r BASE_SHA BASE_TIME <<< "$BASE"
+          python3 .github/scripts/indexnow.py "$BASE_SHA" "$HEAD_SHA" "$BASE_TIME"

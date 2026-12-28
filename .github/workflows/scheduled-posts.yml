@@ -1,0 +1,40 @@
+# Publishes posts that were merged before their date. Once a day it checks for a post
+# whose date has arrived since the last successful deployment. If there is one, it starts
+# the normal deployment. Otherwise it does nothing. It never merges or changes anything.
+#
+# GitHub turns this schedule off after 60 days without repository activity. To turn it
+# back on, open the Actions tab, choose this workflow, and select "Enable workflow".
+name: Publish scheduled posts
+
+on:
+  schedule:
+    - cron: "17 11 * * *" # 6:17 a.m. Eastern (7:17 a.m. in summer). GitHub may run it late.
+  workflow_dispatch: # A manual run always starts a deployment, so the whole chain can be tested
+
+permissions:
+  contents: read
+  actions: write # To start the deployment
+
+jobs:
+  check:
+    name: Check for posts due
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Deploy if a post is due
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          SINCE=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/jekyll.yml/runs?branch=main&status=success&per_page=100" \
+            --jq '.workflow_runs | max_by(.run_number) | .run_started_at')
+          DUE=$(python3 .github/scripts/due_posts.py "$SINCE")
+          echo "Last successful deployment: $SINCE"
+          echo "Posts due since then: ${DUE:-none}"
+          if [ -n "$DUE" ] || [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+            gh workflow run jekyll.yml --repo "$GITHUB_REPOSITORY" --ref main
+          fi
