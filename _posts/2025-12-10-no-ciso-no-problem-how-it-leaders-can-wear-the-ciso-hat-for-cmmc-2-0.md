@@ -58,7 +58,7 @@ A practical division of labor often looks like:
 
 Because CMMC 2.0 is nuanced and evolving, many SMBs augment their in‑house “CISO by necessity” with external expertise such as a virtual CISO (vCISO) or specialized CMMC consultants. These partners can help interpret requirements, prioritize remediation, and prepare for assessments, while the internal IT and finance leaders still retain ultimate accountability.​
 
-This model lets IT leaders and CFOs keep the CISO hat for strategy and decision‑making, while offloading some of the heavy lifting around frameworks, documentation, and readiness reviews. For most small and medium defense contractors, that blend of internal ownership and targeted outside help is the most realistic path to sustainable CMMC 2.0 compliance.
+This model lets IT leaders and CFOs keep the CISO hat for strategy and decision‑making, while offloading some of the heavy lifting around frameworks, documentation, and [readiness reviews](/cmmc-gap-analysis/). For most small and medium defense contractors, that blend of internal ownership and targeted outside help is the most realistic path to sustainable CMMC 2.0 compliance.
 
 ## Official Sources
 

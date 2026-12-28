@@ -102,7 +102,7 @@ The firms that treated CMMC as a future problem are now finding it in the solici
 
 The good news is that Level 2 self-assessment is achievable for a small business that approaches it systematically. The 110 controls in NIST 800-171 are well-documented. The assessment process is straightforward if your environment is well-scoped and your documentation is in order. This is solvable. But it requires starting, and starting now.
 
-If you’re an SBIR/STTR firm trying to figure out where you stand, feel free to [reach out](https://initcyber.com/contact/). This is exactly the kind of problem we help defense contractors work through at Init Cyber.
+If you’re an SBIR/STTR firm trying to figure out [where you stand](/cmmc-gap-analysis/), feel free to [reach out](https://initcyber.com/contact/). This is exactly the kind of problem we help defense contractors work through at Init Cyber.
 
 **Official Sources**
 
