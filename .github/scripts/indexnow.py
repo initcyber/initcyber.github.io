@@ -1,6 +1,9 @@
 """Submit the pages that changed between two deployed commits to IndexNow.
 
-Usage: indexnow.py BASE_SHA HEAD_SHA [--dry-run]
+Usage: indexnow.py BASE_SHA HEAD_SHA [BASE_TIME] [--dry-run]
+
+BASE_TIME is when the earlier deployment started. Posts whose date arrived after it
+are submitted too, because a post merged early only goes live on its date.
 
 Only page and post source files count. Changes to layouts, includes, data,
 styles, or images never submit anything, so a shared change cannot submit the
@@ -14,7 +17,10 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from datetime import datetime, timezone
 from pathlib import Path
+
+from due_posts import due_posts, front_matter, parse_time, publish_date
 
 HOST = "initcyber.com"
 SITE = f"https://{HOST}"
@@ -40,15 +46,14 @@ def source(sha, path):
 
 def page_path(path, text):
     """Return the address path Jekyll gives a source file, or None if it is not a listed page."""
-    match = re.match(r"---\s*\n(.*?)\n---", (text or "").lstrip("\ufeff").replace("\r\n", "\n"), re.S)
-    if not match:
+    front = front_matter(text)
+    if front is None or "false" in (front.get("sitemap"), front.get("published")):
         return None
-    front = dict(re.findall(r"^(\w+):[ \t]*[\"']?(.*?)[\"']?[ \t]*$", match[1], re.M))
-    if "false" in (front.get("sitemap"), front.get("published")):
-        return None
+    post = POST.fullmatch(path)
+    if post and publish_date(Path(path).name, front) > datetime.now(timezone.utc):
+        return None  # Not live yet. It is submitted when its date arrives.
     if front.get("permalink"):
         return front["permalink"]
-    post = POST.fullmatch(path)
     if post:
         date = re.match(r"(\d{4})-(\d{2})-(\d{2})", front.get("date", ""))
         year, month, day = date.groups() if date else post.groups()[:3]
@@ -127,11 +132,15 @@ def submit(urls, key):
 
 
 def main():
-    base, head = sys.argv[1:3]
+    base, head, *since = [arg for arg in sys.argv[1:] if arg != "--dry-run"]
     if not base or subprocess.run(["git", "cat-file", "-e", f"{base}^{{commit}}"], capture_output=True).returncode:
         warn("No earlier deployment to compare with, so nothing was submitted.")
         return
     current, removed = changed_paths(base, head)
+    if since:
+        due = due_posts(parse_time(since[0]))
+        current |= {page_path(path, source(head, path)) for path in due} - {None}
+        removed -= current
     if not current | removed:
         print("No pages or posts changed, so nothing was submitted.")
         return
