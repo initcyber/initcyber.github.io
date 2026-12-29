@@ -59,11 +59,15 @@ It is reasonable when what's left is a few 1-point items, and each one has:
 
 It is a bad plan if you don't yet know how you'll fix something. If that's where you are, start with a [gap analysis](/cmmc-gap-analysis/), not an assessment.
 
+Some gaps never need to reach a POA&M. In a certification assessment, [a NOT MET requirement can be re-evaluated](https://www.ecfr.gov/current/title-32/section-170.17) during the assessment and for 10 business days afterward, if you have more evidence that it is met, the change doesn't affect other requirements already scored MET, and the findings report hasn't been delivered.
+
 ## What happens during the 180 days?
 
 The clock starts on your Conditional CMMC Status Date. Before it runs out, you have to fix every open item and pass a closeout assessment, which looks only at the requirements on the POA&M. For a self-assessment, you do the closeout yourself. For a certification, an authorized or accredited C3PAO does it, and [the results have to be posted within the same 180 days](https://www.ecfr.gov/current/title-32/section-170.17).
 
 If you miss the deadline, the Conditional status expires. You can't win new awards that require that status until you earn a new one, and your current contracts can be affected too.
+
+Your Affirming Official also has to [submit an affirmation in SPRS](https://www.ecfr.gov/current/title-32/section-170.22) when you get the Conditional status, and again after a successful closeout.
 
 The time usually goes to:
 
@@ -90,7 +94,7 @@ Only if encryption is already in use and the problem is that it isn't FIPS-valid
 
 A setting change is usually quick. Replacing hardware or a product can use most of the 180 days. Find out which one it is before the assessment.
 
-Check the validation itself too. [NIST says](https://csrc.nist.gov/projects/cryptographic-module-validation-program) that FIPS 140-2 certificates move to its Historical List after September 21, 2026, and that federal agencies can keep using those modules for existing systems only. You can look up a module's current status in [NIST's search of validated modules](https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search).
+Check the validation itself too. [NIST set September 21, 2026](https://csrc.nist.gov/projects/cryptographic-module-validation-program) as the date FIPS 140-2 certificates move to its Historical List, and says federal agencies can keep using those modules for existing systems only. You can look up a module's current status in [NIST's search of validated modules](https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search).
 
 ## Is a POA&M the same as an operational plan of action?
 
@@ -101,6 +105,8 @@ No, and contractors often confuse them. [The rule defines them separately](https
 | **Covers** | Requirements scored NOT MET in the assessment | Temporary problems that come up after a control is in place, such as a patch |
 | **Limit** | 180 days | None set by the rule |
 | **Score** | NOT MET until closeout | [MET, if the plan addresses the problem properly](https://www.ecfr.gov/current/title-32/section-170.24) and shows progress |
+
+[The rule gives a good example](https://www.ecfr.gov/current/title-32/section-170.4). If validated encryption needs a patch, and the patched version is no longer the validated one, that may be a temporary deficiency. It belongs in an operational plan of action.
 
 An operational plan of action is not for a control you are still putting in place. That requirement is NOT MET. The rule leaves a narrow exception for specific issues found on a very small part of your equipment during a rollout.
 
@@ -121,6 +127,7 @@ A weak entry says "implement MFA, IT, Q2." It doesn't say what failed, who is re
 - [32 CFR 170.24](https://www.ecfr.gov/current/title-32/section-170.24): point values, partial credit and assessment findings
 - [32 CFR 170.4](https://www.ecfr.gov/current/title-32/section-170.4): definitions of POA&M, operational plan of action, temporary deficiency and CMMC Status Date
 - [32 CFR 170.16](https://www.ecfr.gov/current/title-32/section-170.16) and [170.17](https://www.ecfr.gov/current/title-32/section-170.17): Conditional status for self-assessments and C3PAO assessments
+- [32 CFR 170.22](https://www.ecfr.gov/current/title-32/section-170.22): affirmations in SPRS
 - [DoD CMMC FAQs, July 2026](https://dowcio.war.gov/Portals/0/Documents/CMMC/FAQsv6.pdf): finalizing a closeout
 - [NIST Cryptographic Module Validation Program](https://csrc.nist.gov/projects/cryptographic-module-validation-program): the FIPS 140-2 move to the Historical List
 
